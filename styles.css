@@ -88,10 +88,10 @@ a:hover { text-decoration-thickness: .14em; }
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
   align-items: center;
-  gap: clamp(2rem, 5vw, 4.6rem);
-  padding-block: clamp(3rem, 6vw, 5.3rem);
+  gap: clamp(1.75rem, 4vw, 3.75rem);
+  padding-block: clamp(3rem, 5vw, 4.5rem);
 }
 .opening {
   max-width: 39rem;
@@ -107,7 +107,7 @@ h1, h2, h3 {
 }
 h1 {
   margin-block: .7rem 1.3rem;
-  font-size: clamp(3rem, 5.2vw, 5.4rem);
+  font-size: clamp(3rem, 5vw, 4rem);
 }
 h1 span { display: block; color: var(--purple); }
 .opening, .premise, .hero-ask {
@@ -118,7 +118,7 @@ h1 span { display: block; color: var(--purple); }
 .hero-ask strong { color: var(--purple); }
 
 .years {
-  padding: clamp(1rem, 3vw, 2rem);
+  padding: clamp(1rem, 2vw, 1.65rem);
   color: #fffaf7;
   background: var(--purple-dark);
   border-radius: .45rem;
@@ -153,12 +153,12 @@ h1 span { display: block; color: var(--purple); }
 .year-grid span {
   display: grid;
   place-items: center;
-  aspect-ratio: 1.28;
+  aspect-ratio: 1.1;
   border: 1px solid transparent;
   border-radius: .15rem;
-  font-size: clamp(.69rem, 1.05vw, .82rem);
+  font-size: clamp(.875rem, 1.2vw, 1rem);
   font-variant-numeric: tabular-nums;
-  letter-spacing: -.045em;
+  letter-spacing: -.025em;
 }
 .years .past { background: #665c6b; color: #f6f1f5; }
 .years .remaining { background: var(--peach); color: #33202f; font-weight: 800; }
@@ -226,14 +226,19 @@ h3 { font-size: clamp(1.55rem, 2.4vw, 2.1rem); letter-spacing: -.035em; }
 .footer a { font-weight: 700; }
 
 @media (max-width: 62rem) {
-  .hero { gap: 1.5rem; }
-  .year-grid span { font-size: .68rem; }
+  .hero {
+    max-width: 44rem;
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+    padding-block: 2.3rem;
+  }
+  h1 { font-size: clamp(2rem, 9.9vw, 4.25rem); }
 }
 @media (max-width: 51rem) {
   :root { --inner: min(100% - 2rem, 37rem); }
-  .hero, .path-grid { grid-template-columns: 1fr; }
-  .hero { gap: 1.6rem; padding-block: 2.3rem; }
-  h1 { font-size: clamp(2rem, 9.9vw, 4.25rem); }
+  .path-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 36rem) {
   .year-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .year-grid span { aspect-ratio: auto; min-height: 2rem; font-size: .75rem; }
 }
