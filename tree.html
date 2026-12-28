@@ -145,18 +145,24 @@ footer .wrap{display:grid;gap:28px}
 footer dl{display:grid;gap:10px}
 footer dt{font-weight:600}
 footer p+p{margin-top:10px}
+footer a{color:inherit}
 footer .link{color:inherit;border:1.5px solid currentColor;border-radius:10px;padding:0 16px;text-decoration:none;margin-top:14px}
-@media(min-width:760px){footer .wrap{grid-template-columns:1fr 1fr;gap:48px}}
+@media(min-width:760px){footer .wrap{grid-template-columns:1fr 1fr;gap:48px}footer .wide{grid-column:1/-1;max-width:44em}}
 </style>
 <footer>
   <div class="wrap">
+    <section class="wide">
+      <h2>Found a mistake or finished a goal?</h2>
+      <p><a href="https://github.com/oskarkraak/2000hours.org/issues/new" target="_blank" rel="noopener">Open an issue on GitHub</a> to suggest a fix or an addition, or to say that a goal is done. Include the goal's number and, if you can, a public link to the result. You need a free GitHub account, and anyone can read what you post.</p>
+      <p>To make the change yourself, edit <a href="https://github.com/oskarkraak/2000hours.org/blob/main/goals.json" target="_blank" rel="noopener">goals.json</a> and open a pull request.</p>
+    </section>
     <section>
       <h2>How to read it</h2>
       <p>Each goal splits into the goals that answer "how?". Together, they should be enough to reach it. The bottom ones are tasks, small enough for one person or a small group to finish in days or weeks, or in short rounds.</p>
       <p>"Done when" says what the result has to make possible, not how much work to put in. If you know a better way to get there, use it. Whoever takes on a goal decides how much is enough. "Rough size" is a guess, to show whether it is a small job or a large one.</p>
       <p>If a goal tests something, write down the mark it has to meet before you see the results.</p>
       <p>Done and ongoing work was checked against public pages on December 27, 2026, often from an abstract or a summary. Private work is missing.</p>
-      <p>Links under a goal point to work it builds on. Being listed here does not mean a group backs a pause.</p>
+      <p>Links under a goal point to work it builds on and good places to start. Being listed here does not mean a group backs a pause.</p>
       <button class="link" id="copy" type="button">Copy as a table</button>
       <p class="small" style="color:inherit" id="copied" aria-live="polite">Paste it into Sheets or Excel.</p>
     </section>
