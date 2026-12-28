@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI pause goal tree</title>
 <meta name="description" content="What it would take to pause AI training internationally, split into goals until each one is small enough to start tomorrow. Shows what is done, under way and still open.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
 <style>
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#f1f3f6);--mute:light-dark(#575f6b,#a6afbb);--rule:light-dark(#d9dde3,#2c333d);--soft:light-dark(#f3f5f7,#181d25);--red:light-dark(#e6261f,#f0443d);--blue:light-dark(#0a5cff,#4c89ff);--amber:light-dark(#ffb400,#ffb91a);--green:light-dark(#00a05a,#18b56e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -24,6 +22,15 @@ button,input,select{font:inherit;color:inherit}
 </style>
 </head>
 <body>
+
+<style>
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead>div{display:flex;align-items:center;width:min(100% - 3.5rem,76rem);min-height:4.65rem;margin:auto}
+.wordmark{font-weight:800;font-size:1.55rem;line-height:1.2;letter-spacing:-.045em;text-decoration:none}
+.wordmark span{color:var(--mute);font-weight:400}
+@media(max-width:1100px){.masthead>div{width:auto;max-width:1000px;padding-inline:max(5vw,16px)}}
+</style>
+<nav class="masthead" aria-label="Site"><div><a class="wordmark" href="index.html" aria-label="2000hours.org home">2000hours<span>.org</span></a></div></nav>
 
 <style>
 header{padding-block:clamp(24px,5vw,52px) 8px}
