@@ -525,10 +525,10 @@
   {
     "id": "A47",
     "parent": "A45",
-    "title": "Write a one-sentence pledge to back a training pause",
+    "title": "Write a pledge to back a training pause",
     "status": "open",
-    "done_when": "People who vote differently would all sign it.",
-    "rough_size": "One sentence, tried on about five people.",
+    "done_when": "People who vote differently would all sign it, and anyone can tell whether a candidate has kept it.",
+    "rough_size": "For example, one sentence, tried on about five people.",
     "first_step": "Draft three versions and ask five people who vote differently which one they would sign.",
     "suits": ["Writers"],
     "links": [
@@ -541,8 +541,8 @@
     "parent": "A45",
     "title": "Ask the leading candidates to take the pledge",
     "status": "waiting",
-    "done_when": "Each of the eight in Transformer's comparison has been asked in an open letter, those who stayed silent have been asked again in public, and the answers are public.",
-    "rough_size": "One letter, then a few public events.",
+    "done_when": "Each leading candidate has been asked, those who stayed silent have been asked again, and the answers are public.",
+    "rough_size": "For example, one open letter to the eight in Transformer's comparison, then a few public events.",
     "waiting_on": ["A47"],
     "suits": ["Organizers", "Anyone"]
   },
@@ -1668,11 +1668,11 @@
   {
     "id": "A149",
     "parent": "A146",
-    "title": "Make a short video on how a pause would be checked",
+    "title": "Explain to newcomers how a pause would be checked",
     "status": "open",
-    "done_when": "Someone with no background can explain it back to you after watching.",
-    "rough_size": "About two minutes.",
-    "first_step": "Write a 250-word script about one data center and one inspector. PauseAI's small grants can cover videos.",
+    "done_when": "Someone with no background can explain it back to you.",
+    "rough_size": "For example, a two-minute video.",
+    "first_step": "Write about 250 words about one data center and one inspector, and try them on a friend. PauseAI's small grants can cover videos.",
     "suits": ["Writers", "Anyone"],
     "links": [
       { "text": "PauseAI microgrants", "url": "https://pauseai.info/microgrants" }
@@ -2100,10 +2100,10 @@
   {
     "id": "A186",
     "parent": "A180",
-    "title": "Run a small paid ad test",
+    "title": "Find out what gets people to read about a pause",
     "status": "waiting",
-    "done_when": "You know which ad gets people to read more, and what that costs per person.",
-    "rough_size": "Two ads, shown to about 10,000 people.",
+    "done_when": "You know what gets people to read more, and what that costs per person.",
+    "rough_size": "For example, two paid ads, shown to about 10,000 people.",
     "waiting_on": ["A158"],
     "suits": ["Organizers", "Researchers"]
   },
@@ -2235,10 +2235,10 @@
   {
     "id": "A199",
     "parent": "A196",
-    "title": "Write the one-sentence promise",
+    "title": "Write the promise for labs to sign",
     "status": "open",
     "done_when": "A lawyer finds it clear, and anyone can tell whether a lab has kept it.",
-    "rough_size": "One sentence with a number in it.",
+    "rough_size": "For example, one sentence with a number in it.",
     "first_step": "Start from MIRI's proposed limit: no training run above 10^24 FLOP.",
     "suits": ["Policy people", "Lawyers"],
     "links": [
@@ -2703,17 +2703,17 @@
     "parent": "A236",
     "title": "Put the whole package together",
     "status": "waiting",
-    "done_when": "One folder holds everything on the list, ready to send.",
+    "done_when": "Everything on the list can be sent the same day a government asks.",
     "waiting_on": ["A239", "A237", "A238"],
     "suits": ["Organizers", "Policy people"]
   },
   {
     "id": "A241",
     "parent": "A236",
-    "title": "Set up a rota to keep the package current",
+    "title": "Keep the package current",
     "status": "waiting",
-    "done_when": "Every item has someone who checks it, and someone is always on call.",
-    "rough_size": "About three people who take turns.",
+    "done_when": "Every item has someone who checks it, and someone can always be reached to send it.",
+    "rough_size": "For example, three people who take turns.",
     "waiting_on": ["A240"],
     "suits": ["Organizers"]
   },
@@ -3142,10 +3142,10 @@
   {
     "id": "B12",
     "parent": "B10",
-    "title": "Turn the countermeasures to spread-out training into treaty wording",
+    "title": "Write the treaty wording against spread-out training",
     "status": "open",
-    "done_when": "Each of the study's four countermeasures has a clause that a treaty lawyer finds clear.",
-    "rough_size": "Four short clauses.",
+    "done_when": "A treaty lawyer finds it clear, and an engineer who tries to get around it finds no easy way.",
+    "rough_size": "For example, one short clause for each of the four countermeasures in the study.",
     "first_step": "Read the study and write the chip tracking clause first.",
     "suits": ["Lawyers", "Policy people"],
     "links": [
@@ -3323,10 +3323,10 @@
   {
     "id": "B27",
     "parent": "B24",
-    "title": "Open a help desk for the hard cases",
+    "title": "Set up a way to settle the hard cases",
     "status": "waiting",
     "done_when": "A company with a hard case can see whom to ask, how fast it hears back and who hears appeals. The first real questions have had an answer in the time promised.",
-    "rough_size": "One page of rules, then a few real questions.",
+    "rough_size": "For example, a small help desk with one page of rules.",
     "waiting_on": ["B26"],
     "suits": ["Policy people", "Lawyers", "Engineers"]
   },
@@ -3353,11 +3353,11 @@
   {
     "id": "B30",
     "parent": "B28",
-    "title": "Decide whether clusters count from 16 H100-equivalents or from 8",
+    "title": "Decide how small a cluster should count",
     "status": "open",
-    "done_when": "The drafters can see who would be covered at each level, and have a recommendation.",
+    "done_when": "The drafters can see who would be covered at each size, and have a recommendation.",
     "rough_size": "Two pages.",
-    "first_step": "List the kinds of organization that own a single 8-chip server.",
+    "first_step": "Start with the two sizes 16 and 8 H100-equivalents. List the kinds of organization that own a single 8-chip server.",
     "suits": ["Researchers", "Policy people"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
@@ -4201,11 +4201,11 @@
   {
     "id": "B105",
     "parent": "B104",
-    "title": "Adapt the Montreal Protocol's trade rule to chips",
+    "title": "Write the rule on trading chips with countries outside",
     "status": "open",
-    "done_when": "The drafters have an article they could put into the text.",
+    "done_when": "The drafters have an article they could put into the text, and it leaves countries outside a reason to join.",
     "rough_size": "One article.",
-    "first_step": "Read Article 4 of the Protocol, which limits trade with countries that have not joined.",
+    "first_step": "Read Article 4 of the Montreal Protocol, which limits trade with countries that have not joined, and see what would carry over to chips.",
     "suits": ["Lawyers"],
     "links": [
       { "text": "Montreal Protocol, Article 4 on trade with outsiders", "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-4-control-trade-non-parties" }
@@ -4816,11 +4816,11 @@
   {
     "id": "C19",
     "parent": "C17",
-    "title": "Test how well ping times locate a server",
+    "title": "Test how well a server's location can be checked from afar",
     "status": "open",
     "done_when": "Someone else can repeat the test and get about the same error.",
-    "rough_size": "Rented servers in about three cities.",
-    "first_step": "Rent cloud servers in different cities and time pings from places you know.",
+    "rough_size": "For example, rented servers in about three cities.",
+    "first_step": "One way is to time how long a signal takes. Rent cloud servers in different cities and time pings from places you know.",
     "suits": ["Engineers"],
     "links": [
       { "text": "GeoFINDR, a ping test for where a cloud server is", "url": "https://arxiv.org/pdf/2504.18685" },
@@ -4912,10 +4912,10 @@
   {
     "id": "C27",
     "parent": "C23",
-    "title": "Build a register with made-up chips and try to cheat it",
+    "title": "Build a register that is hard to cheat",
     "status": "waiting",
     "done_when": "Two people can both update it and see each other's changes. You know which ways of cheating get noticed and which do not.",
-    "rough_size": "About 100 invented chips, and ten attempts to add, move or hide one.",
+    "rough_size": "For example, about 100 invented chips, and ten attempts to add, move or hide one.",
     "waiting_on": ["C25"],
     "suits": ["Engineers"],
     "links": [
@@ -4995,11 +4995,11 @@
   {
     "id": "C35",
     "parent": "C34",
-    "title": "Draw how a chip travels from wafer to server",
+    "title": "Find every place where a chip could be counted",
     "status": "open",
-    "done_when": "You can point to every place where it could be counted.",
+    "done_when": "Someone who knows the industry cannot name a place that is missing, from the finished wafer to the server.",
     "rough_size": "One page.",
-    "first_step": "Follow one chip from TSMC through packaging to a server maker.",
+    "first_step": "Follow one chip from TSMC through packaging to a server maker, and draw each step.",
     "suits": ["Engineers", "Researchers"],
     "links": [
       { "text": "Industry report on AI data centers, from chip design to server", "url": "https://www.semiconductors.org/wp-content/uploads/2026/06/SIA-AI-Data-Center-Report_June-2026.pdf" },
@@ -5011,8 +5011,8 @@
     "parent": "C34",
     "title": "Build a chip counter that gives away only the number",
     "status": "waiting",
-    "done_when": "It counts ordinary boxes within an error rate set beforehand, and a plant owner agrees that it gives a number and nothing else.",
-    "rough_size": "A two-page design with cameras, seals or scales, then about 200 boxes.",
+    "done_when": "It counts within an error rate set beforehand in a practice run, and a plant owner agrees that it gives a number and nothing else.",
+    "rough_size": "For example, a design with cameras, seals or scales, tried on about 200 ordinary boxes.",
     "waiting_on": ["C35", "B50"],
     "suits": ["Engineers"]
   },
@@ -5606,9 +5606,10 @@
   {
     "id": "C90",
     "parent": "C85",
-    "title": "Hold a contest to break one of the prototypes",
+    "title": "Get outsiders to try to break one of the prototypes",
     "status": "waiting",
-    "done_when": "Teams from at least two countries have tried, and it is public what happened.",
+    "done_when": "Skilled teams from at least two countries have tried, and it is public what happened.",
+    "rough_size": "For example, an open contest.",
     "waiting_on": ["C88"],
     "suits": ["Engineers", "Organizers"],
     "links": [
@@ -5666,10 +5667,10 @@
   {
     "id": "C96",
     "parent": "C94",
-    "title": "Run a mock inspection at a university cluster",
+    "title": "Run a mock inspection",
     "status": "waiting",
-    "done_when": "Each side has written up what went wrong.",
-    "rough_size": "One visit.",
+    "done_when": "Each side has written up what went wrong, and what a real inspection would need.",
+    "rough_size": "For example, one visit to a university cluster.",
     "waiting_on": ["C95"],
     "suits": ["Engineers", "Organizers"],
     "links": [
@@ -5771,10 +5772,10 @@
   {
     "id": "C105",
     "parent": "C102",
-    "title": "Build a check that answers only yes or no",
+    "title": "Build a check that gives away nothing but its answer",
     "status": "waiting",
-    "done_when": "It answers one question on a practice system, and nothing else comes out. An owner agrees that the design would give away nothing but the answer.",
-    "rough_size": "A two-page design and a test version.",
+    "done_when": "It answers one question on a practice system, and nothing else comes out. An owner agrees that the design would keep its secrets safe.",
+    "rough_size": "For example, a small test version that only says yes or no.",
     "waiting_on": ["C104"],
     "suits": ["Engineers"],
     "links": [
@@ -5786,7 +5787,7 @@
   {
     "id": "C106",
     "parent": "C102",
-    "title": "Let an owner attack the yes-or-no check",
+    "title": "Let an owner look for leaks in the check",
     "status": "waiting",
     "done_when": "An owner has looked for a leak, and you know what it found.",
     "waiting_on": ["C105"],
@@ -5805,11 +5806,11 @@
   {
     "id": "C108",
     "parent": "C49",
-    "title": "Compare two essays on how hard it is to check a data center",
+    "title": "List what is still disputed about checking a data center",
     "status": "open",
-    "done_when": "For each point they dispute, there is a test that would settle it.",
+    "done_when": "For each disputed point, there is a test that would settle it.",
     "rough_size": "One page.",
-    "first_step": "Read the two linked essays and list every claim they dispute. One says it is not that hard, the other that it reaches its limits.",
+    "first_step": "Read the two linked essays and list every claim they dispute. One says it is not that hard, the other that it reaches its limits. Then look for other views.",
     "suits": ["Engineers", "Researchers"],
     "links": [
       { "text": "Verifying a datacenter is not that hard!", "url": "https://jasminexli.substack.com/p/verifying-a-datacenter-is-not-that" },
@@ -6016,9 +6017,9 @@
   {
     "id": "C126",
     "parent": "C122",
-    "title": "Count cooling units at known sites",
+    "title": "Test whether cooling units show a site's power use",
     "status": "open",
-    "done_when": "You can see whether the count goes up with a site's power use.",
+    "done_when": "You can say how closely the number of cooling units follows power use at sites where both are known.",
     "rough_size": "About ten sites.",
     "first_step": "Check whether free satellite images are sharp enough at one site from Epoch AI's hub.",
     "suits": ["Anyone"],
@@ -6060,10 +6061,10 @@
   {
     "id": "C130",
     "parent": "C128",
-    "title": "Run a blind test of image searching",
+    "title": "Measure how well people spot data centers in images",
     "status": "open",
     "done_when": "There is a hit rate for people with no help, so a guide or a detector can be compared with it.",
-    "rough_size": "About twenty images, half of them data centers.",
+    "rough_size": "For example, about twenty images, half of them data centers.",
     "first_step": "Ask a friend to pull free satellite images without telling you which is which.",
     "suits": ["Anyone", "Researchers"],
     "links": [
@@ -6074,10 +6075,10 @@
   {
     "id": "C131",
     "parent": "C128",
-    "title": "Search around the largest substations in one country",
+    "title": "Search one area for unknown data centers by hand",
     "status": "open",
-    "done_when": "Every likely site near them is listed, with how sure you are.",
-    "rough_size": "About ten substations.",
+    "done_when": "Others can see which places were searched, what was found and how sure you are of each find.",
+    "rough_size": "For example, the surroundings of ten large substations in one country.",
     "first_step": "Sort Epoch AI's file by country and pick one with few entries. Then find its largest substations on Open Infrastructure Map.",
     "suits": ["Researchers", "Anyone"],
     "links": [
@@ -6648,10 +6649,10 @@
   {
     "id": "C183",
     "parent": "C182",
-    "title": "Score known sites and lookalikes on every clue",
+    "title": "Find out which clues tell real sites from lookalikes",
     "status": "open",
-    "done_when": "You can see which clues separate real sites from lookalikes.",
-    "rough_size": "About ten of each, against images, power, permits and purchases.",
+    "done_when": "For each clue, you can see how often it points to a real site and how often to a lookalike.",
+    "rough_size": "For example, about ten of each, against images, power, permits and purchases.",
     "first_step": "Pick a few sites from Epoch AI's hub and a few large factories, and fill in what is public.",
     "suits": ["Researchers", "Anyone"],
     "links": [
