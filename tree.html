@@ -55,10 +55,10 @@ header p{margin-top:14px;font-size:17px;max-width:34em}
       <p id="rootfin">Done when every country able to train frontier AI has stopped, and each can confirm that the others have.</p>
     </div>
     <svg class="lines" viewBox="0 0 360 196" role="img" aria-label="Four lines leave one station: make a pause happen, design the agreement, make a pause work, and grow the effort behind it.">
-      <a href="#1"><path stroke="var(--red)" d="M57 16V28L73 44H350"/><text x="84" y="33">Make a pause happen</text></a>
-      <a href="#2"><path stroke="var(--blue)" d="M45 16V74L61 90H350"/><text x="84" y="79">Design the agreement</text></a>
-      <a href="#3"><path stroke="var(--amber)" d="M33 16V120L49 136H350"/><text x="84" y="125">Make a pause work</text></a>
-      <a href="#4"><path stroke="var(--green)" d="M21 16V166L37 182H350"/><text x="84" y="171">Grow the effort behind it</text></a>
+      <a href="#A"><path stroke="var(--red)" d="M57 16V28L73 44H350"/><text x="84" y="33">Make a pause happen</text></a>
+      <a href="#B"><path stroke="var(--blue)" d="M45 16V74L61 90H350"/><text x="84" y="79">Design the agreement</text></a>
+      <a href="#C"><path stroke="var(--amber)" d="M33 16V120L49 136H350"/><text x="84" y="125">Make a pause work</text></a>
+      <a href="#D"><path stroke="var(--green)" d="M21 16V166L37 182H350"/><text x="84" y="171">Grow the effort behind it</text></a>
       <rect class="hub" x="9" y="4" width="60" height="22" rx="11"/>
     </svg>
   </div>
@@ -236,14 +236,15 @@ const big=r=>`<p>${pow(r.why)}</p><p><span class="small">Done when:</span> ${pow
 const under=r=>`<ul class="kids">${ch[r.k].map(node).join('')}${(alias[r.k]||[]).map(x=>`<li class="also" data-also="${x.k}"><i class="dot"></i><a href="#${x.k}">${pow(x.t)}</a><span class="sub">Also serves this goal. Counted under ${x.n}.</span></li>`).join('')}</ul>`;
 
 // goals.json is the only place to edit the goals. Here each one gets the short names used in this script.
-// A goal's parent comes from its number: 1.3.3 for 1.3.3.3, and 0 (the top goal) for 1 to 4.
-const read=g=>({n:g.number,k:g.number,p:g.number==='0'?null:g.number.includes('.')?g.number.replace(/\.\d+$/,''):'0',d:g.number==='0'?0:g.number.split('.').length,
+// An ID never changes. Its letter is the track the goal started on, and "parent" says where it is now.
+const read=g=>({n:g.id,k:g.id,p:g.parent,
   t:g.title,s:g.status,why:g.status?undefined:g.why,note:g.details||(g.status?g.why:undefined),who:g.who,asof:g.date,help:g.how_to_help,fin:g.done_when,size:g.rough_size,first:g.first_step,
-  on:g.waiting_on,ontext:g.waiting_on_other,fit:g.suits,nxt:g.leads_to,also:g.also_serves,links:g.links?.map(l=>[l.text,l.url]),was:g.was});
-const LINE={1:'happen',2:'design',3:'work',4:'grow'},was={happen:'1',design:'2',work:'3',grow:'4'};  // was: old addresses that still work
+  on:g.waiting_on,ontext:g.waiting_on_other,fit:g.suits,nxt:g.leads_to,also:g.also_serves,links:g.links?.map(l=>[l.text,l.url])});
+const LINE={A:'happen',B:'design',C:'work',D:'grow'};
 
 function start(rows){
-  all=rows;rows.forEach(r=>{if(r.was)was[r.was]=r.k});rows.forEach(r=>{by[r.k]=r;if(r.p)(ch[r.p]??=[]).push(r)});
+  all=rows;rows.forEach(r=>{by[r.k]=r;if(r.p)(ch[r.p]??=[]).push(r)});
+  const depth=(r,d)=>{r.d=d;(ch[r.k]||[]).forEach(x=>depth(x,d+1))};depth(rows[0],0);
   const count=r=>r.c=ch[r.k]?ch[r.k].reduce((a,x)=>{const c=count(x);for(const s in c)a[s]=(a[s]||0)+c[s];return a},{}):{[r.s]:1};
   count(rows[0]);
   rows.forEach(r=>(r.also||[]).forEach(p=>(alias[p]??=[]).push(r)));
@@ -272,7 +273,10 @@ function apply(){
   $('fold').textContent=on?'Clear filters':wide?'Close all':'Open all';
 }
 function go(){
-  const h=location.hash.slice(1),k=was[h]||h,r=by[k];if(!r||!r.p)return;
+  const k=location.hash.slice(1),r=by[k];
+  // Links from before December 28, 2026 used numbers like 1.3.3 for the goals.
+  if(!r&&/^\d|^(happen|design|work|grow)$/.test(k))return fetch('old-numbers.json').then(x=>x.json()).then(o=>{if(o[k])location.replace('#'+o[k])}).catch(()=>{});
+  if(!r||!r.p)return;
   if($(k).hidden){state={s:'',fit:'',q:''};$('q').value='';$('fit').value='';apply()}
   for(let x=r;x&&x.p;x=by[x.p])$(x.k).querySelector('details').open=true;
   tree.querySelectorAll('.hit').forEach(e=>e.classList.remove('hit'));
@@ -286,7 +290,7 @@ $('fold').addEventListener('click',()=>{if(state.s||state.fit||state.q){state={s
 addEventListener('hashchange',go);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();go()}});
 $('copy').addEventListener('click',()=>{
-  const cell=s=>String(s??'').replace(/[\t\n]/g,' '),head=['Number','Goal','Part of','Status','Why or details','Done when','Rough size (a guess)','First step','Suits','Who','Last seen','Can you help','Waiting on','Also serves','Links'];
+  const cell=s=>String(s??'').replace(/[\t\n]/g,' '),head=['ID','Goal','Part of','Status','Why or details','Done when','Rough size (a guess)','First step','Suits','Who','Last seen','Can you help','Waiting on','Also serves','Links'];
   const t=[head,...all.map(r=>[r.n,r.t,r.p?by[r.p].t:'',r.s?NAME[r.s]:words(r.c),r.why||r.note,r.fin,r.size,r.first,(r.fit||[]).join(', '),r.who,r.asof,r.help,[...(r.on||[]).map(k=>by[k].t),r.ontext].filter(Boolean).join('; '),(r.also||[]).map(k=>by[k].t).join('; '),(r.links||[]).map(l=>l[1]).join(' ')])].map(r=>r.map(cell).join('\t')).join('\n');
   navigator.clipboard.writeText(t).then(()=>$('copied').textContent=`Copied ${all.length} goals. Paste them into Sheets or Excel.`,()=>$('copied').textContent='Copying was blocked here. Open the page in a browser and try again.')});
 fetch('goals.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(g=>start(g.map(read))).catch(e=>{console.error(e);$('say').textContent='The goals could not be loaded. Please reload the page.'});
