@@ -5839,11 +5839,24 @@
   {
     "id": "C112",
     "parent": "C110",
+    "title": "List data centers from map records",
+    "status": "done",
+    "who": "Paper in Scientific Data",
+    "date": "2026",
+    "details": "1,005 large sites in China as of 2024, taken from a map app and checked by eye in satellite images. The list is incomplete and positions can be off. The team also tried a model on satellite images in ten provinces, but its paper does not say how many new sites that found.",
+    "leads_to": ["C113", "C116"],
+    "links": [
+      { "text": "Paper on China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" }
+    ]
+  },
+  {
+    "id": "C113",
+    "parent": "C110",
     "title": "Merge the public lists into one map",
     "status": "open",
     "done_when": "Every site on the lists appears once, with its coordinates and where it came from.",
     "rough_size": "One file.",
-    "first_step": "Download Epoch AI's list and the one from the China paper, and match the sites that lie close together.",
+    "first_step": "Download Epoch AI's list and the one from the China paper, and match the sites that lie close together. Check each match by eye, because the lists contain mistakes.",
     "suits": ["Engineers", "Anyone"],
     "links": [
       { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" },
@@ -5851,28 +5864,15 @@
     ]
   },
   {
-    "id": "C113",
+    "id": "C114",
     "parent": "C109",
     "title": "Detect data centers in satellite images automatically",
     "why": "People cannot look through images of the whole world often enough. Software can.",
     "done_when": "A detector finds new large sites anywhere in the world while they are still being built."
   },
   {
-    "id": "C114",
-    "parent": "C113",
-    "title": "Map the large data centers of one country",
-    "status": "done",
-    "who": "Paper in Scientific Data",
-    "date": "2026",
-    "details": "It covers China. The team trained a model on known sites and Sentinel-2 images, and lists coordinates for 1,005 sites as of 2024.",
-    "leads_to": ["C116", "C118"],
-    "links": [
-      { "text": "Map of China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" }
-    ]
-  },
-  {
     "id": "C115",
-    "parent": "C113",
+    "parent": "C114",
     "title": "Show how to find rare sites with few examples",
     "status": "done",
     "who": "Duke University",
@@ -5885,16 +5885,16 @@
   },
   {
     "id": "C116",
-    "parent": "C113",
+    "parent": "C114",
     "title": "Put together a training set of data centers and lookalikes",
     "status": "open",
     "why": "A detector has to learn the difference between data centers and buildings that look like them, such as warehouses and factories.",
     "done_when": "There are enough checked examples of both to train a detector.",
     "rough_size": "About 200 of each. An earlier brick kiln project started from that many.",
-    "first_step": "Take sites from the China paper and from OpenStreetMap, then find a large warehouse or factory near each one.",
+    "first_step": "Take sites from the China paper and from OpenStreetMap, and check each one by eye, because the lists contain mistakes. Then find a large warehouse or factory near each one.",
     "suits": ["Engineers", "Anyone"],
     "links": [
-      { "text": "Map of China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" },
+      { "text": "Paper on China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" },
       { "text": "The China dataset", "url": "https://doi.org/10.57760/sciencedb.32970" },
       { "text": "Data centers in OpenStreetMap", "url": "https://wiki.openstreetmap.org/wiki/Tag:telecom%3Ddata_center" },
       { "text": "Eye in the Sky, which describes that project", "url": "https://arxiv.org/abs/2406.10723" }
@@ -5902,7 +5902,7 @@
   },
   {
     "id": "C117",
-    "parent": "C113",
+    "parent": "C114",
     "title": "Put together a benchmark of data centers and ordinary places",
     "status": "open",
     "why": "Real sites are rare, so use far more ordinary places, or most false alarms stay hidden. Include small sites and sites under construction. Cover whole regions, so that others can keep them out of their training sets.",
@@ -5916,7 +5916,7 @@
   },
   {
     "id": "C118",
-    "parent": "C113",
+    "parent": "C114",
     "title": "Build a detector for large data centers",
     "status": "waiting",
     "why": "Nobody can rely on a detector without knowing what it misses. To improve it, learn from its mistakes, but not from those on the benchmark. One brick kiln study needed 70 percent fewer examples that way than by adding more at random.",
@@ -5931,7 +5931,7 @@
   },
   {
     "id": "C119",
-    "parent": "C113",
+    "parent": "C114",
     "title": "Scan the world, one country at a time",
     "status": "waiting",
     "done_when": "One more country has been scanned, and someone has looked at the strongest finds. Repeat until the whole world is covered, then scan again every month and list what changed.",
