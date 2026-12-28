@@ -50,9 +50,9 @@
   {
     "id": "A5",
     "parent": "A3",
-    "title": "Ask both sponsors when they will file it again",
+    "title": "Ask both sponsors when they will file the AI pause bill again",
     "status": "open",
-    "done_when": "You know whether and when each sponsor will file it, or that the office won't say.",
+    "done_when": "You know whether and when each sponsor will file the bill in the new Congress, or that the office won't say.",
     "rough_size": "Two calls.",
     "first_step": "Call the offices of Sen. Sanders and Rep. Casar and ask for the staffer who handles AI.",
     "suits": ["Anyone", "Policy people"],
@@ -165,7 +165,7 @@
   {
     "id": "A15",
     "parent": "A14",
-    "title": "Write the resolution",
+    "title": "Write a resolution that calls for talks on an AI pause treaty",
     "status": "open",
     "done_when": "A member could file it as it is.",
     "rough_size": "One page.",
@@ -180,10 +180,10 @@
   {
     "id": "A16",
     "parent": "A14",
-    "title": "Find a first sponsor",
+    "title": "Find a first sponsor for the resolution",
     "status": "waiting",
-    "done_when": "A member has agreed to file it, and you have asked for a cosponsor from the other party.",
-    "rough_size": "A handful of offices from each party.",
+    "done_when": "A few more offices have been asked, and you know where each stands, or that it won't say. Repeat until a member agrees to file it and you have asked for a cosponsor from the other party.",
+    "rough_size": "A handful of offices from each party a round.",
     "waiting_on": ["A15"],
     "suits": ["Policy people"]
   },
@@ -197,7 +197,7 @@
   {
     "id": "A18",
     "parent": "A17",
-    "title": "Find the House members who could go either way",
+    "title": "Find the House members who could go either way on an AI pause",
     "status": "open",
     "done_when": "Volunteers know which offices to call first, and what each member has said so far.",
     "rough_size": "About fifty names.",
@@ -274,7 +274,7 @@
     "parent": "A24",
     "title": "Meet your representative's local office",
     "status": "open",
-    "done_when": "Someone in the office knows what you want, and you know whom to call next time.",
+    "done_when": "Someone in the office knows that you want an international pause on advanced AI training, and you know whom to call next time.",
     "rough_size": "A 20-minute meeting and a short follow-up.",
     "first_step": "Read the lobbying tips, then call the district office and ask for 20 minutes.",
     "suits": ["Anyone"],
@@ -425,9 +425,9 @@
   {
     "id": "A38",
     "parent": "A36",
-    "title": "Draft the letter they could sign",
+    "title": "Draft a letter for an AI pause that retired officials could sign",
     "status": "open",
-    "done_when": "A retired official who cares about AI risk would sign it without changes.",
+    "done_when": "It backs a pause on advanced AI training, and a retired military or intelligence official who cares about AI risk would sign it without changes.",
     "rough_size": "Half a page.",
     "first_step": "Read one past letter by retired officials on arms control and copy its tone.",
     "suits": ["Writers", "Policy people"],
@@ -441,7 +441,7 @@
     "parent": "A36",
     "title": "Get the officials' letter signed and published",
     "status": "waiting",
-    "done_when": "A national newspaper has agreed to run it with the names on it.",
+    "done_when": "A national newspaper has run it with the names on it, or you know why each one you asked refused.",
     "rough_size": "About five signatures from twenty requests.",
     "waiting_on": ["A37", "A38"],
     "suits": ["Organizers", "Policy people"]
@@ -542,9 +542,12 @@
     "title": "Ask the leading candidates to take the pledge",
     "status": "waiting",
     "done_when": "Each leading candidate has been asked, those who stayed silent have been asked again, and the answers are public.",
-    "rough_size": "For example, one open letter to the eight in Transformer's comparison, then a few public events.",
+    "rough_size": "For example, one open letter to the eight in the linked comparison, then a few public events.",
     "waiting_on": ["A47"],
-    "suits": ["Organizers", "Anyone"]
+    "suits": ["Organizers", "Anyone"],
+    "links": [
+      { "text": "Transformer's comparison", "url": "https://2028.transformernews.ai/2028-candidates-ai-policy-newsom-vance-harris-ossoff-rubio/" }
+    ]
   },
   {
     "id": "A49",
@@ -583,9 +586,9 @@
   {
     "id": "A52",
     "parent": "A51",
-    "title": "List each state's 2027 filing deadlines",
+    "title": "List each state's 2027 deadlines for filing a resolution",
     "status": "open",
-    "done_when": "Organizers in any state can see how long they have left to file.",
+    "done_when": "Organizers in any state can see how long they have left to file a resolution that asks for an AI training pause.",
     "rough_size": "One table of the 50 states.",
     "first_step": "Start with your own legislature's calendar.",
     "suits": ["Anyone"],
@@ -619,8 +622,9 @@
     "parent": "A54",
     "title": "Find a sponsor in a first state",
     "status": "waiting",
-    "done_when": "One legislator has agreed to file it.",
-    "waiting_on": ["A53"],
+    "done_when": "A few more legislators have been asked, and you know where each stands, or that the office won't say. Repeat until one agrees to file it.",
+    "rough_size": "About five legislators a round.",
+    "waiting_on": ["A52", "A53"],
     "suits": ["Anyone", "Policy people"]
   },
   {
@@ -650,6 +654,7 @@
     "done_when": "Each of them has it and has been asked to bring it up. Repeat for every state that passes one.",
     "rough_size": "One letter per member.",
     "waiting_on": ["A57"],
+    "waiting_on_other": "A state legislature passing the resolution",
     "suits": ["Organizers", "Anyone"]
   },
   {
@@ -864,7 +869,8 @@
     "parent": "A75",
     "title": "Find one author on each side",
     "status": "waiting",
-    "done_when": "One US and one Chinese author have agreed to write the paper.",
+    "done_when": "A few more people have been asked, and their answers are written down. Repeat until one US and one Chinese author have agreed to write the paper.",
+    "rough_size": "About five people a round.",
     "waiting_on": ["A77"],
     "suits": ["Researchers", "Organizers"]
   },
@@ -921,11 +927,11 @@
   {
     "id": "A83",
     "parent": "A80",
-    "title": "Define what counts as an AI incident",
+    "title": "Define which AI incidents the US and China should tell each other about",
     "status": "open",
     "done_when": "Two people who read it sort new cases the same way.",
     "rough_size": "About ten worked examples.",
-    "first_step": "Write up three real AI incidents from 2026 and decide whether each should have been reported.",
+    "first_step": "Write up three real AI incidents from 2026 and decide whether the US and China should have told each other about each.",
     "suits": ["Policy people", "Engineers"],
     "links": [
       { "text": "OECD paper defining AI incidents and hazards", "url": "https://www.oecd.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en.html" },
@@ -936,7 +942,7 @@
   {
     "id": "A84",
     "parent": "A80",
-    "title": "Propose a fixed schedule for the dialogue",
+    "title": "Propose a fixed schedule for the US-China dialogue on AI",
     "status": "open",
     "done_when": "It says how often the two governments meet, at what level and who prepares it. Someone who knows each government finds it realistic.",
     "rough_size": "One page.",
@@ -967,7 +973,7 @@
     "status": "open",
     "done_when": "A Chinese official could hand it over after small changes. It says what China stops, what it asks of the US and how both check.",
     "rough_size": "Two pages.",
-    "first_step": "Use the same outline as the offer from the US to China on this map, and start from what China has asked for since September 2026.",
+    "first_step": "List what China asks for in the linked readout and chair's statement. Then write what it could stop in return, and how both sides could check.",
     "suits": ["Language skills", "Policy people"],
     "links": [
       { "text": "China's readout of the Xi and Trump talks, September 2026", "url": "https://www.mfa.gov.cn/eng/zy/jj/xjpdmgjxgsfw/202609/t20260925_12031181.html" },
@@ -980,7 +986,7 @@
     "parent": "A80",
     "title": "Get the drafts to the officials who run the dialogue",
     "status": "waiting",
-    "done_when": "An official on each side has the schedule, the joint statement and the offer, and any reply is on record.",
+    "done_when": "An official on each side has the schedule and the joint statement, a Chinese official has the offer, and any reply is on record.",
     "waiting_on": ["A84", "A85", "A86"],
     "suits": ["Policy people", "Language skills"]
   },
@@ -1110,7 +1116,7 @@
     "parent": "A95",
     "title": "Find out where the UK bill stands",
     "status": "open",
-    "done_when": "Anyone can see what happened at second reading and what comes next.",
+    "done_when": "Anyone can see what stage the bill has reached, what comes next and when.",
     "rough_size": "One short, dated note.",
     "first_step": "Look up the Artificial Superintelligence Bill on bills.parliament.uk. Second reading has moved to February 5, 2027.",
     "suits": ["Anyone"],
@@ -1122,7 +1128,7 @@
   {
     "id": "A100",
     "parent": "A95",
-    "title": "Ask your MP to press ministers for a treaty at the G20",
+    "title": "Ask your UK MP to press ministers for an AI pause treaty at the G20",
     "status": "open",
     "done_when": "You know whether your MP will do it, or that the office won't say.",
     "rough_size": "One letter.",
@@ -1147,7 +1153,7 @@
     "status": "open",
     "done_when": "Each reason ministers gave in public has an answer that someone in government would take seriously.",
     "rough_size": "One page.",
-    "first_step": "Read the government's reply to the bill in Hansard, the record of Parliament.",
+    "first_step": "Search Hansard, the record of Parliament, for what ministers have said about superintelligence and a pause. List each reason they gave.",
     "suits": ["Researchers", "Policy people"],
     "links": [
       { "text": "The Next Web on the bill and the letter", "url": "https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill" }
@@ -1171,9 +1177,9 @@
   {
     "id": "A104",
     "parent": "A101",
-    "title": "Meet the minister's advisers",
+    "title": "Meet advisers to the UK minister responsible for AI",
     "status": "waiting",
-    "done_when": "The advisers have your answers and the G20 paragraph, and you know what it would take for the prime minister to raise a pause.",
+    "done_when": "The advisers have your answers and the G20 paragraph, and you know what it would take for the prime minister to raise a pause, or that they won't say.",
     "rough_size": "One meeting and a follow-up.",
     "waiting_on": ["A102", "A103"],
     "suits": ["Policy people"]
@@ -1201,7 +1207,7 @@
   {
     "id": "A107",
     "parent": "A105",
-    "title": "Write a case for France and one for Germany",
+    "title": "Write a case for France and one for Germany to join a pause",
     "status": "open",
     "done_when": "Someone from each country finds its case accurate and would show it to an official.",
     "rough_size": "One page each.",
@@ -1271,7 +1277,7 @@
   {
     "id": "A114",
     "parent": "A113",
-    "title": "Write a case for the Netherlands",
+    "title": "Write a case for the Netherlands to join a pause",
     "status": "open",
     "done_when": "Someone from the Netherlands finds it accurate and would show it to an official.",
     "rough_size": "One page.",
@@ -1284,7 +1290,7 @@
   {
     "id": "A115",
     "parent": "A113",
-    "title": "Write a case for South Korea",
+    "title": "Write a case for South Korea to join a pause",
     "status": "open",
     "done_when": "Someone from South Korea finds it accurate and would show it to an official.",
     "rough_size": "One page.",
@@ -1298,7 +1304,7 @@
   {
     "id": "A116",
     "parent": "A113",
-    "title": "Write a case for Japan",
+    "title": "Write a case for Japan to join a pause",
     "status": "open",
     "done_when": "Someone from Japan finds it accurate and would show it to an official.",
     "rough_size": "One page.",
@@ -1312,7 +1318,7 @@
   {
     "id": "A117",
     "parent": "A113",
-    "title": "Write a case for Taiwan",
+    "title": "Write a case for Taiwan to join a pause",
     "status": "open",
     "done_when": "Someone from Taiwan finds it accurate and would show it to an official.",
     "rough_size": "One page.",
@@ -1333,18 +1339,18 @@
   {
     "id": "A119",
     "parent": "A118",
-    "title": "Find a lead group in each of the four, one at a time",
+    "title": "Find a lead group in each chip-making place, one at a time",
     "status": "waiting",
-    "done_when": "In one more of them, an organization has agreed to talk with lawmakers about a pause. Repeat until each of the four has one.",
+    "done_when": "In one more of the Netherlands, South Korea, Japan and Taiwan, an organization has agreed to talk with lawmakers about a pause. Repeat until each of the four has one.",
     "waiting_on": ["A193"],
     "suits": ["Organizers", "Language skills"]
   },
   {
     "id": "A120",
     "parent": "A118",
-    "title": "Brief lawmakers in each of the four, one at a time",
+    "title": "Brief lawmakers in each chip-making place, one at a time",
     "status": "waiting",
-    "done_when": "In one more of them, you know what worries lawmakers most, and each has someone to call. Repeat until all four are covered.",
+    "done_when": "In one more of the Netherlands, South Korea, Japan and Taiwan, you know what worries lawmakers most, and the lawmakers you briefed know whom to call with questions. Repeat until all four are covered.",
     "rough_size": "About three briefings in each.",
     "waiting_on": ["A119", "A114", "A115", "A116", "A117"],
     "suits": ["Policy people", "Language skills"]
@@ -1352,9 +1358,9 @@
   {
     "id": "A121",
     "parent": "A118",
-    "title": "Ask each government for a public statement",
+    "title": "Ask each chip-making place for a public statement",
     "status": "waiting",
-    "done_when": "Each of the four has been asked, and its answer or silence is on record.",
+    "done_when": "The governments of the Netherlands, South Korea, Japan and Taiwan have each been asked to say publicly that they would join a training pause, and each answer or silence is on record.",
     "rough_size": "Four requests.",
     "waiting_on": ["A120"],
     "suits": ["Policy people"]
@@ -1382,7 +1388,7 @@
   {
     "id": "A124",
     "parent": "A122",
-    "title": "Write a case for each of the largest hosts",
+    "title": "Write a case for each of the largest hosts to join a pause",
     "status": "waiting",
     "done_when": "Someone from each country finds its case accurate and would show it to an official.",
     "rough_size": "One page each, for about five countries.",
@@ -1460,6 +1466,7 @@
     "parent": "A130",
     "title": "List governments that have backed AI red lines",
     "status": "open",
+    "why": "Red lines are things that AI must never be allowed to do. Governments that already back them are good ones to invite to a first meeting about a pause.",
     "done_when": "You know which governments to invite first, and what each has said.",
     "rough_size": "One table, with a quote and a link for each.",
     "first_step": "Start with the 37 governments that signed the 2026 joint call for control of frontier AI. It sets no red lines, so check what each has said on its own.",
@@ -1473,7 +1480,7 @@
   {
     "id": "A132",
     "parent": "A130",
-    "title": "Write an invitation to a first meeting",
+    "title": "Write an invitation to a first meeting of governments on a pause",
     "status": "open",
     "done_when": "A foreign ministry could send it under its own name.",
     "rough_size": "Two pages.",
@@ -1489,6 +1496,7 @@
     "parent": "A130",
     "title": "Find a home for the group's small office",
     "status": "open",
+    "why": "A group of governments that wants a training pause will need a few staff to arrange meetings and keep in touch with members.",
     "done_when": "You know which institute could host it, and what that would cost.",
     "rough_size": "About three institutes to compare, for a staff of two.",
     "first_step": "Ask one think tank what it charges to host a project.",
@@ -1591,7 +1599,7 @@
     "status": "open",
     "done_when": "The panel has evidence it can cite on whether a training pause could be checked.",
     "rough_size": "A few pages.",
-    "first_step": "Read the 2025 UN brief on verifying frontier AI, then a summary of the panel's preliminary report.",
+    "first_step": "Find out how the panel takes evidence from outsiders, and by when. Then read the 2025 UN brief on verifying frontier AI and a summary of the panel's preliminary report.",
     "suits": ["Researchers"],
     "links": [
       { "text": "Summary of the panel's preliminary report", "url": "https://lawandtechnology.eu/en/un-scientific-panel-artificial-intelligence-preliminary-report-en/" },
@@ -1705,7 +1713,7 @@
     "status": "open",
     "done_when": "It is up in a language it did not have before, and a native speaker finds it clear. Repeat until no big language is missing.",
     "rough_size": "One page per language.",
-    "first_step": "Pick a page from 2000hours.org or PauseAI and check which languages it has.",
+    "first_step": "Pick a page from 2000hours.org or PauseAI, check which languages it has, and ask the site's team how to add yours.",
     "suits": ["Language skills"],
     "links": [
       { "text": "2000hours.org", "url": "https://2000hours.org/" }
@@ -1774,7 +1782,7 @@
     "title": "Test the messages in a survey experiment",
     "status": "waiting",
     "done_when": "The data is public, and the sample was large enough to tell the versions apart.",
-    "rough_size": "About 1,000 people per version, to see gaps of about six points.",
+    "rough_size": "About 1,000 people per version, to see gaps of about six points. This costs money, so get a price and a funder first.",
     "waiting_on": ["A157"],
     "suits": ["Researchers"],
     "links": [
@@ -1864,9 +1872,9 @@
   {
     "id": "A166",
     "parent": "A161",
-    "title": "Give reporters a list of verification experts",
+    "title": "Give reporters a list of experts on checking a pause",
     "status": "open",
-    "done_when": "A reporter on deadline can find someone who will take the call.",
+    "done_when": "A reporter on deadline can find someone who can explain how a pause would be checked and will take the call.",
     "rough_size": "About three experts, after asking ten.",
     "first_step": "Ask the authors of five papers on this map whether they talk to the press.",
     "suits": ["Organizers", "Writers"],
@@ -1886,11 +1894,11 @@
   {
     "id": "A168",
     "parent": "A167",
-    "title": "List states and countries without a group",
+    "title": "List states and countries without a local pause group",
     "status": "open",
     "done_when": "You can see which states and key countries have nobody.",
     "rough_size": "One table or map.",
-    "first_step": "Go through PauseAI's list of local groups, one state at a time.",
+    "first_step": "Go through PauseAI's list of local groups, one US state at a time. Then check the UK, the Netherlands, South Korea, Japan and Taiwan.",
     "suits": ["Anyone", "Organizers"],
     "links": [
       { "text": "PauseAI's local groups", "url": "https://pauseai.info/communities" }
@@ -1899,7 +1907,7 @@
   {
     "id": "A169",
     "parent": "A167",
-    "title": "Write a starter kit for a first meeting",
+    "title": "Write a starter kit for a local group's first meeting",
     "status": "open",
     "done_when": "A newcomer can run a first meeting with it.",
     "rough_size": "Two pages and a few slides.",
@@ -2018,7 +2026,7 @@
     "parent": "A174",
     "title": "Take the motion to national bodies, one at a time",
     "status": "waiting",
-    "why": "Start with the ones whose deadlines come first.",
+    "why": "Start with the ones whose deadlines come first. Many bodies only take motions from members, so find a member who will put it forward.",
     "done_when": "One more body has debated it with someone speaking for it and has voted, or you know why it refused. Repeat until a faith body and a professional body have both said yes.",
     "rough_size": "One conference at a time.",
     "waiting_on": ["A178", "A177"],
@@ -2134,6 +2142,7 @@
     "status": "waiting",
     "done_when": "One more month has been run, and a survey shows what changed. Repeat until most adults in the US have heard of a pause.",
     "waiting_on": ["A188"],
+    "waiting_on_other": "A funder who agrees to pay for the campaign",
     "suits": ["Organizers"]
   },
   {
@@ -2146,7 +2155,7 @@
   {
     "id": "A191",
     "parent": "A190",
-    "title": "Collect polls from outside the US",
+    "title": "Collect polls on AI from outside the US",
     "status": "open",
     "done_when": "You can see where polls exist, what they found and where there are none.",
     "rough_size": "Six places.",
@@ -2164,6 +2173,7 @@
     "title": "Get a question on a pause into a poll where none exists",
     "status": "waiting",
     "done_when": "One more place has a public poll on a training pause. Repeat until China, the UK and the places that make AI chips each have one.",
+    "rough_size": "One question per place. For example, pay to add it to a poll that is already planned, or ask a university or newspaper to include it.",
     "waiting_on": ["A191"],
     "suits": ["Researchers", "Language skills"]
   },
@@ -2172,7 +2182,7 @@
     "parent": "A190",
     "title": "Find a possible partner group in the UK and each place that makes chips",
     "status": "open",
-    "done_when": "You know whom to contact in each place, and what they already do.",
+    "done_when": "For the UK, the Netherlands, South Korea, Japan and Taiwan, you know whom to contact about campaigning for a pause, and what they already do.",
     "rough_size": "About one group in each.",
     "first_step": "Check PauseAI's list of local groups, then look for AI ethics, labor and peace groups.",
     "suits": ["Organizers", "Language skills"],
@@ -2235,11 +2245,11 @@
   {
     "id": "A199",
     "parent": "A196",
-    "title": "Write the promise for labs to sign",
+    "title": "Write a promise for labs to stop if the others do",
     "status": "open",
     "done_when": "A lawyer finds it clear, and anyone can tell whether a lab has kept it.",
     "rough_size": "For example, one sentence with a number in it.",
-    "first_step": "Start from MIRI's proposed limit: no training run above 10^24 FLOP.",
+    "first_step": "Start from MIRI's proposed limit: no training run above 10^24 FLOP. FLOP counts the calculations used to train a model.",
     "suits": ["Policy people", "Lawyers"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
@@ -2374,14 +2384,15 @@
   {
     "id": "A212",
     "parent": "A211",
-    "title": "Explain what US law already allows",
+    "title": "Explain what US law already allows labs to do together",
     "status": "open",
-    "done_when": "A lab's lawyer can see what is allowed today and what would still need clearance.",
+    "done_when": "A lab's lawyer can see which ways of pausing training together are allowed today, and which would still need clearance.",
     "rough_size": "About four pages, read by an antitrust lawyer.",
-    "first_step": "Read the complaint, then the Justice Department's business review procedure.",
+    "first_step": "Read the complaint in the antitrust lawsuit against the labs, then the Justice Department's business review procedure.",
     "suits": ["Lawyers"],
     "links": [
-      { "text": "Quartz on the lawsuit", "url": "https://qz.com/antitrust-lawsuit-anthropic-openai-google-spacexai-ai-slowdown-092026" }
+      { "text": "Quartz on the lawsuit", "url": "https://qz.com/antitrust-lawsuit-anthropic-openai-google-spacexai-ai-slowdown-092026" },
+      { "text": "Filings and dates, from the plaintiffs' law firm", "url": "https://pacethefrontierlawsuit.com/" }
     ]
   },
   {
@@ -2425,6 +2436,7 @@
     "parent": "A214",
     "title": "Draft a request for a business review letter",
     "status": "open",
+    "why": "A business review letter is how the Justice Department says whether it would challenge a plan. This one would ask about labs pausing training together.",
     "done_when": "A lab's lawyers could send it after small changes.",
     "rough_size": "About five pages.",
     "first_step": "Read three past letters and note what the department asked for.",
@@ -2464,6 +2476,7 @@
     "parent": "A214",
     "title": "Ask the exemption's sponsors when they will file it again",
     "status": "open",
+    "why": "Their bills would give AI labs an exemption from antitrust law for work on safety. A bill that has not passed must be filed again in the new Congress.",
     "done_when": "You know whether and when each sponsor will file it in the new Congress, or that the office will not say.",
     "rough_size": "Two calls.",
     "first_step": "Call the offices of Rep. Latta and Sen. Schiff and ask for the staffer who handles AI.",
@@ -2488,7 +2501,8 @@
     "title": "Ask more members to back the exemption",
     "status": "waiting",
     "done_when": "One more member has been asked, and the answer is on record. Repeat until both chambers have enough backers to pass it, then ask the leaders for a vote.",
-    "waiting_on": ["A219"],
+    "waiting_on": ["A219", "A220"],
+    "waiting_on_other": "The bill being filed in the new Congress",
     "suits": ["Policy people", "Organizers"]
   },
   {
@@ -2618,6 +2632,7 @@
     "parent": "A229",
     "title": "Ask the question at the annual meetings, one at a time",
     "status": "waiting",
+    "why": "You usually need to own a share, or act for someone who does, to ask a question.",
     "done_when": "It has been asked at one more meeting, and the answer is public. Repeat at the others.",
     "waiting_on": ["A230", "A231"],
     "suits": ["Anyone", "Organizers"]
@@ -2670,6 +2685,7 @@
     "parent": "A236",
     "title": "Write a brief for a head of government",
     "status": "open",
+    "why": "A leader who decides to seek an AI training pause will need to act within days.",
     "done_when": "A leader who has read it knows what to announce, whom to call and what to sign first.",
     "rough_size": "About five pages.",
     "first_step": "Write page one: the announcement.",
@@ -2683,6 +2699,7 @@
     "parent": "A236",
     "title": "Line up the first advisers",
     "status": "open",
+    "why": "A government that decides to seek an AI training pause will need expert advice within days.",
     "done_when": "Someone in every field has agreed to be called, and the list stays private.",
     "rough_size": "One person per field, after asking about two.",
     "first_step": "Write down two possible names for each field: chips, treaties, inspections, China and data centers.",
@@ -2693,7 +2710,8 @@
     "parent": "A236",
     "title": "List what a leader would need",
     "status": "open",
-    "done_when": "A leader who got everything on it would miss nothing, and each item has an owner.",
+    "why": "A government that decides to seek an AI training pause should get everything it needs at once.",
+    "done_when": "A leader who got everything on it would miss nothing, and each item says who is making it or that nobody is yet.",
     "rough_size": "One page.",
     "first_step": "Start with the draft agreement, the brief and the adviser list.",
     "suits": ["Organizers", "Policy people"]
@@ -2720,9 +2738,9 @@
   {
     "id": "A242",
     "parent": "A236",
-    "title": "Rehearse the first week",
+    "title": "Rehearse the first week after a government decides to seek a pause",
     "status": "waiting",
-    "done_when": "You know what went wrong, and the package has been fixed.",
+    "done_when": "You know what went wrong, and the package of papers and advisers for the leader has been fixed.",
     "rough_size": "About half a day with ten people.",
     "waiting_on": ["A240"],
     "suits": ["Organizers"],
@@ -2747,7 +2765,7 @@
   {
     "id": "A245",
     "parent": "A244",
-    "title": "List countries that could host the talks",
+    "title": "List countries that could host US-China talks on a training pause",
     "status": "open",
     "done_when": "You know which countries the US and China would both accept, and why.",
     "rough_size": "About five countries.",
@@ -2761,7 +2779,7 @@
   {
     "id": "A246",
     "parent": "A244",
-    "title": "Draft an agenda for the first meeting",
+    "title": "Draft an agenda for the first US-China meeting on a pause",
     "status": "open",
     "done_when": "The US and China can both see what gets settled first and what waits.",
     "rough_size": "One page.",
@@ -2774,7 +2792,7 @@
   {
     "id": "A247",
     "parent": "A244",
-    "title": "Ask countries to host the talks, one at a time",
+    "title": "Ask countries to host the US-China talks, one at a time",
     "status": "waiting",
     "done_when": "One foreign ministry has been asked, and its reply is on record. Repeat until one says yes.",
     "rough_size": "A two-page request.",
@@ -2828,11 +2846,11 @@
   {
     "id": "A252",
     "parent": "A248",
-    "title": "Write a kit for a mock negotiation",
+    "title": "Write a kit for a mock negotiation of an AI pause treaty",
     "status": "open",
     "done_when": "Someone who has never run one can print it and start.",
     "rough_size": "A one-day game with role sheets for about five countries.",
-    "first_step": "Cut MIRI's short version to two pages and write the US role.",
+    "first_step": "Cut MIRI's short version of its draft treaty to two pages and write the US role.",
     "suits": ["Writers", "Policy people"],
     "links": [
       { "text": "MIRI's short version", "url": "https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/" }
@@ -2861,11 +2879,11 @@
   {
     "id": "A255",
     "parent": "A254",
-    "title": "List where the US and China are likely to be furthest apart",
+    "title": "List where the US and China are likely to be furthest apart on a pause treaty",
     "status": "open",
     "done_when": "A negotiator can see each clause where the two are far apart, and what each side would say.",
     "rough_size": "About ten clauses.",
-    "first_step": "Go through MIRI's short version one clause at a time.",
+    "first_step": "Go through MIRI's short version of its draft treaty one clause at a time.",
     "suits": ["Policy people", "Researchers"],
     "links": [
       { "text": "MIRI's short version", "url": "https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/" }
@@ -2874,7 +2892,7 @@
   {
     "id": "A256",
     "parent": "A254",
-    "title": "Write how other countries join",
+    "title": "Write how other countries join the pause treaty",
     "status": "open",
     "done_when": "A country can see who may join, when, and what it has to show first.",
     "rough_size": "One page.",
@@ -2903,6 +2921,7 @@
     "status": "waiting",
     "done_when": "Each delegation has a copy, and any reply is on record.",
     "waiting_on": ["A257", "A247"],
+    "waiting_on_other": "The US and China naming delegations for the talks",
     "suits": ["Policy people"]
   },
   {
@@ -2913,6 +2932,7 @@
     "done_when": "The US and China both have the proposal, and their answers are on record.",
     "rough_size": "One page.",
     "waiting_on": ["A258"],
+    "waiting_on_other": "The US and China agreeing on a final text",
     "suits": ["Policy people"]
   },
   {
@@ -2971,10 +2991,10 @@
     "id": "A264",
     "parent": "A260",
     "title": "Count likely Senate votes",
-    "status": "waiting",
+    "status": "open",
     "done_when": "You can see how far the treaty is from the two-thirds it needs, and which senators would decide it.",
     "rough_size": "One list of the 100 senators, with a source where there is one.",
-    "waiting_on": ["A261"],
+    "first_step": "Enter how each senator voted on the 2010 nuclear arms treaty, then look for what each has said about AI.",
     "suits": ["Policy people", "Researchers"],
     "links": [
       { "text": "How each senator voted on the 2010 nuclear arms treaty", "url": "https://www.govinfo.gov/content/pkg/CREC-2010-12-22/html/CREC-2010-12-22-pt1-PgS10982.htm" }
@@ -2993,9 +3013,9 @@
   {
     "id": "A266",
     "parent": "A260",
-    "title": "Carry out the plan, one country at a time",
+    "title": "Win over the undecided, one country at a time",
     "status": "waiting",
-    "done_when": "Everyone undecided in one country has heard from someone they listen to. Repeat for each key country, with a one-page plan first.",
+    "done_when": "Everyone undecided about ratifying the treaty in one country has heard from someone they listen to. Repeat for each key country, with a one-page plan first.",
     "waiting_on": ["A265"],
     "suits": ["Organizers", "Policy people"]
   },
@@ -3039,7 +3059,7 @@
   {
     "id": "B4",
     "parent": "B2",
-    "title": "Compare every limit proposed so far",
+    "title": "Compare every training limit proposed so far",
     "status": "open",
     "done_when": "A reader can see every limit proposed so far side by side, and why each was chosen.",
     "rough_size": "One table, with about six proposals.",
@@ -3085,6 +3105,7 @@
     "parent": "B2",
     "title": "Check whether another measure works better",
     "status": "open",
+    "why": "The proposed limits count FLOP, the calculations used to train a model. A limit only works if it is hard to get around.",
     "done_when": "You can say which measure is hardest to get around, and why.",
     "rough_size": "Two pages comparing FLOP with test scores and with money spent.",
     "first_step": "Write down how someone could get around each of the three.",
@@ -3144,10 +3165,11 @@
     "parent": "B10",
     "title": "Write the treaty wording against spread-out training",
     "status": "open",
+    "why": "Training spread across many small sites could slip under the limits.",
     "done_when": "A treaty lawyer finds it clear, and an engineer who tries to get around it finds no easy way.",
-    "rough_size": "For example, one short clause for each of the four countermeasures in the study.",
-    "first_step": "Read the study and write the chip tracking clause first.",
-    "suits": ["Lawyers", "Policy people"],
+    "rough_size": "For example, one short clause for each of the four countermeasures in the linked study.",
+    "first_step": "Read the linked study and write the chip tracking clause first.",
+    "suits": ["Lawyers", "Policy people", "Engineers"],
     "links": [
       { "text": "Does Distributed Training Undermine Compute Governance?", "url": "https://arxiv.org/abs/2605.29359" }
     ]
@@ -3159,7 +3181,7 @@
     "status": "open",
     "done_when": "An expert who reads it cannot name one that is missing.",
     "rough_size": "One numbered list, with a source for each.",
-    "first_step": "Start with the ones named in this branch, then search the verification papers for more.",
+    "first_step": "Start with training spread across many sites, later tuning, learning from another model and home graphics cards. Then search the linked papers for more.",
     "suits": ["Researchers", "Engineers"],
     "links": [
       { "text": "How to Catch a GPU", "url": "https://arxiv.org/pdf/2607.22619" },
@@ -3202,7 +3224,7 @@
     "why": "The authors of How to Catch a GPU left this question open.",
     "done_when": "You can say whether it is a real risk, and show the sum behind it.",
     "rough_size": "One page.",
-    "first_step": "Work out how many calculations one common card does in a month.",
+    "first_step": "Work out how many calculations one common card does in a month. Compare that with MIRI's limit of 10^24 FLOP, the total calculations in a training run.",
     "suits": ["Engineers", "Researchers"],
     "links": [
       { "text": "How to Catch a GPU", "url": "https://arxiv.org/pdf/2607.22619" }
@@ -3230,7 +3252,7 @@
     "status": "waiting",
     "done_when": "Every way around the limits on the list has a draft clause.",
     "rough_size": "A few lines each.",
-    "waiting_on": ["B13"],
+    "waiting_on": ["B13", "B14", "B15", "B16"],
     "suits": ["Lawyers", "Engineers"]
   },
   {
@@ -3260,7 +3282,7 @@
     "status": "open",
     "done_when": "You know which kinds of project the list leaves unclear.",
     "rough_size": "About twenty projects.",
-    "first_step": "Pick a few projects each from medicine, science, business and universities, and check each one against the list in MIRI's draft.",
+    "first_step": "Pick a few projects each from medicine, science, business and universities. Check each one against MIRI's draft: Articles IV, V and VIII say what stays allowed.",
     "suits": ["Researchers", "Anyone"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
@@ -3304,7 +3326,7 @@
     "status": "open",
     "done_when": "On projects they were not written from, they give the answer a careful person would.",
     "rough_size": "About ten questions.",
-    "first_step": "Take a few projects and write down what you needed to know to decide.",
+    "first_step": "Take a few projects, decide each one using MIRI's draft agreement, and write down what you needed to know.",
     "suits": ["Writers", "Engineers"],
     "links": [
       { "text": "Decision charts: is this project human subjects research?", "url": "https://www.hhs.gov/ohrp/regulations-and-policy/decision-charts-2018/index.html" }
@@ -3325,7 +3347,7 @@
     "parent": "B24",
     "title": "Set up a way to settle the hard cases",
     "status": "waiting",
-    "done_when": "A company with a hard case can see whom to ask, how fast it hears back and who hears appeals. The first real questions have had an answer in the time promised.",
+    "done_when": "A company with a hard case can see whom to ask, how fast it hears back and who hears appeals. A few test cases have had an answer in the time promised.",
     "rough_size": "For example, a small help desk with one page of rules.",
     "waiting_on": ["B26"],
     "suits": ["Policy people", "Lawyers", "Engineers"]
@@ -3434,9 +3456,9 @@
     "title": "List the training methods anyone may use",
     "status": "open",
     "why": "MIRI's draft lets mid-size runs use approved methods only.",
-    "done_when": "A lab planning a mid-size run can look up whether its method is approved.",
+    "done_when": "A lab planning a mid-size run can look up whether its method is on the proposed list, and why.",
     "rough_size": "About 20 published methods to start with.",
-    "first_step": "Start with methods published before 2025.",
+    "first_step": "Read what MIRI's draft says about approved methods. Then sort a few methods published before 2025.",
     "suits": ["Engineers"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
@@ -3449,7 +3471,7 @@
     "status": "waiting",
     "done_when": "Each has said in their own words what every definition covers, and any they read differently has been rewritten until they agree.",
     "rough_size": "About a day for each of them.",
-    "waiting_on": ["B18", "B35", "B32"],
+    "waiting_on": ["B12", "B18", "B22", "B30", "B32", "B35"],
     "suits": ["Engineers", "Lawyers"]
   },
   {
@@ -3520,17 +3542,17 @@
   {
     "id": "B44",
     "parent": "B39",
-    "title": "Get treaty lawyers from several countries to mark up the draft",
+    "title": "Get treaty lawyers from several countries to mark up MIRI's draft treaty",
     "status": "open",
     "done_when": "One more lawyer has sent comments that can be published. Repeat until the US, China and others are covered.",
     "rough_size": "About three countries to start with.",
-    "first_step": "Write to the international law clinics at a few universities.",
+    "first_step": "Send MIRI's draft agreement to the international law clinics at a few universities and ask for comments.",
     "suits": ["Organizers", "Lawyers"]
   },
   {
     "id": "B45",
     "parent": "B39",
-    "title": "Write the next version",
+    "title": "Write the next version of MIRI's draft treaty",
     "status": "waiting",
     "done_when": "It answers every comment, and each change has a note.",
     "waiting_on": ["B43", "B44"],
@@ -3577,7 +3599,7 @@
     "done_when": "For each type of chip, it is clear how it is destroyed, who watches and what they sign.",
     "rough_size": "A few pages.",
     "first_step": "Ask an electronics recycler how servers are destroyed today.",
-    "suits": ["Engineers", "Anyone"],
+    "suits": ["Engineers", "Policy people"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
     ]
@@ -3632,18 +3654,19 @@
     "first_step": "Read the summary of the Sanders-Casar bill in the US next to MIRI's short version. Then do the same with the UK's Artificial Superintelligence Bill.",
     "suits": ["Lawyers", "Policy people"],
     "links": [
-      { "text": "Summary of the bill", "url": "https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf" },
-      { "text": "MIRI's short version", "url": "https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/" }
+      { "text": "Summary of the Sanders and Casar bill", "url": "https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf" },
+      { "text": "MIRI's short version", "url": "https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/" },
+      { "text": "Stages and versions of the UK bill", "url": "https://bills.parliament.uk/bills/4288" }
     ]
   },
   {
     "id": "B55",
     "parent": "B53",
-    "title": "Outline a model law any country could adapt",
+    "title": "Outline a model law for the pause treaty that any country could adapt",
     "status": "open",
     "done_when": "A drafter in any country can see what the law has to contain.",
     "rough_size": "One page of headings, with a sentence under each.",
-    "first_step": "Start from the legislation kit that the chemical weapons body offers its members.",
+    "first_step": "Set the legislation kit that the chemical weapons body offers its members beside MIRI's draft agreement.",
     "suits": ["Lawyers", "Policy people"],
     "links": [
       { "text": "The chemical weapons body's legislation kit", "url": "https://www.opcw.org/fileadmin/OPCW/LAO/article_VII/OPCW_National_Implementation_Kit.pdf" },
@@ -3666,7 +3689,7 @@
     "title": "Adapt the model law to each key country, one at a time",
     "status": "waiting",
     "done_when": "One more draft fits its country's law, and a lawyer there agrees. Start with the US and China, then repeat until each key country has one.",
-    "waiting_on": ["B56"],
+    "waiting_on": ["B56", "B58", "B59", "B60", "B61"],
     "suits": ["Lawyers"]
   },
   {
@@ -3701,7 +3724,7 @@
   {
     "id": "B60",
     "parent": "B53",
-    "title": "Compare the routes through US law",
+    "title": "Compare the ways the US could approve a pause agreement",
     "status": "open",
     "done_when": "A reader can see what each route takes, and how easily it could be undone.",
     "rough_size": "Two pages on a treaty, an act of Congress and an executive agreement.",
@@ -3715,7 +3738,7 @@
   {
     "id": "B61",
     "parent": "B53",
-    "title": "Work out how China would put the treaty into law",
+    "title": "Work out how China would put a pause treaty into law",
     "status": "open",
     "done_when": "A reader can see who approves it, and which laws would have to change.",
     "rough_size": "Two pages.",
@@ -3729,8 +3752,9 @@
   {
     "id": "B62",
     "parent": "B53",
-    "title": "Check whether limits on publishing research would survive in court",
+    "title": "Check whether limits on publishing AI research would survive in US courts",
     "status": "open",
+    "why": "MIRI's draft bans some AI research, so a law that carries it out may limit what can be published.",
     "done_when": "A drafter knows which limits would likely survive and which would not.",
     "rough_size": "About four pages.",
     "first_step": "Read Bernstein v. United States and Junger v. Daley, two cases about publishing encryption code. The Bernstein opinion was later withdrawn, so check how much weight it still carries.",
@@ -3751,7 +3775,7 @@
   {
     "id": "B64",
     "parent": "B63",
-    "title": "Write a day-by-day timeline",
+    "title": "Write a day-by-day timeline for the first 120 days of the treaty",
     "status": "open",
     "done_when": "Every step up to day 120 has a date and an owner.",
     "rough_size": "Two pages.",
@@ -3872,7 +3896,7 @@
   {
     "id": "B75",
     "parent": "B73",
-    "title": "Compare ways of voting",
+    "title": "Compare ways of voting in the body that would run the pause",
     "status": "open",
     "done_when": "A reader can see who could block what under each.",
     "rough_size": "Two pages on about three ways.",
@@ -3887,8 +3911,9 @@
   {
     "id": "B76",
     "parent": "B73",
-    "title": "Work out which seats other countries get",
+    "title": "Work out which council seats go to countries besides the US and China",
     "status": "open",
+    "why": "The body that runs the agreement would have a council, and smaller members need to see how they would be heard.",
     "done_when": "Each seat has a reason that a country left out would understand.",
     "rough_size": "One proposal.",
     "first_step": "List the countries that matter most for chips, data centers and funding.",
@@ -3933,8 +3958,9 @@
   {
     "id": "B80",
     "parent": "B79",
-    "title": "Estimate how many inspectors it needs",
+    "title": "Estimate how many inspectors the new body needs",
     "status": "open",
+    "why": "The body that runs the agreement would send inspectors to large data centers.",
     "done_when": "Someone who disagrees can change an assumption and get a new number.",
     "rough_size": "One page.",
     "first_step": "Start from the 101 sites in Epoch AI's data center hub and decide how many visits each needs in a year.",
@@ -3948,9 +3974,9 @@
     "parent": "B79",
     "title": "Write a first-year budget",
     "status": "waiting",
-    "done_when": "A funder can see what the first year costs and what it pays for.",
-    "rough_size": "One page with staff, travel, equipment and offices.",
-    "waiting_on": ["B80"],
+    "done_when": "A funder can see what the first year of the small interim office costs, and a finance ministry can see the same for the full body.",
+    "rough_size": "One page for each, with staff, travel, equipment and offices.",
+    "waiting_on": ["B80", "B90"],
     "suits": ["Policy people"]
   },
   {
@@ -3959,7 +3985,7 @@
     "title": "Write the first job descriptions",
     "status": "open",
     "done_when": "A good candidate can tell whether to apply.",
-    "rough_size": "One page each for the head of inspections, the keeper of the chip register and a site inspector.",
+    "rough_size": "One page each for the director of the interim office, the head of inspections, the keeper of the chip register and a site inspector.",
     "first_step": "Start with the head of inspections. Borrow from a job advert for a nuclear inspector.",
     "suits": ["Writers", "Policy people"],
     "links": [
@@ -3991,6 +4017,7 @@
     "parent": "B83",
     "title": "Write limits on watching individual researchers",
     "status": "open",
+    "why": "The agreement may limit some AI research, so the body that checks it could end up watching individual people.",
     "done_when": "A researcher can see what will never be watched, and how to appeal.",
     "rough_size": "One page.",
     "first_step": "Go through the 28 methods in MIRI's study of research checks and mark the ones that touch individuals.",
@@ -4033,9 +4060,9 @@
   {
     "id": "B89",
     "parent": "B88",
-    "title": "See how other bodies started small",
+    "title": "See how other treaty bodies started small",
     "status": "open",
-    "done_when": "You can say what bodies like this got done before their treaty took effect.",
+    "done_when": "You can say what other treaty bodies got done before their treaty took effect.",
     "rough_size": "Two pages.",
     "first_step": "Read how the Preparatory Commission for the nuclear test ban was set up.",
     "suits": ["Researchers", "Policy people"],
@@ -4049,6 +4076,7 @@
     "parent": "B88",
     "title": "Write the founding document for a small interim office",
     "status": "open",
+    "why": "An agreement to pause AI training needs a body to run it. A small office could start the work before the treaty is signed.",
     "done_when": "It says what the office may do before any treaty is signed, and a host could sign it.",
     "rough_size": "Two pages.",
     "first_step": "List a few jobs it could do with ten people.",
@@ -4083,7 +4111,7 @@
     "parent": "B88",
     "title": "Find a director",
     "status": "waiting",
-    "done_when": "One person has agreed to start once there is money.",
+    "done_when": "One person has agreed to start once there is money. If someone says no, note why and ask the next.",
     "waiting_on": ["B90", "B82"],
     "suits": ["Organizers"]
   },
@@ -4139,7 +4167,7 @@
   {
     "id": "B99",
     "parent": "B97",
-    "title": "List what a key country gains and loses",
+    "title": "List what a key country gains and loses by joining the agreement",
     "status": "open",
     "done_when": "Someone who knows the country finds the page fair. Repeat until each key country has one.",
     "rough_size": "One page per country, for about eight countries.",
@@ -4149,11 +4177,11 @@
   {
     "id": "B100",
     "parent": "B97",
-    "title": "Draft an offer for each country",
+    "title": "Draft an offer to each key country for joining the agreement",
     "status": "waiting",
     "done_when": "A negotiator could put each one on the table.",
     "rough_size": "About half a page per country.",
-    "waiting_on": ["B99"],
+    "waiting_on": ["B99", "B101", "B102"],
     "suits": ["Policy people"]
   },
   {
@@ -4201,7 +4229,7 @@
   {
     "id": "B105",
     "parent": "B104",
-    "title": "Write the rule on trading chips with countries outside",
+    "title": "Write the rule on trading chips with countries outside the agreement",
     "status": "open",
     "done_when": "The drafters have an article they could put into the text, and it leaves countries outside a reason to join.",
     "rough_size": "One article.",
@@ -4214,7 +4242,7 @@
   {
     "id": "B106",
     "parent": "B104",
-    "title": "Estimate how long an outsider could keep training",
+    "title": "Estimate how long a country outside the agreement could keep training AI",
     "status": "waiting",
     "done_when": "You can say how long an outsider could go on without new chips, and what that rests on.",
     "rough_size": "Two pages.",
@@ -4231,10 +4259,10 @@
   {
     "id": "B108",
     "parent": "B107",
-    "title": "Compare the export rules suppliers have today",
+    "title": "Compare the export rules that chip suppliers have today",
     "status": "open",
     "done_when": "A reader can see what each place blocks, and for whom.",
-    "rough_size": "One table.",
+    "rough_size": "One table, covering the main places that make AI chips or the machines for making them.",
     "first_step": "Start with the US and the Netherlands.",
     "suits": ["Researchers", "Lawyers"],
     "links": [
@@ -4294,7 +4322,7 @@
   {
     "id": "B114",
     "parent": "B112",
-    "title": "Write the steps from question to penalty",
+    "title": "Write the steps from a suspected breach to a penalty",
     "status": "open",
     "done_when": "For each step, it is clear who decides and by when.",
     "rough_size": "One page.",
@@ -4307,7 +4335,7 @@
   {
     "id": "B115",
     "parent": "B112",
-    "title": "Play through realistic cases",
+    "title": "Play through realistic cases of a member breaking the agreement",
     "status": "waiting",
     "done_when": "You know where the steps get stuck.",
     "rough_size": "About five cases, half a page each.",
@@ -4361,7 +4389,7 @@
   {
     "id": "B120",
     "parent": "B117",
-    "title": "Make each condition for ending it something you can check",
+    "title": "Make each condition for ending the pause something you can check",
     "status": "open",
     "done_when": "For each condition, two people would agree on whether it has been met.",
     "rough_size": "One test for each, and the result that would satisfy it.",
@@ -4546,7 +4574,7 @@
     "parent": "B135",
     "title": "Find two labs willing to swap training notices",
     "status": "waiting",
-    "done_when": "Both have agreed on the form.",
+    "done_when": "Both have agreed on the form. If a lab says no, note why and ask the next.",
     "waiting_on": ["B132"],
     "suits": ["Policy people"]
   },
@@ -4607,6 +4635,7 @@
     "status": "waiting",
     "done_when": "A public note says what was confirmed.",
     "waiting_on": ["B141"],
+    "waiting_on_other": "Both governments signing",
     "suits": ["Engineers", "Policy people"]
   },
   {
@@ -4665,7 +4694,8 @@
     "first_step": "Download Epoch AI's chip sales and site files and subtract one from the other.",
     "suits": ["Researchers"],
     "links": [
-      { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" }
+      { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" },
+      { "text": "Epoch AI's data on chip sales", "url": "https://epoch.ai/data/ai-chip-sales" }
     ]
   },
   {
@@ -4691,7 +4721,8 @@
     "date": "December 2026",
     "details": "Free files on chip sales and on the chips at each known site.",
     "links": [
-      { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" }
+      { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" },
+      { "text": "Epoch AI's data on chip sales", "url": "https://epoch.ai/data/ai-chip-sales" }
     ]
   },
   {
@@ -4744,9 +4775,9 @@
     "parent": "C8",
     "title": "Run the spot check and publish the count",
     "status": "waiting",
-    "done_when": "There is one number with an error range, and a list of who did not answer.",
+    "done_when": "There is one number with an error range, and a list of who did not answer or did not allow a check.",
     "waiting_on": ["C10", "C11"],
-    "suits": ["Researchers"]
+    "suits": ["Researchers", "Organizers"]
   },
   {
     "id": "C13",
@@ -4937,7 +4968,7 @@
     "parent": "C23",
     "title": "Put the first real chips on the register",
     "status": "waiting",
-    "done_when": "One owner has listed a server with real AI chips.",
+    "done_when": "One owner has listed a server with real AI chips. If an owner says no, note why and ask the next.",
     "rough_size": "One server.",
     "waiting_on": ["C28"],
     "suits": ["Organizers", "Engineers"]
@@ -5067,9 +5098,9 @@
   {
     "id": "C42",
     "parent": "C40",
-    "title": "Ask small cluster owners what moving would take",
+    "title": "Ask small cluster owners what moving to a shared site would take",
     "status": "open",
-    "done_when": "You know what would stop a small owner from moving its chips.",
+    "done_when": "You know what would stop a small owner from moving its AI chips to a shared site that inspectors can visit.",
     "rough_size": "About two good answers, after asking five owners.",
     "first_step": "Write to your nearest university computing center.",
     "suits": ["Anyone", "Researchers"],
@@ -5394,6 +5425,7 @@
     "done_when": "You know what it misses when a full rack is running.",
     "rough_size": "About a day's run.",
     "waiting_on": ["C64"],
+    "waiting_on_other": "Someone who will lend a full rack for the test",
     "suits": ["Engineers"]
   },
   {
@@ -5404,7 +5436,7 @@
     "done_when": "One more link at a real site has been watched, and the sorting matches what the owner knows it ran. Repeat until every link in and out has been covered.",
     "rough_size": "About an hour per link.",
     "waiting_on": ["C70", "C71"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers", "Organizers"]
   },
   {
     "id": "C73",
@@ -5580,9 +5612,9 @@
   {
     "id": "C88",
     "parent": "C85",
-    "title": "Report how far each prototype has got",
+    "title": "Report how far each prototype for checking AI chips has got",
     "status": "open",
-    "done_when": "Anyone can see which are working, in testing or stopped, and when that was last checked.",
+    "done_when": "Anyone can see which prototypes are working, in testing or stopped, and when that was last checked.",
     "rough_size": "One line per project.",
     "first_step": "Find out which teams the Survival and Flourishing Fund backed in its 2024 round, and ask each.",
     "suits": ["Engineers", "Anyone"],
@@ -5593,9 +5625,9 @@
   {
     "id": "C89",
     "parent": "C85",
-    "title": "Design a check for chips with no built-in security",
+    "title": "Design a way to check what a chip with no built-in security was used for",
     "status": "open",
-    "done_when": "An engineer agrees that it would work with nothing but equipment outside the chip.",
+    "done_when": "An engineer agrees that it would show what the chip was used for, with nothing but equipment outside the chip.",
     "rough_size": "Two pages.",
     "first_step": "Read what How to Catch a GPU says about off-chip checks.",
     "suits": ["Engineers"],
@@ -5606,11 +5638,12 @@
   {
     "id": "C90",
     "parent": "C85",
-    "title": "Get outsiders to try to break one of the prototypes",
+    "title": "Get outsiders to try to break a prototype for checking AI chips",
     "status": "waiting",
     "done_when": "Skilled teams from at least two countries have tried, and it is public what happened.",
     "rough_size": "For example, an open contest.",
     "waiting_on": ["C88"],
+    "waiting_on_other": "A working prototype whose makers agree to have it attacked",
     "suits": ["Engineers", "Organizers"],
     "links": [
       { "text": "DARPA's contest to break its secure hardware", "url": "https://www.darpa.mil/news/2021/feet-bug-bounty-hardware" }
@@ -5621,7 +5654,7 @@
     "parent": "C85",
     "title": "Find a data center willing to try a prototype",
     "status": "waiting",
-    "done_when": "One owner has agreed in writing.",
+    "done_when": "One owner has agreed in writing. If one says no, note why and ask the next.",
     "waiting_on": ["C90"],
     "suits": ["Organizers", "Engineers"]
   },
@@ -5732,7 +5765,7 @@
     "done_when": "People from both countries have passed a test set beforehand.",
     "rough_size": "About six people from two countries.",
     "waiting_on": ["C100"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers", "Engineers"]
   },
   {
     "id": "C102",
@@ -5758,11 +5791,11 @@
   {
     "id": "C104",
     "parent": "C102",
-    "title": "List what data center owners will not show",
+    "title": "List what data center owners will not show an inspector",
     "status": "open",
     "done_when": "You know what owners guard most, in their own words.",
-    "rough_size": "About two operators.",
-    "first_step": "Write to one operator with five yes-or-no questions.",
+    "rough_size": "About two good answers, after asking five operators.",
+    "first_step": "Write to one operator with three short questions about what an inspector could and could not see.",
     "suits": ["Researchers", "Anyone"],
     "links": [
       { "text": "Why data center operators resist sharing site data", "url": "https://network.uptimeinstitute.com/sites/default/files/attachments/2025/03/Uptime%20Institute%20observations%20of%20the%20Information%20and%20KPI%20reporting%20process_0.pdf" },
@@ -6021,7 +6054,7 @@
     "status": "open",
     "done_when": "You can say how closely the number of cooling units follows power use at sites where both are known.",
     "rough_size": "About ten sites.",
-    "first_step": "Check whether free satellite images are sharp enough at one site from Epoch AI's hub.",
+    "first_step": "Pick one site from Epoch AI's hub and look for an image sharp enough to count its cooling units. If free satellite images are too coarse, try aerial photos.",
     "suits": ["Anyone"],
     "links": [
       { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" },
@@ -6031,7 +6064,7 @@
   {
     "id": "C127",
     "parent": "C122",
-    "title": "Measure how often each sign is right",
+    "title": "Measure how often each visible sign of a data center is right",
     "status": "waiting",
     "done_when": "People checking images know which signs to trust and which ones mislead.",
     "rough_size": "One ranked list, tested on the benchmark.",
@@ -6184,9 +6217,9 @@
   {
     "id": "C140",
     "parent": "C139",
-    "title": "Find load data that can be used",
+    "title": "Find power use data that can help spot data centers",
     "status": "open",
-    "done_when": "Someone could build a tool from it, and the terms allow that.",
+    "done_when": "Someone could build a tool from it that spots data centers, and the terms allow that.",
     "rough_size": "About three regions, with hourly data or better.",
     "first_step": "Start with UK Power Networks, which publishes half-hourly data by substation and load curves of nearly 100 unnamed data centers. Totals for a whole region are too coarse to point to one site.",
     "suits": ["Researchers", "Engineers"],
@@ -6234,7 +6267,7 @@
     "parent": "C139",
     "title": "Get one grid operator to try the tool",
     "status": "waiting",
-    "done_when": "One operator has run it on its own data and followed up on what it flagged. You know whether it is ready for others.",
+    "done_when": "One operator has run it on its own data and followed up on what it flagged. You know whether it is ready for others. If one says no, note why and ask the next.",
     "waiting_on": ["C143"],
     "suits": ["Engineers", "Organizers"]
   },
@@ -6282,7 +6315,7 @@
   {
     "id": "C149",
     "parent": "C146",
-    "title": "Check whether other key countries keep such a register",
+    "title": "Check which key countries keep a register of large power users",
     "status": "open",
     "done_when": "You know which key countries have one and which do not.",
     "rough_size": "About ten countries.",
@@ -6296,9 +6329,9 @@
   {
     "id": "C150",
     "parent": "C146",
-    "title": "Draft a rule on unexplained loads",
+    "title": "Draft a rule for registering large power users and reporting unexplained power use",
     "status": "waiting",
-    "done_when": "An operator knows what counts, who reports it and to whom.",
+    "done_when": "A grid operator knows who goes on the register, what counts as unexplained use, who reports it and to whom.",
     "rough_size": "One page.",
     "waiting_on": ["C149"],
     "suits": ["Lawyers", "Policy people"]
@@ -6331,20 +6364,21 @@
     "parent": "C153",
     "title": "See what customs data shows about AI servers",
     "status": "open",
-    "why": "These codes cover all computers and parts, so the result is an upper limit.",
+    "why": "The customs codes for AI servers cover all computers and parts, so the result is an upper limit.",
     "done_when": "You can say what the data shows, what it hides and where to get records of single shipments.",
     "rough_size": "One country's imports for 2025.",
     "first_step": "Look up codes 8471 and 8473 in the UN's Comtrade database.",
     "suits": ["Researchers"],
     "links": [
       { "text": "UN Comtrade search page", "url": "https://comtrade.un.org/en/trade-statistics" },
-      { "text": "Guide to tracking weapons-related goods through trade data", "url": "https://fas.org/wp-content/uploads/media/Tracking-Proliferation-through-Trade-Data.pdf" }
+      { "text": "Guide to tracking weapons-related goods through trade data", "url": "https://fas.org/wp-content/uploads/media/Tracking-Proliferation-through-Trade-Data.pdf" },
+      { "text": "Epoch AI's estimates of chip imports, from customs records", "url": "https://epoch.ai/data/ai-chip-imports-documentation" }
     ]
   },
   {
     "id": "C155",
     "parent": "C153",
-    "title": "Write down what makes an order suspicious",
+    "title": "Write down what makes an order of AI chips or servers suspicious",
     "status": "open",
     "done_when": "Someone who knows the trade finds each rule sensible, and each has a real example.",
     "rough_size": "About ten rules.",
@@ -6376,6 +6410,7 @@
     "done_when": "You know how many of the benchmark cases they catch, and someone has looked at what else they flag.",
     "rough_size": "About the ten most suspicious shipments by hand.",
     "waiting_on": ["C154", "C155", "C156"],
+    "waiting_on_other": "Access to one country's records of single shipments",
     "suits": ["Engineers", "Researchers"]
   },
   {
@@ -6411,9 +6446,9 @@
   {
     "id": "C161",
     "parent": "C159",
-    "title": "Ask suppliers what they already record",
+    "title": "Ask suppliers what they already record about large orders",
     "status": "waiting",
-    "done_when": "You know what they could report without extra work.",
+    "done_when": "You know what they could report about large orders without extra work.",
     "rough_size": "About five suppliers.",
     "waiting_on": ["C160"],
     "suits": ["Organizers", "Policy people"]
@@ -6421,7 +6456,7 @@
   {
     "id": "C162",
     "parent": "C159",
-    "title": "Draft a rule for reporting large orders",
+    "title": "Draft a rule for reporting large orders of parts for AI clusters",
     "status": "waiting",
     "done_when": "A supplier knows what counts as large, who reports it and to whom.",
     "rough_size": "One page.",
@@ -6434,9 +6469,9 @@
   {
     "id": "C163",
     "parent": "C159",
-    "title": "Find a place that would receive the reports",
+    "title": "Find an organization to receive the reports of large orders",
     "status": "waiting",
-    "done_when": "One organization has agreed to keep them safe.",
+    "done_when": "One organization has agreed to receive the reports and keep them safe.",
     "waiting_on": ["C162"],
     "suits": ["Organizers"]
   },
@@ -6471,6 +6506,7 @@
     "parent": "C166",
     "title": "Design an international tip line",
     "status": "open",
+    "why": "People inside a lab or a hidden data center may be the first to know that a pause is being broken.",
     "done_when": "An insider can see who answers, how they stay safe and what happens next.",
     "rough_size": "About three pages.",
     "first_step": "Compare how existing bodies take reports from insiders.",
@@ -6538,7 +6574,7 @@
     "parent": "C172",
     "title": "List countries that have sheltered whistleblowers",
     "status": "open",
-    "done_when": "The drafters can see what made shelter possible each time.",
+    "done_when": "Whoever drafts a safe-haven clause for insiders can see what made shelter possible each time.",
     "rough_size": "About five cases, with who, where and under what rule.",
     "first_step": "Start with cases from nuclear and chemical weapons programs.",
     "suits": ["Researchers", "Lawyers"],
@@ -6593,10 +6629,10 @@
   {
     "id": "C178",
     "parent": "C176",
-    "title": "Make a second, independent estimate of the smallest visible site",
+    "title": "Make a second, independent estimate of the smallest site satellites can see",
     "status": "open",
     "done_when": "There is a second number, and you can say why it differs from the first.",
-    "first_step": "Repeat the estimate with sites from Epoch AI's hub.",
+    "first_step": "Read the first estimate, under \"Estimate the smallest site satellites reliably see\". Then make your own with sites from Epoch AI's hub.",
     "suits": ["Researchers"],
     "links": [
       { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" },
@@ -6606,9 +6642,9 @@
   {
     "id": "C179",
     "parent": "C176",
-    "title": "Work out what a 10-megawatt site could train",
+    "title": "Work out how small a site could still train a banned model",
     "status": "open",
-    "done_when": "You can say whether it could break MIRI's limit, and show the sum.",
+    "done_when": "You can say how small a site could be and still break the limit on training runs in MIRI's draft agreement, and show the sum.",
     "rough_size": "One page.",
     "first_step": "Check this rough sum, then redo it for 1,000 and 100 chips: 10,000 H100s running for a year do about 10^26 calculations, a hundred times MIRI's proposed limit.",
     "suits": ["Engineers", "Researchers"],
@@ -6649,9 +6685,9 @@
   {
     "id": "C183",
     "parent": "C182",
-    "title": "Find out which clues tell real sites from lookalikes",
+    "title": "Find out which clues tell large AI data centers from lookalikes",
     "status": "open",
-    "done_when": "For each clue, you can see how often it points to a real site and how often to a lookalike.",
+    "done_when": "For each clue, you can see how often it points to a real data center and how often to a lookalike.",
     "rough_size": "For example, about ten of each, against images, power, permits and purchases.",
     "first_step": "Pick a few sites from Epoch AI's hub and a few large factories, and fill in what is public.",
     "suits": ["Researchers", "Anyone"],
@@ -6673,7 +6709,7 @@
     "parent": "C182",
     "title": "Write how a lead gets checked",
     "status": "open",
-    "done_when": "Someone with a lead knows who looks, in what order, and when it goes to inspectors.",
+    "done_when": "Someone with a lead on a hidden data center knows who looks, in what order, and when it goes to inspectors.",
     "rough_size": "One page.",
     "first_step": "Look at how investigative journalists confirm a location from public sources.",
     "suits": ["Researchers", "Policy people"],
@@ -6689,7 +6725,7 @@
     "status": "waiting",
     "done_when": "Every strong lead was closed or passed on before a site could have finished a banned run. If one took too long, fix the process and repeat.",
     "rough_size": "About a month.",
-    "waiting_on": ["C184", "C185"],
+    "waiting_on": ["C184", "C185", "C179"],
     "suits": ["Organizers", "Researchers"]
   },
   {
@@ -6765,7 +6801,8 @@
     "parent": "C191",
     "title": "List the code changes a review tool has to catch",
     "status": "open",
-    "done_when": "The builders know what the tool has to catch first.",
+    "why": "A tool that reviews a lab's code could show that the code is clean without the lab sharing it.",
+    "done_when": "Someone building such a tool knows what it has to catch first.",
     "rough_size": "About twenty banned changes, sorted by how hard they are to spot.",
     "first_step": "Start with the research that MIRI's draft would ban.",
     "suits": ["Engineers"],
@@ -6900,11 +6937,11 @@
   {
     "id": "C206",
     "parent": "C202",
-    "title": "Rank the tools to build first",
+    "title": "Rank the tools for checking a pause by what to build first",
     "status": "open",
     "done_when": "A funder can see what to pay for first, and why.",
     "rough_size": "About ten tools, each with a rough cost.",
-    "first_step": "Compare the 2025 report's early-start list with the tech map.",
+    "first_step": "Compare the early-start list in \"Mechanisms to Verify International Agreements About AI Development\" with the tech map.",
     "suits": ["Engineers", "Policy people"],
     "links": [
       { "text": "Mechanisms to Verify International Agreements About AI Development", "url": "https://arxiv.org/pdf/2506.15867" },
@@ -6960,7 +6997,7 @@
   {
     "id": "C211",
     "parent": "C209",
-    "title": "List what a shared test site needs",
+    "title": "List what a shared test site for verification tools needs",
     "status": "open",
     "done_when": "A group with a tool can tell whether it would fit.",
     "rough_size": "One page on chips, sensors, network and who can use it.",
@@ -7005,9 +7042,10 @@
     "parent": "C213",
     "title": "Propose a pilot between two friendly governments",
     "status": "open",
+    "why": "Two governments that trust each other can try out the checks for an AI agreement before rivals have to rely on them.",
     "done_when": "Both governments have a proposal they could say yes to.",
     "rough_size": "Two pages.",
-    "first_step": "Pick two governments and find one official in each. Then build on the Dutch demo: who hosts, what is checked and for how long.",
+    "first_step": "Read the report on the Dutch government's test. Then pick two governments, and draft who hosts, what is checked and for how long. Look for one official in each to show it to.",
     "suits": ["Policy people", "Engineers"],
     "links": [
       { "text": "How the UK and Norway tested warhead checks together", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" },
@@ -7017,18 +7055,18 @@
   {
     "id": "C216",
     "parent": "C213",
-    "title": "Get a yes from both",
+    "title": "Get both governments to agree to the pilot",
     "status": "waiting",
-    "done_when": "Each has named an official in charge.",
+    "done_when": "Each has named an official in charge. If one says no, note why, ask another government and repeat.",
     "waiting_on": ["C215"],
     "suits": ["Policy people"]
   },
   {
     "id": "C217",
     "parent": "C213",
-    "title": "Pick the tools and the site",
+    "title": "Pick the tools and the site for the pilot",
     "status": "waiting",
-    "done_when": "Both have agreed to the same tools and the same site.",
+    "done_when": "Both governments have agreed to the same tools and the same site, and whoever runs the site has said yes.",
     "rough_size": "One page.",
     "waiting_on": ["C216", "C206"],
     "suits": ["Engineers", "Policy people"]
@@ -7040,7 +7078,7 @@
     "status": "waiting",
     "done_when": "Officials from both governments have used each agreed tool at the site. Anyone building a check can read what went wrong and why.",
     "rough_size": "One visit per tool, then one short report.",
-    "waiting_on": ["C217"],
+    "waiting_on": ["C217", "D38"],
     "suits": ["Engineers", "Organizers", "Writers"],
     "links": [
       { "text": "Lessons from the UK and Norway's warhead check trials", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
@@ -7129,7 +7167,7 @@
     "title": "Write an invitation to arms inspectors",
     "status": "open",
     "done_when": "A retired inspector has read it and would pass it on.",
-    "rough_size": "One page, sent to about twenty people.",
+    "rough_size": "One page.",
     "first_step": "List a few goals on this map that need their experience.",
     "suits": ["Writers"]
   },
@@ -7139,7 +7177,7 @@
     "title": "Write an invitation to grid engineers",
     "status": "open",
     "done_when": "A grid engineer has read it and would pass it on.",
-    "rough_size": "One page, sent to about twenty people.",
+    "rough_size": "One page.",
     "first_step": "Start with the goals under \"Spot them by their power use\".",
     "suits": ["Writers"]
   },
@@ -7149,7 +7187,7 @@
     "title": "Write an invitation to data center staff",
     "status": "open",
     "done_when": "Someone who works in a data center has read it and would pass it on.",
-    "rough_size": "One page, sent to about twenty people.",
+    "rough_size": "One page.",
     "first_step": "Start with the goals under \"Put inspectors on site\".",
     "suits": ["Writers"]
   },
@@ -7159,7 +7197,7 @@
     "title": "Write an invitation to chip supply chain experts",
     "status": "open",
     "done_when": "Someone from the chip industry has read it and would pass it on.",
-    "rough_size": "One page, sent to about twenty people.",
+    "rough_size": "One page.",
     "first_step": "Start with the goals under \"Know where the chips are\".",
     "suits": ["Writers"]
   },
@@ -7169,7 +7207,7 @@
     "title": "Write an invitation to China policy experts",
     "status": "open",
     "done_when": "A China specialist has read it and would pass it on.",
-    "rough_size": "One page, sent to about twenty people.",
+    "rough_size": "One page.",
     "first_step": "Start with the goals under \"Win over China\".",
     "suits": ["Writers", "Language skills"]
   },
@@ -7178,7 +7216,7 @@
     "parent": "D6",
     "title": "List the associations and events for each field",
     "status": "open",
-    "done_when": "You know where people in each field meet and read, and whom to write to.",
+    "done_when": "You know where arms inspectors, grid engineers, data center staff, chip supply chain experts and China policy experts meet and read, and whom to write to.",
     "rough_size": "About three per field.",
     "first_step": "Start with the field you know best.",
     "suits": ["Anyone", "Organizers"],
@@ -7215,6 +7253,7 @@
     "parent": "D1",
     "title": "Start a verification meetup in another city",
     "status": "open",
+    "why": "Verification means checking that countries and labs keep to a pause.",
     "done_when": "People came, and they want another one.",
     "rough_size": "About five people.",
     "first_step": "Pick a date and a free room, and invite a few people you know.",
@@ -7311,7 +7350,7 @@
     "parent": "D21",
     "title": "Write the first job adverts with a host group",
     "status": "waiting",
-    "done_when": "The group would post them as soon as there is money.",
+    "done_when": "A group has agreed to be the employer, and would post them as soon as there is money.",
     "rough_size": "About three adverts.",
     "waiting_on": ["D22"],
     "suits": ["Writers", "Organizers"]
@@ -7323,7 +7362,7 @@
     "status": "waiting",
     "done_when": "One round of requests is out, and you know how much is still missing. Repeat until the jobs are paid for.",
     "rough_size": "About five requests a round.",
-    "waiting_on": ["D23"],
+    "waiting_on": ["D23", "D32"],
     "suits": ["Organizers"]
   },
   {
@@ -7383,10 +7422,10 @@
     "parent": "D26",
     "title": "Write one shared funding pitch for a verification pilot",
     "status": "waiting",
-    "done_when": "The groups behind it would all sign it.",
-    "rough_size": "Two pages, signed by at least two groups.",
+    "done_when": "At least two groups that want the pilot to happen have signed it.",
+    "rough_size": "Two pages.",
     "waiting_on": ["C215", "D33"],
-    "suits": ["Writers", "Policy people"]
+    "suits": ["Writers", "Policy people", "Organizers"]
   },
   {
     "id": "D31",
@@ -7423,7 +7462,7 @@
   {
     "id": "D34",
     "parent": "D31",
-    "title": "Write the rules for a shared fund",
+    "title": "Write the rules for a shared fund that pays for open goals",
     "status": "open",
     "done_when": "A donor and an applicant can both see who decides, what it pays for and how fast.",
     "rough_size": "One page.",
@@ -7448,11 +7487,11 @@
   {
     "id": "D36",
     "parent": "D31",
-    "title": "Ask donors for the first money",
+    "title": "Ask donors for the first money for the shared fund",
     "status": "waiting",
     "done_when": "One round of requests is out, and you know how much is still missing. Repeat until the first goals can be paid for.",
     "rough_size": "About ten requests a round, for around $100,000.",
-    "waiting_on": ["D35", "D33"],
+    "waiting_on": ["D35", "D33", "D32"],
     "suits": ["Organizers"]
   },
   {
@@ -7472,7 +7511,7 @@
     "status": "waiting",
     "done_when": "One round of funders has been asked, and you know how much is still missing. Repeat until the pilot is paid for.",
     "rough_size": "About five funders a round.",
-    "waiting_on": ["D30"],
+    "waiting_on": ["D30", "D32"],
     "suits": ["Organizers"]
   },
   {
@@ -7502,7 +7541,7 @@
     "parent": "D39",
     "title": "Ask groups to use one wording",
     "status": "waiting",
-    "done_when": "Each group that wants the same thing has been asked to use the same sentence for it, and its answer is on record.",
+    "done_when": "There is one proposed sentence. Each group that wants the same thing has been asked to use it, and its answer is on record.",
     "rough_size": "About five groups to ask.",
     "waiting_on": ["D40"],
     "suits": ["Organizers"]
@@ -7552,7 +7591,7 @@
   {
     "id": "D46",
     "parent": "D43",
-    "title": "Write what a small shared office would do",
+    "title": "Write what a small shared office for groups working toward a pause would do",
     "status": "open",
     "done_when": "Groups can see what it would do for them and what it must not do.",
     "rough_size": "One page with about five jobs.",
@@ -7578,7 +7617,7 @@
     "status": "waiting",
     "done_when": "One round of requests is out, and you know how much is still missing. Repeat until the salaries are paid for.",
     "rough_size": "About five requests a round, for two people.",
-    "waiting_on": ["D47"],
+    "waiting_on": ["D47", "D32"],
     "suits": ["Organizers"]
   },
   {
