@@ -274,8 +274,6 @@ function apply(){
 }
 function go(){
   const k=location.hash.slice(1),r=by[k];
-  // Links from before December 28, 2026 used numbers like 1.3.3 for the goals.
-  if(!r&&/^\d|^(happen|design|work|grow)$/.test(k))return fetch('old-numbers.json').then(x=>x.json()).then(o=>{if(o[k])location.replace('#'+o[k])}).catch(()=>{});
   if(!r||!r.p)return;
   if($(k).hidden){state={s:'',fit:'',q:''};$('q').value='';$('fit').value='';apply()}
   for(let x=r;x&&x.p;x=by[x.p])$(x.k).querySelector('details').open=true;
