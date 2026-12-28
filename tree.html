@@ -155,8 +155,9 @@ footer .link{color:inherit;border:1.5px solid currentColor;border-radius:10px;pa
 <footer>
   <div class="wrap">
     <section class="wide">
-      <h2>Found a mistake or finished a goal?</h2>
-      <p><a href="https://github.com/oskarkraak/2000hours.org/issues/new" target="_blank" rel="noopener">Open an issue on GitHub</a> to suggest a fix or an addition, or to say that a goal is done. The small links under each task fill in the goal for you. If you can, add a public link to the result. You need a free GitHub account, and anyone can read what you post.</p>
+      <h2>Working on a goal, or found a mistake?</h2>
+      <p>The small links under each task open an issue on GitHub with the goal filled in. For anything else, <a href="https://github.com/oskarkraak/2000hours.org/issues/new" target="_blank" rel="noopener">open a new issue</a>. You need a free GitHub account, and anyone can read what you post.</p>
+      <p>If you start on a goal, say so, so that nobody does the same work without knowing. Once it is well under way, it can be marked as ongoing here, with your name and a link to your issue.</p>
       <p>To make the change yourself, edit <a href="https://github.com/oskarkraak/2000hours.org/blob/main/goals.json" target="_blank" rel="noopener">goals.json</a> and open a pull request.</p>
     </section>
     <section>
@@ -201,14 +202,13 @@ const row=(l,v)=>v?`<div><dt>${l}</dt><dd>${v}</dd></div>`:'';
 const srcs=r=>(r.links||[]).map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>`);
 const words=c=>ORDER.filter(s=>c[s]).map(s=>`${c[s]} ${s}`).join(', ');
 
-// The small links under a task. They open GitHub with the goal filled in, or list the issues that name its number.
-const REPO='https://github.com/oskarkraak/2000hours.org/issues';
-const issue=(r,title,body)=>`${REPO}/new?title=${encodeURIComponent(`${title} ${r.n}: ${r.t}`)}&body=${encodeURIComponent(`Goal: https://2000hours.org/tree.html#${r.k}\n\n${body}\n`)}`;
+// The small links under a task. They open a GitHub issue with the goal filled in.
+const issue=(r,title,ask)=>`https://github.com/oskarkraak/2000hours.org/issues/new?title=${encodeURIComponent(`${title} ${r.n}: ${r.t}`)}&body=${encodeURIComponent(`Goal: https://2000hours.org/tree.html#${r.k}\n\n${ask.map(x=>x+'\n\n').join('')}`)}`;
 const acts=r=>`<p class="acts">${[
-  ...(r.s==='done'?[]:[['I finished this',issue(r,'Finished',"Link to the result:\n\nAnything others should know:")]]),
-  ['Suggest fix',issue(r,'Change to','What should change, and why:\n\nPublic link, if there is one:')],
-  ['Updates',`${REPO}?q=${encodeURIComponent(`is:issue "${r.n}"`)}`,'Search GitHub for updates on this goal']
-].map(([t,u,tip])=>`<a href="${esc(u)}"${tip?` title="${tip}"`:''} target="_blank" rel="noopener">${t}</a>`).join('')}</p>`;
+  r.s==='open'&&["I'm on it",'Say that you are working on this',issue(r,'Working on',['Name or group to show on the page:','What you have done so far:','When you expect a result:','Help you could use:'])],
+  r.s!=='done'&&['I finished it','Say that this is done',issue(r,'Finished',['Link to the result:','Anything others should know:'])],
+  ['Suggest fix','Suggest a change to this entry',issue(r,'Change to',['What should change, and why:','Public link, if there is one:'])]
+].filter(Boolean).map(([t,tip,u])=>`<a href="${esc(u)}" title="${tip}" target="_blank" rel="noopener">${t}</a>`).join('')}</p>`;
 
 const card=r=>`<div class="card"><dl>${
   row('Who',r.who&&esc(r.who)+(r.asof?`. ${/^\d|^[A-Z][a-z]+ \d/.test(r.asof)?(r.s==='ongoing'?'Last seen ':'')+esc(r.asof):esc(r.asof)}`:''))+
