@@ -49,7 +49,12 @@
     "done_when": "You know whether and when each sponsor will file it, or that the office won't say.",
     "rough_size": "Two calls.",
     "first_step": "Call the offices of Sen. Sanders and Rep. Casar and ask for the staffer who handles AI.",
-    "suits": ["Anyone", "Policy people"]
+    "suits": ["Anyone", "Policy people"],
+    "links": [
+      { "text": "Summary of the Sanders and Casar bill", "url": "https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf" },
+      { "text": "Phone numbers for Sen. Sanders' offices", "url": "https://www.sanders.senate.gov/contact/" },
+      { "text": "Phone numbers for Rep. Casar's offices", "url": "https://casar.house.gov/contact" }
+    ]
   },
   {
     "number": "1.1.1.1.3",
@@ -167,7 +172,12 @@
     "done_when": "A member could file it as it is.",
     "rough_size": "One page.",
     "first_step": "Adapt the nuclear freeze resolution that the House passed in 1983 (H.J. Res. 13).",
-    "suits": ["Policy people", "Lawyers"]
+    "suits": ["Policy people", "Lawyers"],
+    "links": [
+      { "text": "The 1983 freeze resolution on Congress.gov", "url": "https://www.congress.gov/bill/98th-congress/house-joint-resolution/13" },
+      { "text": "The 1983 House vote, with a summary of the resolution", "url": "https://voteview.com/rollcall/RH0980083" },
+      { "text": "1982 briefing for Congress comparing freeze proposals", "url": "https://www.everycrsreport.com/files/19821206_IB82059_c4535ce73c35b8fa1bc2e780e7a6b887545925ec.pdf" }
+    ]
   },
   {
     "number": "1.1.1.3.2",
@@ -191,7 +201,12 @@
     "done_when": "Volunteers know which offices to call first, and what each member has said so far.",
     "rough_size": "About fifty names.",
     "first_step": "Start with your own state and look for statements since September 2026.",
-    "suits": ["Researchers", "Anyone"]
+    "suits": ["Researchers", "Anyone"],
+    "links": [
+      { "text": "What members of Congress have said about superintelligence", "url": "https://theaipn.org/issue/quotes/" },
+      { "text": "Tracker of every member's record on AI", "url": "https://congressaitracker.netlify.app/" },
+      { "text": "September 2026 letter on AI safety signed by 107 members", "url": "https://courtney.house.gov/sites/evo-subsites/courtney-evo.house.gov/files/evo-media-document/final-letter-to-johnson-on-ai-safety-compressed.pdf" }
+    ]
   },
   {
     "number": "1.1.1.3.3.2",
@@ -266,7 +281,10 @@
     "done_when": "Groups can see which districts have nobody.",
     "rough_size": "One table of the 435 districts.",
     "first_step": "Ask PauseAI US and ControlAI which districts their volunteers live in.",
-    "suits": ["Organizers", "Researchers"]
+    "suits": ["Organizers", "Researchers"],
+    "links": [
+      { "text": "Census maps of the new congressional districts", "url": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/congressional-districts.120th_Congress.html" }
+    ]
   },
   {
     "number": "1.1.1.4.3.3",
@@ -317,7 +335,12 @@
     "done_when": "A committee could act on it as it is, and knows whom to call as witnesses.",
     "rough_size": "One page and about five witnesses.",
     "first_step": "List the authors of the verification papers linked on this map, and pick the ones who explain things best.",
-    "suits": ["Policy people", "Writers"]
+    "suits": ["Policy people", "Writers"],
+    "links": [
+      { "text": "Letter from House members asking for AI hearings, August 2026", "url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/final-letter-to-speaker-johnson-requesting-ai-hearings.pdf" },
+      { "text": "How Senate committees choose and invite witnesses", "url": "https://www.everycrsreport.com/reports/98-336.html" },
+      { "text": "List of papers on checking AI, with authors", "url": "https://trustbutveri.fyi/sources/" }
+    ]
   },
   {
     "number": "1.1.1.4.6",
@@ -356,7 +379,10 @@
     "done_when": "It argues only from goals the administration has already stated, and someone who knows it well finds the case credible.",
     "rough_size": "Two pages.",
     "waiting_on": ["1.1.2.1"],
-    "suits": ["Policy people", "Writers"]
+    "suits": ["Policy people", "Writers"],
+    "links": [
+      { "text": "The administration's AI Action Plan, July 2025", "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf" }
+    ]
   },
   {
     "number": "1.1.2.3",
@@ -379,7 +405,11 @@
     "done_when": "You know whom to ask first, and what each has already said.",
     "rough_size": "About twenty names.",
     "first_step": "Search for op-eds and testimony on AI by retired generals, admirals and intelligence chiefs.",
-    "suits": ["Researchers", "Policy people"]
+    "suits": ["Researchers", "Policy people"],
+    "links": [
+      { "text": "2025 announcement naming officials who back a ban", "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/" },
+      { "text": "Survey of 111 national security experts on AI, 2026", "url": "https://securityandtechnology.org/wp-content/uploads/2026/09/AI-and-the-Future-of-National-Security-Survey-Findings.pdf" }
+    ]
   },
   {
     "number": "1.1.2.4.2",
@@ -388,7 +418,11 @@
     "done_when": "A retired official who cares about AI risk would sign it without changes.",
     "rough_size": "Half a page.",
     "first_step": "Read one past letter by retired officials on arms control and copy its tone.",
-    "suits": ["Writers", "Policy people"]
+    "suits": ["Writers", "Policy people"],
+    "links": [
+      { "text": "2010 letter by seven retired nuclear commanders", "url": "https://fas.org/publication/commanders" },
+      { "text": "2010 letter by 43 security leaders on New START", "url": "https://armscontrolcenter.org/43-national-security-leaders-senate-must-approve-new-start-asap/" }
+    ]
   },
   {
     "number": "1.1.2.4.3",
@@ -424,7 +458,11 @@
     "done_when": "You know whom to contact in each agency that would have a say, and what the office has said so far.",
     "rough_size": "About five agencies.",
     "first_step": "Start with the State Department and the Commerce Department.",
-    "suits": ["Researchers", "Policy people"]
+    "suits": ["Researchers", "Policy people"],
+    "links": [
+      { "text": "Who does what on AI security in the US government", "url": "https://horizonlaunchpad.substack.com/p/whos-doing-what-on-ai-security" },
+      { "text": "Guide to the State Department's AI offices", "url": "https://emergingtechpolicy.org/institutions/executive-branch/department-of-state/" }
+    ]
   },
   {
     "number": "1.1.2.5.3",
@@ -471,7 +509,11 @@
     "done_when": "People who vote differently would all sign it.",
     "rough_size": "One sentence, tried on about five people.",
     "first_step": "Draft three versions and ask five people who vote differently which one they would sign.",
-    "suits": ["Writers"]
+    "suits": ["Writers"],
+    "links": [
+      { "text": "Statement on Superintelligence", "url": "https://superintelligence-statement.org/" },
+      { "text": "Short pledge for city lawmakers on nuclear weapons", "url": "https://www.nuclearban.us/wp-content/uploads/2021/04/ICAN-City-Legislators-Pledge.pdf" }
+    ]
   },
   {
     "number": "1.1.3.3",
@@ -489,7 +531,11 @@
     "done_when": "The candidate has been asked, and the answer is on record.",
     "rough_size": "One event.",
     "first_step": "Find the next town hall near you and cut your question to 20 seconds.",
-    "suits": ["Anyone"]
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "How to ask a candidate a question on the record", "url": "https://afsc.org/your-guide-bird-dogging" },
+      { "text": "Ten tips for town hall meetings", "url": "https://afsc.org/sites/default/files/2023-11/town-halls-pdf.pdf" }
+    ]
   },
   {
     "number": "1.1.3.5",
@@ -525,7 +571,10 @@
     "done_when": "Organizers in any state can see how long they have left to file.",
     "rough_size": "One table of the 50 states.",
     "first_step": "Start with your own legislature's calendar.",
-    "suits": ["Anyone"]
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "2027 session dates and bill deadlines by state", "url": "https://www.multistate.us/resources/2027-legislative-session-dates" }
+    ]
   },
   {
     "number": "1.1.4.2",
@@ -534,7 +583,11 @@
     "done_when": "A legislator in any state could file it with only the names changed.",
     "rough_size": "One page.",
     "first_step": "Find a recent state resolution on a foreign policy topic and copy its form.",
-    "suits": ["Policy people", "Lawyers"]
+    "suits": ["Policy people", "Lawyers"],
+    "links": [
+      { "text": "California's 2018 resolution on the nuclear ban treaty", "url": "https://legiscan.com/CA/text/AJR33/2017" },
+      { "text": "Maryland's 2025 draft resolution on nuclear weapons", "url": "https://mgaleg.maryland.gov/2025RS/bills/hj/hj0006F.pdf" }
+    ]
   },
   {
     "number": "1.1.4.3",
@@ -650,7 +703,12 @@
     "done_when": "You can show what officials and experts have asked for, with a source for each request.",
     "rough_size": "One dated table.",
     "first_step": "Start with the Foreign Ministry's comments on September 14 and work forward.",
-    "suits": ["Language skills", "Researchers"]
+    "suits": ["Language skills", "Researchers"],
+    "links": [
+      { "text": "Foreign Ministry press conference, September 14, 2026", "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202609/t20260914_12021997.html" },
+      { "text": "China's readout of the Xi and Trump talks, September 2026", "url": "https://www.mfa.gov.cn/eng/zy/jj/xjpdmgjxgsfw/202609/t20260925_12031181.html" },
+      { "text": "What Does China Think About an AI Slowdown?", "url": "https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown" }
+    ]
   },
   {
     "number": "1.2.1.5",
@@ -659,7 +717,11 @@
     "done_when": "You have a scholar's view in their own words, published with permission.",
     "rough_size": "One short interview, after writing to about five people.",
     "first_step": "Choose a few authors quoted by Carnegie or Concordia AI and write to all of them.",
-    "suits": ["Researchers", "Language skills"]
+    "suits": ["Researchers", "Language skills"],
+    "links": [
+      { "text": "What Does China Think About an AI Slowdown?", "url": "https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown" },
+      { "text": "State of AI Safety in China 2026", "url": "https://concordia-ai.com/wp-content/uploads/2026/07/State-of-AI-Safety-in-China-2026.pdf" }
+    ]
   },
   {
     "number": "1.2.1.6",
@@ -816,7 +878,12 @@
     "done_when": "Two people who read it sort new cases the same way.",
     "rough_size": "About ten worked examples.",
     "first_step": "Write up three real AI incidents from 2026 and decide whether each should have been reported.",
-    "suits": ["Policy people", "Engineers"]
+    "suits": ["Policy people", "Engineers"],
+    "links": [
+      { "text": "OECD paper defining AI incidents and hazards", "url": "https://www.oecd.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en.html" },
+      { "text": "Open Problems in AI Incident Governance", "url": "https://arxiv.org/pdf/2607.05163" },
+      { "text": "AI incidents added from August to October 2026", "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/" }
+    ]
   },
   {
     "number": "1.2.3.4",
@@ -825,7 +892,11 @@
     "done_when": "It says how often the two governments meet, at what level and who prepares it. Someone who knows each government finds it realistic.",
     "rough_size": "One page.",
     "first_step": "Look at how often past US-Soviet arms control talks met.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "Rules of the US-Soviet commission that met twice a year", "url": "https://nuke.fas.org/control/abmt/text/abm_mou.htm" },
+      { "text": "SIPRI on the September summit", "url": "https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai" }
+    ]
   },
   {
     "number": "1.2.3.5",
@@ -846,7 +917,12 @@
     "done_when": "A Chinese official could hand it over after small changes. It says what China stops, what it asks of the US and how both check.",
     "rough_size": "Two pages.",
     "first_step": "Use the same outline as the offer from the US to China on this map, and start from what China has asked for since September 2026.",
-    "suits": ["Language skills", "Policy people"]
+    "suits": ["Language skills", "Policy people"],
+    "links": [
+      { "text": "China's readout of the Xi and Trump talks, September 2026", "url": "https://www.mfa.gov.cn/eng/zy/jj/xjpdmgjxgsfw/202609/t20260925_12031181.html" },
+      { "text": "Chair's statement of the 2026 World AI Conference in Shanghai", "url": "https://www.mfa.gov.cn/eng./xw/zyxw/202607/t20260717_11984715.html" },
+      { "text": "Promising Topics for U.S.-China Dialogues on AI Risks", "url": "https://arxiv.org/pdf/2505.07468" }
+    ]
   },
   {
     "number": "1.2.3.7",
@@ -901,7 +977,10 @@
     "done_when": "You can see side by side which checks each company would accept, and who did not answer.",
     "rough_size": "About five companies.",
     "waiting_on": ["1.5.2.3"],
-    "suits": ["Language skills", "Policy people"]
+    "suits": ["Language skills", "Policy people"],
+    "links": [
+      { "text": "Safety commitments signed by 17 Chinese AI companies", "url": "https://agora.eto.tech/instrument/1831" }
+    ]
   },
   {
     "number": "1.2.4.4",
@@ -969,8 +1048,12 @@
     "status": "open",
     "done_when": "Anyone can see what happened at second reading and what comes next.",
     "rough_size": "One short, dated note.",
-    "first_step": "Look up the Artificial Superintelligence Bill on bills.parliament.uk. Second reading was set for November 13, 2026.",
-    "suits": ["Anyone"]
+    "first_step": "Look up the Artificial Superintelligence Bill on bills.parliament.uk. Second reading has moved to February 5, 2027.",
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "Stages and dates of the Artificial Superintelligence Bill", "url": "https://bills.parliament.uk/bills/4288/stages" },
+      { "text": "The bill's page on the UK Parliament site", "url": "https://bills.parliament.uk/bills/4288" }
+    ]
   },
   {
     "number": "1.3.1.5",
@@ -979,7 +1062,11 @@
     "done_when": "You know whether your MP will do it, or that the office won't say.",
     "rough_size": "One letter.",
     "first_step": "Write four sentences: who you are, what you want, why now, and a question that needs an answer.",
-    "suits": ["Anyone"]
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "Parliament's guide to contacting your MP", "url": "https://www.parliament.uk/get-involved/contact-an-mp-or-lord/contact-your-mp/" },
+      { "text": "WriteToThem's advice on writing to your MP", "url": "https://www.writetothem.com/about-qa" }
+    ]
   },
   {
     "number": "1.3.1.6",
@@ -1006,7 +1093,12 @@
     "done_when": "It reads like a past G20 declaration, so an official could propose it as it is.",
     "rough_size": "One paragraph.",
     "first_step": "Read what the last three G20 declarations say about AI.",
-    "suits": ["Policy people", "Writers"]
+    "suits": ["Policy people", "Writers"],
+    "links": [
+      { "text": "G20 declaration, December 2026", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/doral-declaration/" },
+      { "text": "G20 declaration, South Africa 2025", "url": "https://g20.utoronto.ca/2025/251122-declaration.html" },
+      { "text": "G20 declaration, Rio de Janeiro 2024", "url": "https://www.bu.edu/gdp/files/2024/12/g20-rio-de-janeiro-leaders-declaration-final.pdf" }
+    ]
   },
   {
     "number": "1.3.1.6.3",
@@ -1060,7 +1152,11 @@
     "done_when": "You know whom to ask first, and what each has said that suggests interest.",
     "rough_size": "About five names.",
     "first_step": "Search the Parliament's website for speeches and questions on superintelligence.",
-    "suits": ["Policy people", "Language skills"]
+    "suits": ["Policy people", "Language skills"],
+    "links": [
+      { "text": "Search for questions asked in the European Parliament", "url": "https://www.europarl.europa.eu/plenary/en/parliamentary-questions.html" },
+      { "text": "What four members said about AI risks in February 2026", "url": "https://pauseai.substack.com/p/eu-parliamentarians-acknowledge-the" }
+    ]
   },
   {
     "number": "1.3.2.3.2",
@@ -1113,7 +1209,11 @@
     "done_when": "Someone from South Korea finds it accurate and would show it to an official.",
     "rough_size": "One page.",
     "first_step": "Start from the memory makers, Samsung and SK Hynix, and what a pause would do to their orders.",
-    "suits": ["Policy people", "Language skills"]
+    "suits": ["Policy people", "Language skills"],
+    "links": [
+      { "text": "How AI demand drives South Korea's memory chip exports", "url": "https://amro-asia.org/wp-content/uploads/2026/03/Korea-ACV-2025-SI-1.pdf" },
+      { "text": "South Korea rides the AI boom unevenly", "url": "https://www.lowyinstitute.org/the-interpreter/south-korea-rides-the-ai-boom-unevenly" }
+    ]
   },
   {
     "number": "1.3.3.3",
@@ -1122,7 +1222,11 @@
     "done_when": "Someone from Japan finds it accurate and would show it to an official.",
     "rough_size": "One page.",
     "first_step": "Start from the firms that supply chip-making equipment and materials.",
-    "suits": ["Policy people", "Language skills"]
+    "suits": ["Policy people", "Language skills"],
+    "links": [
+      { "text": "Japan's place in the chip supply chain, with firms and shares", "url": "https://amro-asia.org/wp-content/uploads/2025/03/SI5.-Japans-Strategic-Comeback-in-the-Global-Chip-Race.pdf" },
+      { "text": "US trade guide to Japan's chip industry", "url": "https://trade.gov/country-commercial-guides/japan-semiconductors" }
+    ]
   },
   {
     "number": "1.3.3.4",
@@ -1131,7 +1235,11 @@
     "done_when": "Someone from Taiwan finds it accurate and would show it to an official.",
     "rough_size": "One page.",
     "first_step": "Start from TSMC, and from what Taiwan would want in return for strict checks on its plants.",
-    "suits": ["Policy people", "Language skills"]
+    "suits": ["Policy people", "Language skills"],
+    "links": [
+      { "text": "TSMC annual report 2025: business overview", "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf" },
+      { "text": "Beyond the Silicon Shield: what Taiwan gains from its chips", "url": "https://www.uni-trier.de/fileadmin/fb2/SIN/TAP_Bilder/TAP_Veroeffentlichungen/2026_Retrospekt_Einzeltexte/2026_Beyond_the_Silicon_Shield_Taiwan_s_Semiconductor.pdf" }
+    ]
   },
   {
     "number": "1.3.3.5",
@@ -1252,8 +1360,13 @@
     "status": "open",
     "done_when": "You know which governments to invite first, and what each has said.",
     "rough_size": "One table, with a quote and a link for each.",
-    "first_step": "Start with statements from the UN's first Global Dialogue on AI Governance in Geneva.",
-    "suits": ["Researchers", "Language skills"]
+    "first_step": "Start with the 37 governments that signed the 2026 joint call for control of frontier AI. It sets no red lines, so check what each has said on its own.",
+    "suits": ["Researchers", "Language skills"],
+    "links": [
+      { "text": "Transcript of day one of the Geneva dialogue", "url": "https://transcripts.un.org/en/asset/k1y/k1yd3dlebq" },
+      { "text": "Joint call by governments for control of frontier AI, 2026", "url": "https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf" },
+      { "text": "What governments outside the West said about AI at the UN", "url": "https://techpolicy.press/what-nonwestern-governments-said-about-ai-at-the-un" }
+    ]
   },
   {
     "number": "1.3.5.3.2",
@@ -1262,7 +1375,11 @@
     "done_when": "A foreign ministry could send it under its own name.",
     "rough_size": "Two pages.",
     "first_step": "Read how Canada launched the landmine ban in 1996 and borrow the structure.",
-    "suits": ["Policy people", "Writers"]
+    "suits": ["Policy people", "Writers"],
+    "links": [
+      { "text": "The 1996 Ottawa Declaration on landmines and its action plan", "url": "https://digitallibrary.un.org/record/223101/files/A_C.1_51_10-EN.pdf" },
+      { "text": "Red Cross history of the landmine treaty talks", "url": "https://www.icrc.org/eng/resources/documents/article/other/57jpjn.htm" }
+    ]
   },
   {
     "number": "1.3.5.3.3",
@@ -1271,7 +1388,11 @@
     "done_when": "You know which institute could host it, and what that would cost.",
     "rough_size": "About three institutes to compare, for a staff of two.",
     "first_step": "Ask one think tank what it charges to host a project.",
-    "suits": ["Organizers", "Policy people"]
+    "suits": ["Organizers", "Policy people"],
+    "links": [
+      { "text": "What the UN's project office offers groups it hosts", "url": "https://content.unops.org/photos/Hosting-brochure_web-version_30Oct.pdf" },
+      { "text": "What one US nonprofit charges to host a project", "url": "https://www.tides.org/faqs/" }
+    ]
   },
   {
     "number": "1.3.5.3.4",
@@ -1297,7 +1418,10 @@
     "done_when": "It calls for a training pause, and the officials who met find their comments in it.",
     "rough_size": "One page.",
     "waiting_on": ["1.3.5.3.5"],
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "Joint call by governments for control of frontier AI, 2026", "url": "https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf" }
+    ]
   },
   {
     "number": "1.3.5.3.7",
@@ -1518,7 +1642,11 @@
     "done_when": "Each gives a different reason, so a test can show which one works.",
     "rough_size": "About five short paragraphs.",
     "first_step": "Write one each on safety, jobs, fairness, national security and children.",
-    "suits": ["Writers"]
+    "suits": ["Writers"],
+    "links": [
+      { "text": "Study testing 18 messages on AI risk", "url": "https://cfg.eu/wp-content/uploads/Reframing-AI-risk-Communication-arXiv.pdf" },
+      { "text": "Reading list on how to talk about AI risk", "url": "https://commonsignals.org/ai-safety-comms-reading-list" }
+    ]
   },
   {
     "number": "1.4.2.4",
@@ -1527,7 +1655,10 @@
     "done_when": "The data is public, and the sample was large enough to tell the versions apart.",
     "rough_size": "About 1,000 people per version, to see gaps of about six points.",
     "waiting_on": ["1.4.2.3"],
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "YouGov's test of what moves support for AI laws", "url": "https://yougov.com/en-gb/articles/56154-a-security-warning-about-ai-raises-support-for-new-ai-laws" }
+    ]
   },
   {
     "number": "1.4.2.5",
@@ -1584,7 +1715,11 @@
     "done_when": "You have given it once, and someone else could give it from your slides.",
     "rough_size": "About 20 minutes.",
     "first_step": "Ask a library, school, union branch or place of worship for a slot.",
-    "suits": ["Anyone"]
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "A two-hour AI talk for beginners, with its files", "url": "https://www.lesswrong.com/posts/zdiD6ux29YHCTyPaw/how-i-got-my-non-tech-friends-to-learn-about-ai-safety" },
+      { "text": "Tips for talking about AI risk in plain words", "url": "https://safe.ai/act/talk" }
+    ]
   },
   {
     "number": "1.4.3.4",
@@ -1593,7 +1728,10 @@
     "done_when": "It has been printed, or the papers near you have all said no.",
     "rough_size": "About 150 words.",
     "first_step": "Write 150 words that name your representative and the one thing you want.",
-    "suits": ["Anyone", "Writers"]
+    "suits": ["Anyone", "Writers"],
+    "links": [
+      { "text": "How to write a letter to the editor", "url": "https://ctb.ku.edu/en/table-of-contents/advocacy/direct-action/letters-to-editor/main" }
+    ]
   },
   {
     "number": "1.4.3.5",
@@ -1602,7 +1740,12 @@
     "done_when": "A reporter on deadline can find someone who will take the call.",
     "rough_size": "About three experts, after asking ten.",
     "first_step": "Ask the authors of five papers on this map whether they talk to the press.",
-    "suits": ["Organizers", "Writers"]
+    "suits": ["Organizers", "Writers"],
+    "links": [
+      { "text": "List of papers on checking AI, with authors", "url": "https://trustbutveri.fyi/sources/" },
+      { "text": "How a science press office matches reporters and experts", "url": "https://sciencemediacentre.org/wp-content/uploads/2016/08/Journalist-FAQs-2024-1.pdf" },
+      { "text": "Tips for scientists on talking to the press", "url": "https://www.aaas.org/programs/public-engagement/tips-scientists-communicating-press" }
+    ]
   },
   {
     "number": "1.4.3.6",
@@ -1629,7 +1772,10 @@
     "done_when": "A newcomer can run a first meeting with it.",
     "rough_size": "Two pages and a few slides.",
     "first_step": "Ask one existing group what its first meeting looked like.",
-    "suits": ["Organizers", "Writers"]
+    "suits": ["Organizers", "Writers"],
+    "links": [
+      { "text": "PauseAI's guide to running a local group", "url": "https://pauseai.info/local-organizing" }
+    ]
   },
   {
     "number": "1.4.3.6.3",
@@ -1701,7 +1847,11 @@
     "status": "open",
     "done_when": "Its leaders have discussed it and given you an answer.",
     "first_step": "Find out who handles social questions in your denomination.",
-    "suits": ["Anyone", "Organizers"]
+    "suits": ["Anyone", "Organizers"],
+    "links": [
+      { "text": "Presbyterian Church (U.S.A.) policy on AI, 2026", "url": "https://pcusa.org/resource/algorithm-and-almighty" },
+      { "text": "Southern Baptist resolution on AI, 2023", "url": "https://www.sbc.net/resource-library/resolutions/on-artificial-intelligence-and-emerging-technologies/" }
+    ]
   },
   {
     "number": "1.4.4.3.3",
@@ -1710,7 +1860,12 @@
     "done_when": "A doctor, an engineer, a lawyer and a member of a congregation could each put it to their own body.",
     "rough_size": "Half a page, in about four versions.",
     "first_step": "Look up how one professional body passed its position on nuclear weapons.",
-    "suits": ["Writers", "Policy people"]
+    "suits": ["Writers", "Policy people"],
+    "links": [
+      { "text": "Draft doctors' resolution on nuclear weapons, 2024", "url": "https://www.ama-assn.org/system/files/a24-007.pdf" },
+      { "text": "Unitarian Universalist resolution on the nuclear freeze, 1983", "url": "https://www.uua.org/action/statements/nuclear-freeze" },
+      { "text": "How resolutions reach the American Medical Association", "url": "https://ama-assn.org/house-delegates/ama-policies/ama-house-delegates-process-submitting-resolution" }
+    ]
   },
   {
     "number": "1.4.4.3.4",
@@ -1719,7 +1874,11 @@
     "done_when": "You know which deadlines come first.",
     "rough_size": "About ten bodies.",
     "first_step": "Start with your own union, faith or profession.",
-    "suits": ["Anyone", "Organizers"]
+    "suits": ["Anyone", "Organizers"],
+    "links": [
+      { "text": "Disciples of Christ call for 2027 statements", "url": "https://disciples.org/general-assembly/call-for-2027-statements-of-witness/" },
+      { "text": "How to submit a resolution to the Southern Baptists", "url": "https://www.sbc.net/resources/sbc-resolutions/submit-a-resolution/" }
+    ]
   },
   {
     "number": "1.4.4.3.5",
@@ -1807,7 +1966,11 @@
     "done_when": "You know whom to pitch, how, and how many people each show reaches.",
     "rough_size": "About thirty shows.",
     "first_step": "Start with farming, sports, parenting and local radio.",
-    "suits": ["Researchers", "Anyone"]
+    "suits": ["Researchers", "Anyone"],
+    "links": [
+      { "text": "Top 50 US podcasts by reach, spring 2026", "url": "https://podnews.net/press-release/edison-top-50-podcasts-us-q226" },
+      { "text": "Search US radio stations by place and format", "url": "https://radio-locator.com/cgi-bin/format?code=frm" }
+    ]
   },
   {
     "number": "1.4.5.6",
@@ -1857,7 +2020,12 @@
     "done_when": "You can see where polls exist, what they found and where there are none.",
     "rough_size": "Six places.",
     "first_step": "Start with China, the UK, Japan, South Korea, the Netherlands and Taiwan.",
-    "suits": ["Researchers", "Language skills"]
+    "suits": ["Researchers", "Language skills"],
+    "links": [
+      { "text": "AI polls from many countries, with sources", "url": "https://uncertainfutures.org/sentiment/" },
+      { "text": "PauseAI's list of polls", "url": "https://pauseai.info/polls-and-surveys" },
+      { "text": "2026 survey on AI risks and benefits, China included", "url": "https://globescan.com/2026/09/23/two-superpowers-two-verdicts-on-ai/" }
+    ]
   },
   {
     "number": "1.4.6.2",
@@ -2009,7 +2177,11 @@
     "done_when": "A lab could answer them quickly, and the answers would show which checks it could live with.",
     "rough_size": "About five questions.",
     "first_step": "Draft one each on power readings, network taps, cameras, site visits and rerunning samples.",
-    "suits": ["Engineers", "Policy people"]
+    "suits": ["Engineers", "Policy people"],
+    "links": [
+      { "text": "Survey on safety practices, with OpenAI's answers", "url": "https://futureoflife.org/wp-content/uploads/2025/06/FLI_Index_July2025_Response_OpenAI.pdf" },
+      { "text": "Oxford report on ways to check AI agreements", "url": "https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf" }
+    ]
   },
   {
     "number": "1.5.2.4",
@@ -2112,7 +2284,12 @@
     "done_when": "A lab's lawyers could send it after small changes.",
     "rough_size": "About five pages.",
     "first_step": "Read three past letters and note what the department asked for.",
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "Past requests and the Justice Department's replies", "url": "https://www.justice.gov/atr/business-review-letters-and-request-letters" },
+      { "text": "What to put in a request for a business review", "url": "https://www.justice.gov/atr/what-business-review" },
+      { "text": "The rule on business reviews", "url": "https://www.law.cornell.edu/cfr/text/28/50.6" }
+    ]
   },
   {
     "number": "1.5.3.3.2",
@@ -2128,8 +2305,13 @@
     "status": "open",
     "done_when": "A lawmaker could add it to a bill, and it covers nothing but pausing training and sharing safety findings.",
     "rough_size": "One page.",
-    "first_step": "Look at the National Cooperative Research Act of 1984, which eased the rules for joint research.",
-    "suits": ["Lawyers", "Policy people"]
+    "first_step": "Read H.R. 9914 from July 2026, which already drafts an exemption. Check whether it would cover a joint training pause, and what is missing.",
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "House bill with an antitrust exemption for AI safety, 2026", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9914ih/html/BILLS-119hr9914ih.htm" },
+      { "text": "Briefing for Congress on AI safety and antitrust law", "url": "https://www.everycrsreport.com/reports/LSB11485.html" },
+      { "text": "The joint research law as it stands today", "url": "https://www.law.cornell.edu/uscode/text/15/chapter-69" }
+    ]
   },
   {
     "number": "1.5.3.3.4",
@@ -2184,7 +2366,12 @@
     "done_when": "Someone at a lab can tell what the law protects and what it does not, and an employment lawyer finds it right.",
     "rough_size": "One page, starting with California.",
     "first_step": "List what current law covers and where it stops.",
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "What California's AI whistleblower law covers and misses", "url": "https://law-ai.org/whistleblower-protections-in-sb-53/" },
+      { "text": "AI safety rules explained for lab staff", "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/" },
+      { "text": "AI whistleblowing law guide, with gaps in US law", "url": "https://aiwi.org/wp-content/uploads/2026/07/AI-Whistleblowing-Law-Best-Practice-Guide-1.pdf" }
+    ]
   },
   {
     "number": "1.5.4.4",
@@ -2206,7 +2393,12 @@
     "rough_size": "One page on each.",
     "first_step": "Start with the UK, where Google DeepMind is based.",
     "suits": ["Lawyers", "Language skills"],
-    "also_serves": ["3.3.4"]
+    "also_serves": ["3.3.4"],
+    "links": [
+      { "text": "UK government guide to whistleblowing for workers", "url": "https://www.gov.uk/guidance/whistleblowing-guidance-for-workers" },
+      { "text": "Whistleblower law by country, UK, France and China included", "url": "https://cms.law/en/int/expert-guides/whistleblower-protection-and-reporting-channels" },
+      { "text": "Canada's law against punishing staff who report crimes", "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-425.1.html" }
+    ]
   },
   {
     "number": "1.5.4.6",
@@ -2229,7 +2421,11 @@
     "done_when": "A shareholder could read it out, and a company could not answer it with a slogan.",
     "rough_size": "One question.",
     "first_step": "Draft it: how would the company comply with an international training pause?",
-    "suits": ["Anyone", "Writers"]
+    "suits": ["Anyone", "Writers"],
+    "links": [
+      { "text": "AI proposals at big tech meetings in 2026, with votes", "url": "https://www.glasslewis.com/article/a-look-at-2026-big-tech-shareholder-proposals" },
+      { "text": "Shareholder letter asking Alphabet for AI oversight, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1652044/000121465926005268/o429268px14a6g.htm" }
+    ]
   },
   {
     "number": "1.5.5.2",
@@ -2237,8 +2433,13 @@
     "status": "open",
     "done_when": "A shareholder knows when to file and when to be there.",
     "rough_size": "About five listed AI companies.",
-    "first_step": "Check each company's latest proxy statement.",
-    "suits": ["Anyone"]
+    "first_step": "Check each company's latest proxy statement. Some 2027 deadlines for shareholder proposals have already passed, so note the other ways to ask.",
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "The federal rule on shareholder proposals", "url": "https://www.law.cornell.edu/cfr/text/17/240.14a-8" },
+      { "text": "Plan to end that rule, September 2026", "url": "https://www.sec.gov/files/34-106383-fact-sheet.pdf" },
+      { "text": "Alphabet's 2026 proxy statement", "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000130817926000342/goog-20260424.htm" }
+    ]
   },
   {
     "number": "1.5.5.3",
@@ -2261,7 +2462,12 @@
     "done_when": "You can say what was ready beforehand each time, and what you would copy.",
     "rough_size": "About four cases, one page each.",
     "first_step": "Start with the 1963 test ban and the 1987 Montreal Protocol.",
-    "suits": ["Researchers", "Writers"]
+    "suits": ["Researchers", "Writers"],
+    "links": [
+      { "text": "How the 1963 test ban was agreed", "url": "https://history.state.gov/milestones/1961-1968/limited-ban" },
+      { "text": "Documents on the making of the 1963 test ban", "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB94/" },
+      { "text": "Lessons from the Montreal Protocol, by a US ambassador", "url": "https://www.epw.senate.gov/public/_cache/files/1/0/1094f8dd-dae7-45cd-b5a1-b9c018272318/BF9D594B66EBA773D15F23EC2FEC547786CB6ADB4C2DD1862C0C90B6D44D8B5A.092805benedick-testimony.pdf" }
+    ]
   },
   {
     "number": "1.6.2",
@@ -2270,7 +2476,11 @@
     "done_when": "For each event, someone knows what to say first and to whom.",
     "rough_size": "About ten events.",
     "first_step": "Include a serious AI incident, a lab's own warning and a change of leader.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "How crises can lead to action on AI", "url": "https://www.chathamhouse.org/2026/03/breaking-deadlock-ai-governance/03-how-crises-can-lead-action" },
+      { "text": "Outline of a US plan for losing control of an AI", "url": "https://www.rand.org/content/dam/rand/pubs/perspectives/PEA4200/PEA4232-1/RAND_PEA4232-1.pdf" }
+    ]
   },
   {
     "number": "1.6.3",
@@ -2285,7 +2495,10 @@
     "done_when": "A leader who has read it knows what to announce, whom to call and what to sign first.",
     "rough_size": "About five pages.",
     "first_step": "Write page one: the announcement.",
-    "suits": ["Policy people", "Writers"]
+    "suits": ["Policy people", "Writers"],
+    "links": [
+      { "text": "Kennedy's 1963 speech announcing the test ban talks", "url": "https://www.presidency.ucsb.edu/documents/commencement-address-american-university-washington" }
+    ]
   },
   {
     "number": "1.6.3.2",
@@ -2329,7 +2542,10 @@
     "done_when": "You know what went wrong, and the package has been fixed.",
     "rough_size": "About half a day with ten people.",
     "waiting_on": ["1.6.3.4"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "Free templates for running a practice exercise", "url": "https://www.cisa.gov/resources-tools/resources/ctep-package-documents" }
+    ]
   },
   {
     "number": "1.7",
@@ -2350,7 +2566,11 @@
     "done_when": "You know which countries the US and China would both accept, and why.",
     "rough_size": "About five countries.",
     "first_step": "Start with Switzerland, Singapore and Austria.",
-    "suits": ["Policy people", "Researchers"]
+    "suits": ["Policy people", "Researchers"],
+    "links": [
+      { "text": "What Switzerland offers as a host for talks", "url": "https://www.eda.admin.ch/en/good-offices" },
+      { "text": "Why Singapore suited the 2018 Trump and Kim summit", "url": "https://www.cfr.org/articles/why-singapore-right-place-trump-kim-summit" }
+    ]
   },
   {
     "number": "1.7.1.2",
@@ -2359,7 +2579,10 @@
     "done_when": "The US and China can both see what gets settled first and what waits.",
     "rough_size": "One page.",
     "first_step": "Copy the shape of the first meeting of a past arms control talk.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "How the US-Soviet arms talks opened in 1969", "url": "https://history.state.gov/historicaldocuments/frus1969-76v32/d41" }
+    ]
   },
   {
     "number": "1.7.1.3",
@@ -2429,7 +2652,10 @@
     "done_when": "You know which clauses people fought over.",
     "rough_size": "About twenty people for a day.",
     "waiting_on": ["1.7.2.4"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "Report on the student negotiation", "url": "https://armscontrolcenter.org/students-learn-valuable-diplomacy-lessons-in-arms-control-simulation/" }
+    ]
   },
   {
     "number": "1.7.3",
@@ -2456,7 +2682,12 @@
     "done_when": "A country can see who may join, when, and what it has to show first.",
     "rough_size": "One page.",
     "first_step": "Compare how countries join the chemical weapons treaty.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "The chemical weapons treaty's rule on joining later", "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-xx-accession" },
+      { "text": "What a country must declare under the chemical weapons treaty", "url": "https://www.vertic.org/wp-content/uploads/2021/04/FS8_CWC_EN_APR_2021.pdf" },
+      { "text": "UN handbook on the closing clauses of treaties", "url": "https://treaties.un.org/doc/source/publications/FC/English.pdf" }
+    ]
   },
   {
     "number": "1.7.3.3",
@@ -2497,7 +2728,12 @@
     "done_when": "You know who votes in each key country, and what majority it takes.",
     "rough_size": "About ten countries, one line each.",
     "first_step": "Start with the US Senate's two-thirds rule.",
-    "suits": ["Lawyers", "Researchers"]
+    "suits": ["Lawyers", "Researchers"],
+    "links": [
+      { "text": "How the US Senate handles treaties, step by step", "url": "https://www.everycrsreport.com/files/2026-05-07_98-384_8bc2b9d5eda5889320173c047ec4ee4ab7528325.html" },
+      { "text": "China's law on concluding treaties, in English", "url": "https://cil.nus.edu.sg/wp-content/uploads/2012/12/Compilation-State-PRC.pdf" },
+      { "text": "How the UK Parliament can hold up a treaty", "url": "https://commonslibrary.parliament.uk/research-briefings/sn05855/" }
+    ]
   },
   {
     "number": "1.7.4.2",
@@ -2506,7 +2742,12 @@
     "done_when": "You can say what would have to go differently this time.",
     "rough_size": "About three past cases.",
     "first_step": "Start with the nuclear test ban treaty, which China and the US both signed and neither has ratified.",
-    "suits": ["Language skills", "Researchers"]
+    "suits": ["Language skills", "Researchers"],
+    "links": [
+      { "text": "Sandia paper on China and the nuclear test ban treaty", "url": "https://www.sandia.gov/app/uploads/sites/148/2021/07/sand98-050523-2.pdf" },
+      { "text": "A Chinese view on why China has not ratified the test ban", "url": "https://www.chinadaily.com.cn/opinion/2014-09/09/content_18564101.htm" },
+      { "text": "China's law on concluding treaties, in English", "url": "https://cil.nus.edu.sg/wp-content/uploads/2012/12/Compilation-State-PRC.pdf" }
+    ]
   },
   {
     "number": "1.7.4.3",
@@ -2515,7 +2756,12 @@
     "done_when": "The drafters have a number they can defend.",
     "rough_size": "One page.",
     "first_step": "Compare the chemical weapons treaty, which took effect, with the nuclear test ban treaty, which has not.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "Chemical weapons treaty: when it takes effect", "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-xxi-entry-force" },
+      { "text": "Nuclear test ban treaty: when it takes effect, explained", "url": "https://nuke.fas.org/control/ctbt/text/artbyart/art14.htm" },
+      { "text": "UN handbook on the closing clauses of treaties", "url": "https://treaties.un.org/doc/source/publications/FC/English.pdf" }
+    ]
   },
   {
     "number": "1.7.4.4",
@@ -2524,7 +2770,10 @@
     "done_when": "You can see how far the treaty is from the two-thirds it needs, and which senators would decide it.",
     "rough_size": "One list of the 100 senators, with a source where there is one.",
     "waiting_on": ["1.7.4.1"],
-    "suits": ["Policy people", "Researchers"]
+    "suits": ["Policy people", "Researchers"],
+    "links": [
+      { "text": "How each senator voted on the 2010 nuclear arms treaty", "url": "https://www.govinfo.gov/content/pkg/CREC-2010-12-22/html/CREC-2010-12-22-pt1-PgS10982.htm" }
+    ]
   },
   {
     "number": "1.7.4.5",
@@ -2596,7 +2845,11 @@
     "done_when": "Anyone can look up a model and see whether it is above or below the 10^22 and 10^24 lines.",
     "rough_size": "A few hours, starting from Epoch AI's data.",
     "first_step": "Download Epoch AI's data on AI models and sort it by training compute.",
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "Epoch AI's data on AI models", "url": "https://epoch.ai/data/ai-models" },
+      { "text": "MIRI's draft agreement, with its limits", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
   },
   {
     "number": "2.1.1.4",
@@ -2607,7 +2860,11 @@
     "rough_size": "About three published estimates to compare.",
     "first_step": "Collect published estimates of how quickly training gets more efficient.",
     "suits": ["Researchers"],
-    "also_serves": ["3.4"]
+    "also_serves": ["3.4"],
+    "links": [
+      { "text": "Algorithmic progress in language models, a key estimate", "url": "https://arxiv.org/abs/2403.05812v1" },
+      { "text": "A 2025 paper that questions the usual estimate", "url": "https://arxiv.org/abs/2511.21622v1" }
+    ]
   },
   {
     "number": "2.1.1.5",
@@ -2616,7 +2873,12 @@
     "done_when": "You can say which measure is hardest to get around, and why.",
     "rough_size": "Two pages comparing FLOP with test scores and with money spent.",
     "first_step": "Write down how someone could get around each of the three.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "The case for training compute as a first filter", "url": "https://arxiv.org/abs/2405.10799v2" },
+      { "text": "The case against compute limits", "url": "https://arxiv.org/abs/2407.05694v2" },
+      { "text": "Three gaps in rules based on compute", "url": "https://epoch.ai/gradient-updates/three-issues-undermining-compute-based-ai-policies" }
+    ]
   },
   {
     "number": "2.1.1.6",
@@ -2634,7 +2896,11 @@
     "done_when": "The drafters know who proposes a change, how often and who decides.",
     "rough_size": "One page.",
     "first_step": "Look at how the Montreal Protocol tightens its limits without a new treaty.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "Montreal Protocol, Article 2: see paragraph 9", "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-2-control-measures" },
+      { "text": "MIRI's draft: Articles III and IV on changing limits", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
   },
   {
     "number": "2.1.2",
@@ -2686,7 +2952,11 @@
     "done_when": "Two people apply it to cases it was not written from, and get the same answers.",
     "rough_size": "About ten cases to write it from, and a few new ones to test it.",
     "first_step": "Write the cases first, such as fine-tuning, reinforcement learning and merging two models.",
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "How the EU counts training compute and later changes", "url": "https://artificialintelligenceact.eu/gpai-guidelines-overview/" },
+      { "text": "MIRI's draft: definitions of training in Article II", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
   },
   {
     "number": "2.1.2.5",
@@ -2695,7 +2965,11 @@
     "done_when": "An engineer can tell from it whether a given use of another model's answers counts.",
     "rough_size": "One page with about three examples.",
     "first_step": "Explain distillation, which is training on another model's answers, in two sentences. Ask two engineers to find mistakes.",
-    "suits": ["Engineers", "Writers"]
+    "suits": ["Engineers", "Writers"],
+    "links": [
+      { "text": "Survey of distillation for language models", "url": "https://arxiv.org/html/2407.01885v1" },
+      { "text": "Principles for counting AI compute, including distillation", "url": "https://arxiv.org/html/2502.15873v4" }
+    ]
   },
   {
     "number": "2.1.2.6",
@@ -2718,7 +2992,11 @@
     "done_when": "The drafters know what anyone could already start from.",
     "rough_size": "About the top twenty, with maker, date and license.",
     "first_step": "Start with the leading open models from China, the US and Europe.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "Epoch AI's comparison of open and closed models", "url": "https://epoch.ai/data-insights/open-closed-eci-gap" },
+      { "text": "Epoch AI's data on AI models", "url": "https://epoch.ai/data/ai-models" }
+    ]
   },
   {
     "number": "2.1.2.8",
@@ -2766,7 +3044,11 @@
     "done_when": "A safety researcher can tell whether a project qualifies, and who checks it.",
     "rough_size": "One page.",
     "first_step": "List some safety projects that would need a large training run.",
-    "suits": ["Researchers", "Lawyers"]
+    "suits": ["Researchers", "Lawyers"],
+    "links": [
+      { "text": "How the Montreal Protocol defines an essential use", "url": "https://www.informea.org/en/decision/decision-iv25-essential-uses" },
+      { "text": "MIRI's draft: carveouts in Article IV", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
   },
   {
     "number": "2.1.3.4",
@@ -2790,7 +3072,10 @@
     "done_when": "On projects they were not written from, they give the answer a careful person would.",
     "rough_size": "About ten questions.",
     "first_step": "Take a few projects and write down what you needed to know to decide.",
-    "suits": ["Writers", "Engineers"]
+    "suits": ["Writers", "Engineers"],
+    "links": [
+      { "text": "Decision charts: is this project human subjects research?", "url": "https://www.hhs.gov/ohrp/regulations-and-policy/decision-charts-2018/index.html" }
+    ]
   },
   {
     "number": "2.1.3.5.2",
@@ -2864,7 +3149,11 @@
     "done_when": "The drafters can turn any major chip into H100-equivalents.",
     "rough_size": "Chips from about six makers.",
     "first_step": "Enter Nvidia's H200, AMD's MI300X, Google's TPU and Huawei's Ascend from their spec sheets.",
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Epoch AI's data on AI chips", "url": "https://epoch.ai/data/machine-learning-hardware" },
+      { "text": "Huawei's chips counted in H100-equivalents", "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031" }
+    ]
   },
   {
     "number": "2.1.4.4",
@@ -2894,7 +3183,12 @@
     "done_when": "You can see where two people disagree, and why.",
     "rough_size": "About fifty papers, sorted by each of them.",
     "first_step": "Find a second reader. Copy the research ban from MIRI's draft, then each sort the newest language model papers on arXiv.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "MIRI's draft: the research ban is Article VIII", "url": "https://arxiv.org/html/2511.10783v3" },
+      { "text": "Newest language model papers on arXiv", "url": "https://arxiv.org/list/cs.CL/recent" },
+      { "text": "How to measure agreement between two readers", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052" }
+    ]
   },
   {
     "number": "2.1.5.2",
@@ -2925,7 +3219,10 @@
     "done_when": "You know how often they agree on new papers, and whether that meets a mark set beforehand. If not, fix the definition and repeat with new papers.",
     "rough_size": "About 20 papers that nobody used to write the definition.",
     "waiting_on": ["2.1.5.2"],
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "How to measure agreement between two reviewers", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052" }
+    ]
   },
   {
     "number": "2.1.6",
@@ -3110,7 +3407,11 @@
     "done_when": "A drafter in any country can see what the law has to contain.",
     "rough_size": "One page of headings, with a sentence under each.",
     "first_step": "Start from the legislation kit that the chemical weapons body offers its members.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "The chemical weapons body's legislation kit", "url": "https://www.opcw.org/fileadmin/OPCW/LAO/article_VII/OPCW_National_Implementation_Kit.pdf" },
+      { "text": "Its page on model laws, with a checklist for lawmakers", "url": "https://opcw.org/resources/national-implementation/model-implementing-legislation" }
+    ]
   },
   {
     "number": "2.2.3.3",
@@ -3158,7 +3459,11 @@
     "done_when": "A reader can see which Chinese agency is closest to ready, and what it lacks.",
     "rough_size": "Two pages on about three options.",
     "first_step": "Start with the Cyberspace Administration and the ministry for industry and information technology.",
-    "suits": ["Language skills", "Lawyers"]
+    "suits": ["Language skills", "Lawyers"],
+    "links": [
+      { "text": "Which Chinese agency does what on AI", "url": "https://mattsheehan.substack.com/p/who-should-the-us-talk-to-in-china" },
+      { "text": "List of China's main AI governance bodies", "url": "https://chinaaifrontier.substack.com/p/ep6-chinas-core-ai-governance-institutions" }
+    ]
   },
   {
     "number": "2.2.3.8",
@@ -3167,7 +3472,11 @@
     "done_when": "A reader can see what each route takes, and how easily it could be undone.",
     "rough_size": "Two pages on a treaty, an act of Congress and an executive agreement.",
     "first_step": "List a few arms control deals and how each was approved.",
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "Study of the US Senate's role in treaties and agreements", "url": "https://www.govinfo.gov/content/pkg/CPRT-106SPRT66922/html/CPRT-106SPRT66922.htm" },
+      { "text": "Catalog of arms control treaties and agreements", "url": "https://www.everycrsreport.com/reports/RL33865.html" }
+    ]
   },
   {
     "number": "2.2.3.9",
@@ -3176,7 +3485,11 @@
     "done_when": "A reader can see who approves it, and which laws would have to change.",
     "rough_size": "Two pages.",
     "first_step": "Read China's law on how treaties are concluded.",
-    "suits": ["Language skills", "Lawyers"]
+    "suits": ["Language skills", "Lawyers"],
+    "links": [
+      { "text": "China's 1990 law on concluding treaties, in English", "url": "https://cil.nus.edu.sg/wp-content/uploads/2012/12/Compilation-State-PRC.pdf" },
+      { "text": "Summary of China's 2022 rules on concluding treaties", "url": "https://www.chinajusticeobserver.com/law/x/administrative-measures-for-the-conclusion-of-treaties-20221107" }
+    ]
   },
   {
     "number": "2.2.3.10",
@@ -3184,8 +3497,13 @@
     "status": "open",
     "done_when": "A drafter knows which limits would likely survive and which would not.",
     "rough_size": "About four pages.",
-    "first_step": "Read Bernstein v. United States and Junger v. Daley, two cases about publishing encryption code.",
-    "suits": ["Lawyers"]
+    "first_step": "Read Bernstein v. United States and Junger v. Daley, two cases about publishing encryption code. The Bernstein opinion was later withdrawn, so check how much weight it still carries.",
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "Bernstein v. United States, 1999 opinion (later withdrawn)", "url": "https://www.eff.org/files/filenode/bernstein/19990506_circuit_decision.html" },
+      { "text": "Junger v. Daley, 2000 opinion", "url": "https://law.resource.org/pub/us/case/reporter/F3/209/209.F3d.481.98-4045.html" },
+      { "text": "The court order that withdrew the Bernstein opinion", "url": "https://hallapproved.com/us/cases/ca9/1999/7079082/" }
+    ]
   },
   {
     "number": "2.2.4",
@@ -3266,7 +3584,12 @@
     "done_when": "A drafter can see who can ask for one, why the power has gone unused and what would have to change for AI.",
     "rough_size": "About three pages.",
     "first_step": "Read the challenge inspection rules in the Chemical Weapons Convention.",
-    "suits": ["Researchers", "Lawyers"]
+    "suits": ["Researchers", "Lawyers"],
+    "links": [
+      { "text": "Chemical Weapons Convention, Article IX", "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-ix-consultations-cooperation-and-fact-finding" },
+      { "text": "The detailed rules for challenge inspections", "url": "https://programs.fas.org/bio/chemweapons/cwconvention/contents/anneximp_pt10.html" },
+      { "text": "Why the power has gone unused: chapter 4, pages 88 to 90", "url": "https://digitallibrary.un.org/record/580029/files/pdf9789280811230.pdf" }
+    ]
   },
   {
     "number": "2.3.1.5",
@@ -3275,7 +3598,10 @@
     "done_when": "You know what they could see, what was hidden from them and which of their methods could work for AI.",
     "rough_size": "About two interviews, after writing to ten people.",
     "first_step": "Find retired nuclear or chemical weapons inspectors who have written publicly, and email them all.",
-    "suits": ["Researchers", "Writers"]
+    "suits": ["Researchers", "Writers"],
+    "links": [
+      { "text": "Recorded interviews with former nuclear agency staff", "url": "https://iaea-history.univie.ac.at/oral-history-videos" }
+    ]
   },
   {
     "number": "2.3.2",
@@ -3302,7 +3628,12 @@
     "done_when": "A reader can see who could block what under each.",
     "rough_size": "Two pages on about three ways.",
     "first_step": "Compare consensus, a supermajority and the rules of the nuclear agency's board.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "The nuclear agency's statute: see Article VI", "url": "https://www.iaea.org/node/9642" },
+      { "text": "How international bodies vote, compared", "url": "https://www.forethought.org/research/an-overview-of-some-international-organisations-with-their-voting-structures" },
+      { "text": "Governing dual-use technologies: five agreements compared", "url": "https://arxiv.org/pdf/2409.02779" }
+    ]
   },
   {
     "number": "2.3.2.3",
@@ -3311,7 +3642,11 @@
     "done_when": "Each seat has a reason that a country left out would understand.",
     "rough_size": "One proposal.",
     "first_step": "List the countries that matter most for chips, data centers and funding.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "How the nuclear agency's board seats were negotiated", "url": "https://vcdnp.org/wp-content/uploads/2026/09/VCDNP_Board-of-Governors-Final_Website-Version.pdf" },
+      { "text": "Guide to a map of who supplies the chip industry", "url": "https://eto.tech/tool-docs/chipexplorer" }
+    ]
   },
   {
     "number": "2.3.2.4",
@@ -3370,7 +3705,10 @@
     "done_when": "A good candidate can tell whether to apply.",
     "rough_size": "One page each for the head of inspections, the keeper of the chip register and a site inspector.",
     "first_step": "Start with the head of inspections. Borrow from a job advert for a nuclear inspector.",
-    "suits": ["Writers", "Policy people"]
+    "suits": ["Writers", "Policy people"],
+    "links": [
+      { "text": "A past job advert for a nuclear inspector", "url": "https://impactpool.org/jobs/1065256" }
+    ]
   },
   {
     "number": "2.3.4",
@@ -3385,7 +3723,10 @@
     "done_when": "An owner can see what inspectors look at, what they keep and what they destroy.",
     "rough_size": "Two pages.",
     "waiting_on": ["3.2.6.2"],
-    "suits": ["Lawyers", "Engineers"]
+    "suits": ["Lawyers", "Engineers"],
+    "links": [
+      { "text": "How chemical weapons inspectors must protect secrets", "url": "https://opcw.org/chemical-weapons-convention/annexes/confidentiality-annex" }
+    ]
   },
   {
     "number": "2.3.4.2",
@@ -3406,7 +3747,10 @@
     "done_when": "Someone wronged by an inspection knows who can hear the complaint and stop it.",
     "rough_size": "Two pages.",
     "first_step": "Compare how two countries oversee their intelligence agencies.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "Overseeing Intelligence Services: A Toolkit", "url": "https://dcaf.ch/sites/default/files/publications/documents/Born_Wills_Intelligence_oversight_TK_EN.pdf" }
+    ]
   },
   {
     "number": "2.3.4.4",
@@ -3431,7 +3775,11 @@
     "done_when": "You can say what bodies like this got done before their treaty took effect.",
     "rough_size": "Two pages.",
     "first_step": "Read how the Preparatory Commission for the nuclear test ban was set up.",
-    "suits": ["Researchers", "Policy people"]
+    "suits": ["Researchers", "Policy people"],
+    "links": [
+      { "text": "The resolution that set up the test ban commission", "url": "https://www.ctbto.org/sites/default/files/2022-11/Resolution_English.pdf" },
+      { "text": "The chemical weapons commission's first year", "url": "https://www.sipri.org/yearbook/1994/17" }
+    ]
   },
   {
     "number": "2.3.5.2",
@@ -3440,7 +3788,11 @@
     "done_when": "It says what the office may do before any treaty is signed, and a host could sign it.",
     "rough_size": "Two pages.",
     "first_step": "List a few jobs it could do with ten people.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "The resolution that set up the test ban commission", "url": "https://www.ctbto.org/sites/default/files/2022-11/Resolution_English.pdf" },
+      { "text": "Austria's agreement to host the test ban commission", "url": "https://www.ctbto.org/sites/default/files/2025-02/Host%20Country%20Agreement-E.pdf" }
+    ]
   },
   {
     "number": "2.3.5.3",
@@ -3474,7 +3826,10 @@
     "status": "waiting",
     "done_when": "It is a legal body with an address and a first working day.",
     "waiting_on": ["2.3.5.3", "2.3.5.4", "2.3.5.5"],
-    "suits": ["Lawyers", "Organizers"]
+    "suits": ["Lawyers", "Organizers"],
+    "links": [
+      { "text": "Austria's agreement to host the test ban commission", "url": "https://www.ctbto.org/sites/default/files/2025-02/Host%20Country%20Agreement-E.pdf" }
+    ]
   },
   {
     "number": "2.3.6",
@@ -3543,7 +3898,10 @@
     "done_when": "A country without labs can see what it would get for health and education.",
     "rough_size": "Two pages.",
     "first_step": "Read how the nuclear agency shares peaceful technology with its members.",
-    "suits": ["Policy people"]
+    "suits": ["Policy people"],
+    "links": [
+      { "text": "How the nuclear agency's cooperation projects work", "url": "https://www.iaea.org/services/technical-cooperation-programme/how-it-works" }
+    ]
   },
   {
     "number": "2.4.1.6",
@@ -3578,7 +3936,10 @@
     "done_when": "The drafters have an article they could put into the text.",
     "rough_size": "One article.",
     "first_step": "Read Article 4 of the Protocol, which limits trade with countries that have not joined.",
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "Montreal Protocol, Article 4 on trade with outsiders", "url": "https://ozone.unep.org/treaties/montreal-protocol/articles/article-4-control-trade-non-parties" }
+    ]
   },
   {
     "number": "2.4.2.2",
@@ -3602,7 +3963,11 @@
     "done_when": "A reader can see what each place blocks, and for whom.",
     "rough_size": "One table.",
     "first_step": "Start with the US and the Netherlands.",
-    "suits": ["Researchers", "Lawyers"]
+    "suits": ["Researchers", "Lawyers"],
+    "links": [
+      { "text": "US rules: where advanced chips need a license", "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-742/section-742.6" },
+      { "text": "Dutch rules on chipmaking machines, in English", "url": "https://www.csis.org/analysis/csis-translation-updated-dutch-export-controls-semiconductor-manufacturing-equipment" }
+    ]
   },
   {
     "number": "2.4.2.3.2",
@@ -3740,7 +4105,11 @@
     "done_when": "A lab can see who approves the first run, how large it may be and what is watched.",
     "rough_size": "One page.",
     "first_step": "Sketch three stages, from small approved runs to normal work.",
-    "suits": ["Policy people", "Researchers"]
+    "suits": ["Policy people", "Researchers"],
+    "links": [
+      { "text": "How drug trials grow in phases", "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research" },
+      { "text": "A paper on when limits on AI could be relaxed", "url": "https://arxiv.org/abs/2607.16224" }
+    ]
   },
   {
     "number": "2.5.6",
@@ -3767,7 +4136,11 @@
     "done_when": "Safety researchers who read it agree that these are the questions that matter most.",
     "rough_size": "About ten questions.",
     "first_step": "Ask a few safety researchers what they would need to see before training starts again.",
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "Foundational challenges in making language models safe", "url": "https://arxiv.org/abs/2404.09932" },
+      { "text": "Research agenda of the UK's Alignment Project", "url": "https://alignmentproject.aisi.gov.uk/research-agenda" }
+    ]
   },
   {
     "number": "2.5.7.2",
@@ -3811,7 +4184,10 @@
     "done_when": "The drafters have an article they could put into the text.",
     "rough_size": "One article on ending, restarting and leaving.",
     "waiting_on": ["2.5.3", "2.5.4", "2.5.5", "2.5.6"],
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "A paper on when limits on AI could be relaxed", "url": "https://arxiv.org/abs/2607.16224" }
+    ]
   },
   {
     "number": "2.6",
@@ -3837,7 +4213,11 @@
     "done_when": "Each side can see from it what run is coming, how large and when.",
     "rough_size": "One page.",
     "first_step": "Adapt the 1988 US-Soviet agreement on giving notice of missile launches.",
-    "suits": ["Policy people", "Engineers"]
+    "suits": ["Policy people", "Engineers"],
+    "links": [
+      { "text": "Text of the 1988 agreement on missile launch notices", "url": "https://avalon.law.yale.edu/20th_century/sov002.asp" },
+      { "text": "US-China memo on notices of major military activities", "url": "https://dod.defense.gov/Portals/1/Documents/pubs/141112_MemorandumOfUnderstandingOnNotification.pdf" }
+    ]
   },
   {
     "number": "2.6.3",
@@ -3846,7 +4226,10 @@
     "done_when": "Two willing labs could start from it. It says who stops, what is checked and what is learned.",
     "rough_size": "About three pages, for a pause of about 30 days.",
     "first_step": "List what two willing labs would have to show each other.",
-    "suits": ["Policy people", "Engineers"]
+    "suits": ["Policy people", "Engineers"],
+    "links": [
+      { "text": "The 1988 joint US-Soviet test of verification", "url": "https://nonproliferation.org/lab-to-lab-joint-verification-experiment/" }
+    ]
   },
   {
     "number": "2.6.4",
@@ -3897,7 +4280,10 @@
     "done_when": "It says the same in English and Chinese, and an expert from each side finds nothing their government could not sign.",
     "rough_size": "One page.",
     "waiting_on": ["2.6.5.3", "2.6.5.2"],
-    "suits": ["Policy people", "Language skills"]
+    "suits": ["Policy people", "Language skills"],
+    "links": [
+      { "text": "US-China memo on notices of major military activities", "url": "https://dod.defense.gov/Portals/1/Documents/pubs/141112_MemorandumOfUnderstandingOnNotification.pdf" }
+    ]
   },
   {
     "number": "2.6.5.5",
@@ -3984,7 +4370,11 @@
     "done_when": "Others can use the range in their own estimates and see where it comes from.",
     "rough_size": "One range, with its sources.",
     "first_step": "Collect published failure rates, then ask data center operators how often they replace chips.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "Llama 3 paper, with a table of chip failures in training", "url": "https://arxiv.org/pdf/2407.21783" },
+      { "text": "Study of chip errors over 2.5 years on one supercomputer", "url": "https://arxiv.org/abs/2503.11901v3" }
+    ]
   },
   {
     "number": "3.1.1.5",
@@ -4010,7 +4400,11 @@
     "done_when": "Someone who knows that country's AI scene cannot name an owner who is missing.",
     "rough_size": "Everyone who may hold more than about 100 AI chips, in one small country.",
     "first_step": "Pick a small country with few data centers.",
-    "suits": ["Researchers", "Anyone"]
+    "suits": ["Researchers", "Anyone"],
+    "links": [
+      { "text": "Epoch AI's list of chip clusters, by country and owner", "url": "https://epoch.ai/data/gpu-clusters" },
+      { "text": "How Epoch AI searched for clusters and their owners", "url": "https://arxiv.org/html/2504.16026v2" }
+    ]
   },
   {
     "number": "3.1.1.6.2",
@@ -4028,7 +4422,11 @@
     "done_when": "An inspector knows how many chips to check, and which ones, to catch a false count.",
     "rough_size": "Two pages.",
     "first_step": "Work out how many serial numbers out of 1,000 you would have to check to be 95 percent sure of spotting a 5 percent lie.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "Sample size formula for finding at least one bad item", "url": "https://vsp.pnnl.gov/help/Vsample/Design_Discover_Unacceptable_GridCells.htm" },
+      { "text": "What Does It Take to Catch a Chinchilla?", "url": "https://arxiv.org/pdf/2303.11341" }
+    ]
   },
   {
     "number": "3.1.1.6.4",
@@ -4104,7 +4502,11 @@
     "done_when": "Someone else can repeat the test and get about the same error.",
     "rough_size": "Rented servers in about three cities.",
     "first_step": "Rent cloud servers in different cities and time pings from places you know.",
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "GeoFINDR, a ping test for where a cloud server is", "url": "https://arxiv.org/pdf/2504.18685" },
+      { "text": "Location Verification for AI Chips", "url": "https://static1.squarespace.com/static/64edf8e7f2b10d716b5ba0e1/t/66599bca9485da76af1e17cc/1791302718931/Location+Verification+for+AI+Chips.pdf" }
+    ]
   },
   {
     "number": "3.1.2.4.3",
@@ -4113,7 +4515,10 @@
     "done_when": "You know which tricks work, and what stops them.",
     "rough_size": "About ten attempts.",
     "waiting_on": ["3.1.2.4.2"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Tests of fooling location checks by adding delay", "url": "https://people.cs.umass.edu/%7Ephillipa/papers/UsenixSec2010.pdf" }
+    ]
   },
   {
     "number": "3.1.2.4.4",
@@ -4122,7 +4527,10 @@
     "done_when": "Engineers from two rival countries agree that it works without trusting the other side or the chip maker.",
     "rough_size": "One design, and a test version on rented servers.",
     "waiting_on": ["3.1.2.4.3"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Telling chips apart without secret keys inside them", "url": "https://arxiv.org/pdf/2605.01930" }
+    ]
   },
   {
     "number": "3.1.2.4.5",
@@ -4169,7 +4577,11 @@
     "done_when": "You know what a maker can say about a chip after it is sold.",
     "rough_size": "About three makers.",
     "first_step": "Read the warranty and serial number pages for one data center chip.",
-    "suits": ["Anyone", "Engineers"]
+    "suits": ["Anyone", "Engineers"],
+    "links": [
+      { "text": "What an Nvidia chip reports about itself", "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html" },
+      { "text": "Nvidia's support, repair and warranty rules", "url": "https://docs.nvidia.com/enterprise-support-and-services-user-guide/nvidia-enterprise-support-details/index.html" }
+    ]
   },
   {
     "number": "3.1.2.5.4",
@@ -4178,7 +4590,10 @@
     "done_when": "Two people can both update it and see each other's changes.",
     "rough_size": "About 100 invented chips.",
     "waiting_on": ["3.1.2.5.2"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "How to build a log that nobody can quietly change", "url": "https://research.swtch.com/tlog" }
+    ]
   },
   {
     "number": "3.1.2.5.5",
@@ -4228,7 +4643,10 @@
     "done_when": "Someone who knows the industry cannot name a plant that is missing.",
     "rough_size": "One table with owner, place and product.",
     "first_step": "Start with TSMC, Samsung, SK Hynix, Micron and SMIC.",
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "Wikipedia's list of chip plants", "url": "https://en.wikipedia.org/wiki/List_of_semiconductor_fabrication_plants" }
+    ]
   },
   {
     "number": "3.1.3.2",
@@ -4237,7 +4655,11 @@
     "done_when": "The people drafting the list of covered chips, plants and machines know which machines to put on it, and who makes them.",
     "rough_size": "About ten machines.",
     "first_step": "Start with ASML's extreme ultraviolet lithography machines.",
-    "suits": ["Researchers", "Engineers"]
+    "suits": ["Researchers", "Engineers"],
+    "links": [
+      { "text": "Which chip-making tools come from only a few firms", "url": "https://eto.tech/blog/five-key-facts-chokepoints-chip-supply-chain/" },
+      { "text": "Dataset of chip-making tools, makers and countries", "url": "https://eto.tech/dataset-docs/chipexplorer" }
+    ]
   },
   {
     "number": "3.1.3.3",
@@ -4252,7 +4674,11 @@
     "done_when": "You can point to every place where it could be counted.",
     "rough_size": "One page.",
     "first_step": "Follow one chip from TSMC through packaging to a server maker.",
-    "suits": ["Engineers", "Researchers"]
+    "suits": ["Engineers", "Researchers"],
+    "links": [
+      { "text": "Industry report on AI data centers, from chip design to server", "url": "https://www.semiconductors.org/wp-content/uploads/2026/06/SIA-AI-Data-Center-Report_June-2026.pdf" },
+      { "text": "How memory and logic are packaged into AI chips, and by whom", "url": "https://ifp.org/ai-chip-supply-diversion/" }
+    ]
   },
   {
     "number": "3.1.3.3.2",
@@ -4322,7 +4748,11 @@
     "done_when": "You know what would stop a small owner from moving its chips.",
     "rough_size": "About two good answers, after asking five owners.",
     "first_step": "Write to your nearest university computing center.",
-    "suits": ["Anyone", "Researchers"]
+    "suits": ["Anyone", "Researchers"],
+    "links": [
+      { "text": "How Berkeley moved a small research data center in three weeks", "url": "https://static.usenix.org/events/lisa11/tech/full_papers/Kuroda.pdf" },
+      { "text": "Yale's plan for moving its clusters to a shared site", "url": "https://docs.ycrc.yale.edu/clusters/data-center-migration" }
+    ]
   },
   {
     "number": "3.1.4.3",
@@ -4604,7 +5034,12 @@
     "done_when": "Anyone can download enough labeled traffic to build a first sorter.",
     "rough_size": "A few hours of each.",
     "first_step": "Run a small training job on two rented machines, then a chatbot, and record what passes between them.",
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Nvidia's note on recording traffic between fast network cards", "url": "https://networking-docs.nvidia.com/doca/archive/3-6-1/offloaded-traffic-sniffer" },
+      { "text": "A public benchmark of recorded chatbot traffic", "url": "https://arxiv.org/pdf/2609.31877" },
+      { "text": "Amodo Design's note", "url": "https://amododesign.com/notes/2026-09-15-network-tap-inference-verification/" }
+    ]
   },
   {
     "number": "3.2.2.5.3",
@@ -4724,7 +5159,11 @@
     "done_when": "An inspector can look up how much to rerun for the chance they want of catching a lie.",
     "rough_size": "One table.",
     "first_step": "Start with one false job hidden among 1,000.",
-    "suits": ["Engineers", "Researchers"]
+    "suits": ["Engineers", "Researchers"],
+    "links": [
+      { "text": "Sample size formula for finding at least one bad item", "url": "https://vsp.pnnl.gov/help/Vsample/Design_Discover_Unacceptable_GridCells.htm" },
+      { "text": "Fingerprinting All AI Cluster I/O", "url": "https://arxiv.org/pdf/2606.10724" }
+    ]
   },
   {
     "number": "3.2.3.8",
@@ -4822,7 +5261,10 @@
     "status": "waiting",
     "done_when": "Teams from at least two countries have tried, and it is public what happened.",
     "waiting_on": ["3.2.4.3.3"],
-    "suits": ["Engineers", "Organizers"]
+    "suits": ["Engineers", "Organizers"],
+    "links": [
+      { "text": "DARPA's contest to break its secure hardware", "url": "https://www.darpa.mil/news/2021/feet-bug-bounty-hardware" }
+    ]
   },
   {
     "number": "3.2.4.3.6",
@@ -4874,7 +5316,10 @@
     "done_when": "Each side has written up what went wrong.",
     "rough_size": "One visit.",
     "waiting_on": ["3.2.5.1"],
-    "suits": ["Engineers", "Organizers"]
+    "suits": ["Engineers", "Organizers"],
+    "links": [
+      { "text": "Report on the UK and Norway's mock nuclear inspection", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
+    ]
   },
   {
     "number": "3.2.5.3",
@@ -4892,7 +5337,11 @@
     "done_when": "For each skill, you know how to test whether someone has it.",
     "rough_size": "One page.",
     "first_step": "Compare how nuclear inspectors are trained with what a data center visit would involve.",
-    "suits": ["Engineers", "Researchers"]
+    "suits": ["Engineers", "Researchers"],
+    "links": [
+      { "text": "How the nuclear agency trains new inspectors", "url": "https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull51-2/51203413637.pdf" },
+      { "text": "Handbook of nuclear inspection methods and equipment", "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/nvs1_web.pdf" }
+    ]
   },
   {
     "number": "3.2.5.3.2",
@@ -4901,7 +5350,10 @@
     "done_when": "A new inspector can arrive, count and seal by following it.",
     "rough_size": "About five pages.",
     "waiting_on": ["3.2.5.2"],
-    "suits": ["Writers", "Engineers"]
+    "suits": ["Writers", "Engineers"],
+    "links": [
+      { "text": "Handbook of nuclear inspection methods and equipment", "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/nvs1_web.pdf" }
+    ]
   },
   {
     "number": "3.2.5.3.3",
@@ -4947,7 +5399,11 @@
     "done_when": "You know what owners guard most, in their own words.",
     "rough_size": "About two operators.",
     "first_step": "Write to one operator with five yes-or-no questions.",
-    "suits": ["Researchers", "Anyone"]
+    "suits": ["Researchers", "Anyone"],
+    "links": [
+      { "text": "Why data center operators resist sharing site data", "url": "https://network.uptimeinstitute.com/sites/default/files/attachments/2025/03/Uptime%20Institute%20observations%20of%20the%20Information%20and%20KPI%20reporting%20process_0.pdf" },
+      { "text": "Security practices at large US data centers, with sources", "url": "https://www.lesswrong.com/posts/prvStvFqcvnRKs4zE/physical-security-at-hyperscale-data-centers-in-the-us" }
+    ]
   },
   {
     "number": "3.2.6.3",
@@ -4956,7 +5412,11 @@
     "done_when": "An owner agrees that it would give away nothing but the answer.",
     "rough_size": "Two pages.",
     "waiting_on": ["3.2.6.2"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Chemical weapons treaty rules on protecting secrets", "url": "https://opcw.org/chemical-weapons-convention/annexes/confidentiality-annex" },
+      { "text": "Report on the UK and Norway's mock nuclear inspection", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
+    ]
   },
   {
     "number": "3.2.6.4",
@@ -4964,7 +5424,10 @@
     "status": "waiting",
     "done_when": "It answers one question on a practice system, and nothing else comes out.",
     "waiting_on": ["3.2.6.3"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "How a pass or fail nuclear checker was built on an old Apple", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821101" }
+    ]
   },
   {
     "number": "3.2.6.5",
@@ -5161,7 +5624,10 @@
     "done_when": "Every likely site has a score, and someone has looked at the strongest ones.",
     "rough_size": "About the top fifty by hand.",
     "waiting_on": ["3.3.1.2.6"],
-    "suits": ["Engineers", "Researchers"]
+    "suits": ["Engineers", "Researchers"],
+    "links": [
+      { "text": "Good practice for making large maps with machine learning", "url": "https://arxiv.org/pdf/2607.24532" }
+    ]
   },
   {
     "number": "3.3.1.2.11",
@@ -5266,7 +5732,11 @@
     "done_when": "There is a hit rate for people with no help, so a guide or a detector can be compared with it.",
     "rough_size": "About twenty images, half of them data centers.",
     "first_step": "Ask a friend to pull free satellite images without telling you which is which.",
-    "suits": ["Anyone", "Researchers"]
+    "suits": ["Anyone", "Researchers"],
+    "links": [
+      { "text": "How to find and download Copernicus satellite images", "url": "https://documentation.dataspace.copernicus.eu/Applications/Browser.html" },
+      { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers?tab=power" }
+    ]
   },
   {
     "number": "3.3.1.4.3",
@@ -5288,7 +5758,10 @@
     "done_when": "On images they have not seen, they are right often enough to meet a mark set beforehand. If not, train more and repeat with new images.",
     "rough_size": "About ten volunteers.",
     "waiting_on": ["3.3.1.4.1", "3.3.1.4.2"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "Starter guide to reading satellite images of nuclear sites", "url": "https://fas.org/publication/report-guide-satellite-imagery-analysis-nuclear-age/" }
+    ]
   },
   {
     "number": "3.3.2",
@@ -5315,7 +5788,11 @@
     "done_when": "You can see how much power real AI sites draw.",
     "rough_size": "About ten sites, with source and year.",
     "first_step": "Start with company sustainability reports and local permit filings.",
-    "suits": ["Anyone", "Researchers"]
+    "suits": ["Anyone", "Researchers"],
+    "links": [
+      { "text": "Meta's electricity use for each data center", "url": "https://sustainability.atmeta.com/asset/2025-environmental-data-index" },
+      { "text": "How Epoch AI estimates a site's power from permits and images", "url": "https://epoch.ai/data/data-centers-documentation/methodology" }
+    ]
   },
   {
     "number": "3.3.2.3",
@@ -5324,7 +5801,12 @@
     "done_when": "You know in which key countries the data exists.",
     "rough_size": "About ten countries.",
     "first_step": "Start with the countries that host the most AI chips.",
-    "suits": ["Researchers", "Language skills"]
+    "suits": ["Researchers", "Language skills"],
+    "links": [
+      { "text": "Law firm summary of the planned US data center energy survey", "url": "https://www.mcguirewoods.com/client-resources/alerts/2026/12/eia-proposes-annual-survey-of-u-s-data-center-energy-consumption/" },
+      { "text": "China's 2024 manual for data center energy inspections (Chinese)", "url": "https://www.gov.cn/zhengce/zhengceku/202404/P020240517496566744152.pdf" },
+      { "text": "EU rule on what data centers must report", "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/2024-05-17/eng/pdf" }
+    ]
   },
   {
     "number": "3.3.2.4",
@@ -5333,7 +5815,10 @@
     "done_when": "You know what they would notice and what would slip past them.",
     "rough_size": "About two good answers, after asking five engineers.",
     "first_step": "Write three questions and send them to one grid operator.",
-    "suits": ["Anyone", "Researchers"]
+    "suits": ["Anyone", "Researchers"],
+    "links": [
+      { "text": "US grid reliability body's paper on the risks of large loads", "url": "https://www.nerc.com/comm/RSTC_Reliability_Guidelines/Whitepaper%20Characteristics%20and%20Risks%20of%20Emerging%20Large%20Loads.pdf" }
+    ]
   },
   {
     "number": "3.3.2.5",
@@ -5449,7 +5934,11 @@
     "done_when": "You know which key countries have one and which do not.",
     "rough_size": "About ten countries.",
     "first_step": "Start with the countries that host the most AI chips.",
-    "suits": ["Researchers", "Language skills"]
+    "suits": ["Researchers", "Language skills"],
+    "links": [
+      { "text": "What Germany's data center register shows (German)", "url": "https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe" },
+      { "text": "Shanghai's 2026 inspection notice, naming data centers (Chinese)", "url": "https://www.sheitc.sh.gov.cn/cmsres/8a/8a61c307483244288c9ec4eedbfd9eae/8a4f49d68773fe456e6d52cdbee735cc.pdf" }
+    ]
   },
   {
     "number": "3.3.2.7.4",
@@ -5488,7 +5977,11 @@
     "done_when": "You can say what the data shows, what it hides and where to get records of single shipments.",
     "rough_size": "One country's imports for 2025.",
     "first_step": "Look up codes 8471 and 8473 in the UN's Comtrade database.",
-    "suits": ["Researchers"]
+    "suits": ["Researchers"],
+    "links": [
+      { "text": "UN Comtrade search page", "url": "https://comtrade.un.org/en/trade-statistics" },
+      { "text": "Guide to tracking weapons-related goods through trade data", "url": "https://fas.org/wp-content/uploads/media/Tracking-Proliferation-through-Trade-Data.pdf" }
+    ]
   },
   {
     "number": "3.3.3.1.2",
@@ -5510,7 +6003,10 @@
     "done_when": "There are real cases that nobody used to write the rules.",
     "rough_size": "About five cases.",
     "waiting_on": ["3.3.3.1.2"],
-    "suits": ["Researchers", "Lawyers"]
+    "suits": ["Researchers", "Lawyers"],
+    "links": [
+      { "text": "US case over allegedly relabeled Nvidia chips bound for China", "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network" }
+    ]
   },
   {
     "number": "3.3.3.1.4",
@@ -5542,7 +6038,11 @@
     "done_when": "You know which parts have so few makers that their orders are worth watching.",
     "rough_size": "About fifteen parts.",
     "first_step": "Take one published cluster design and list its transformers, switches, cooling units and cables.",
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "Parts list for a 127-node Nvidia H100 cluster", "url": "https://docs.nvidia.com/dgx-superpod/reference-architecture-scalable-infrastructure-h100/latest/components.html" },
+      { "text": "Nvidia's data center design guide for H100 clusters", "url": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/_downloads/9928713c379aa7ae4ab09fc22506fa01/nvidia-dgx-superpod-data-center-design-dgx-h100.pdf" }
+    ]
   },
   {
     "number": "3.3.3.2.2",
@@ -5560,7 +6060,10 @@
     "done_when": "A supplier knows what counts as large, who reports it and to whom.",
     "rough_size": "One page.",
     "waiting_on": ["3.3.3.2.2"],
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "EU rule on reporting suspicious chemical orders", "url": "https://www.legislation.gov.uk/eur/2019/1148/article/9" }
+    ]
   },
   {
     "number": "3.3.3.2.4",
@@ -5600,7 +6103,11 @@
     "done_when": "An insider can see who answers, how they stay safe and what happens next.",
     "rough_size": "About three pages.",
     "first_step": "Compare how existing bodies take reports from insiders.",
-    "suits": ["Lawyers", "Policy people"]
+    "suits": ["Lawyers", "Policy people"],
+    "links": [
+      { "text": "Review of whistleblower policies across UN bodies", "url": "https://digitallibrary.un.org/record/1643065/files/JIU_REP_2018_4-EN.pdf" },
+      { "text": "How the US financial regulator handles a tip, step by step", "url": "https://www.sec.gov/whistleblower-process/index.html" }
+    ]
   },
   {
     "number": "3.3.4.1.2",
@@ -5609,7 +6116,11 @@
     "done_when": "You can say what made insiders speak up, and what nearly stopped them.",
     "rough_size": "About five cases, one page each.",
     "first_step": "Start with the scientist whose 1989 defection exposed the Soviet biological weapons program.",
-    "suits": ["Researchers", "Writers"]
+    "suits": ["Researchers", "Writers"],
+    "links": [
+      { "text": "Documents on the 1989 defection and the Soviet cover-up", "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB315/" },
+      { "text": "How the Soviet bioweapons program was revealed", "url": "https://thebulletin.org/2009/11/the-other-berlin-wall-how-the-soviet-bioweapons-program-was-revealed/" }
+    ]
   },
   {
     "number": "3.3.4.1.3",
@@ -5634,7 +6145,10 @@
     "status": "waiting",
     "done_when": "It is public, and a test report in each language got a quick answer.",
     "waiting_on": ["3.3.4.1.4"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "Setup guide for GlobaLeaks whistleblowing software", "url": "https://docs.globaleaks.org/en/stable/setup/index.html" }
+    ]
   },
   {
     "number": "3.3.4.1.6",
@@ -5658,7 +6172,11 @@
     "done_when": "The drafters can see what made shelter possible each time.",
     "rough_size": "About five cases, with who, where and under what rule.",
     "first_step": "Start with cases from nuclear and chemical weapons programs.",
-    "suits": ["Researchers", "Lawyers"]
+    "suits": ["Researchers", "Lawyers"],
+    "links": [
+      { "text": "Proposal to shelter scientists who expose weapons programs", "url": "https://www.brookings.edu/opinions/protected-speech-strengthening-wmd-whistleblowers/" },
+      { "text": "The Russian chemist who exposed a chemical weapons program", "url": "https://en.wikipedia.org/wiki/Vil_Mirzayanov" }
+    ]
   },
   {
     "number": "3.3.4.2.2",
@@ -5667,7 +6185,10 @@
     "done_when": "An insider's lawyer would tell them it is safe to rely on.",
     "rough_size": "Half a page.",
     "waiting_on": ["3.3.4.2.1", "1.5.4.5"],
-    "suits": ["Lawyers"]
+    "suits": ["Lawyers"],
+    "links": [
+      { "text": "Model nuclear weapons treaty with an asylum clause", "url": "https://digitallibrary.un.org/record/620244/files/A_62_650-EN.pdf" }
+    ]
   },
   {
     "number": "3.3.4.2.3",
@@ -5715,7 +6236,11 @@
     "done_when": "You can say whether it could break MIRI's limit, and show the sum.",
     "rough_size": "One page.",
     "first_step": "Check this rough sum, then redo it for 1,000 and 100 chips: 10,000 H100s running for a year do about 10^26 calculations, a hundred times MIRI's proposed limit.",
-    "suits": ["Engineers", "Researchers"]
+    "suits": ["Engineers", "Researchers"],
+    "links": [
+      { "text": "How to estimate training compute from chips and time", "url": "https://epoch.ai/blog/estimating-training-compute" },
+      { "text": "Why MIRI's draft sets its limits where it does", "url": "https://www.lesswrong.com/posts/9aJLvMxthWJCNx8Q4/considerations-for-setting-the-flop-thresholds-in-our" }
+    ]
   },
   {
     "number": "3.3.5.4",
@@ -5770,7 +6295,11 @@
     "done_when": "Someone with a lead knows who looks, in what order, and when it goes to inspectors.",
     "rough_size": "One page.",
     "first_step": "Look at how investigative journalists confirm a location from public sources.",
-    "suits": ["Researchers", "Policy people"]
+    "suits": ["Researchers", "Policy people"],
+    "links": [
+      { "text": "Bellingcat on confirming where a picture was taken", "url": "https://bellingcat.com/resources/how-tos/2015/07/25/searching-the-earth-essential-geolocation-tools-for-verification" },
+      { "text": "UN guide to investigations with public online sources", "url": "https://digitallibrary.un.org/record/3973652?ln=en" }
+    ]
   },
   {
     "number": "3.3.6.4",
@@ -5863,7 +6392,10 @@
     "done_when": "Anyone can score a review tool on changes that its builders have not seen.",
     "rough_size": "About twenty hidden changes.",
     "waiting_on": ["3.4.4.2"],
-    "suits": ["Engineers"]
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "A benchmark of hidden sabotage in AI research code", "url": "https://arxiv.org/pdf/2604.16286" }
+    ]
   },
   {
     "number": "3.4.4.4",
@@ -5993,7 +6525,11 @@
     "done_when": "You know how the hiders got away with it, or what gave them away.",
     "rough_size": "About a day with four people.",
     "first_step": "Invite a few people. One pair hides a training run and the other looks for it.",
-    "suits": ["Engineers", "Organizers"]
+    "suits": ["Engineers", "Organizers"],
+    "links": [
+      { "text": "NATO center's guide to building a tabletop exercise", "url": "https://stratcomcoe.org/publications/download/Constructing-a-Table-Top-Exercise-DIGITAL-FINAL-dccfe.pdf" },
+      { "text": "Report on a role-played weapons inspection, 2010", "url": "https://assets.publishing.service.gov.uk/media/5a78e298e5274a277e690394/20120426_2010_ukni_man_access_exercise.pdf" }
+    ]
   },
   {
     "number": "3.5.6",
@@ -6070,7 +6606,11 @@
     "done_when": "Both governments have a proposal they could say yes to.",
     "rough_size": "Two pages.",
     "first_step": "Pick two governments and find one official in each. Then build on the Dutch demo: who hosts, what is checked and for how long.",
-    "suits": ["Policy people", "Engineers"]
+    "suits": ["Policy people", "Engineers"],
+    "links": [
+      { "text": "How the UK and Norway tested warhead checks together", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" },
+      { "text": "Report on the Dutch government's test (Dutch)", "url": "https://www.dutchitchannel.nl/news/765478/primeur-bij-ssc-ict-hardware-verificatie-voor-ai" }
+    ]
   },
   {
     "number": "3.5.8.3",
@@ -6104,7 +6644,10 @@
     "done_when": "Anyone building a check can read what went wrong and why.",
     "rough_size": "One short report.",
     "waiting_on": ["3.5.8.5"],
-    "suits": ["Engineers", "Writers"]
+    "suits": ["Engineers", "Writers"],
+    "links": [
+      { "text": "Lessons from the UK and Norway's warhead check trials", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
+    ]
   },
   {
     "number": "4",
@@ -6162,7 +6705,10 @@
     "rough_size": "About ten newcomers at first.",
     "first_step": "Ask a few people you know what they are good at, and pick a goal for each.",
     "suits": ["Organizers", "Anyone"],
-    "also_serves": ["4.1.5"]
+    "also_serves": ["4.1.5"],
+    "links": [
+      { "text": "How to write a clear volunteer role", "url": "https://www.ncvo.org.uk/help-and-guidance/involving-volunteers/recruiting-and-welcoming-volunteers/recruiting-volunteers/creating-a-volunteer-role" }
+    ]
   },
   {
     "number": "4.1.5",
@@ -6225,7 +6771,11 @@
     "done_when": "You know where people in each field meet and read, and whom to write to.",
     "rough_size": "About three per field.",
     "first_step": "Start with the field you know best.",
-    "suits": ["Anyone", "Organizers"]
+    "suits": ["Anyone", "Organizers"],
+    "links": [
+      { "text": "Local chapters of the nuclear materials institute", "url": "https://members.inmm.org/page/profchapters" },
+      { "text": "AISafety.com's field map", "url": "https://aisafety.com/map" }
+    ]
   },
   {
     "number": "4.1.5.7",
@@ -6255,7 +6805,10 @@
     "done_when": "People came, and they want another one.",
     "rough_size": "About five people.",
     "first_step": "Pick a date and a free room, and invite a few people you know.",
-    "suits": ["Organizers", "Anyone"]
+    "suits": ["Organizers", "Anyone"],
+    "links": [
+      { "text": "PauseAI's guide to local organizing", "url": "https://pauseai.info/local-organizing" }
+    ]
   },
   {
     "number": "4.1.8",
@@ -6297,7 +6850,11 @@
     "done_when": "A newcomer who has read it can follow the papers linked under \"Make a pause work\".",
     "rough_size": "About seven readings, each with a question.",
     "first_step": "Choose from the papers linked under \"Make a pause work\".",
-    "suits": ["Researchers", "Anyone"]
+    "suits": ["Researchers", "Anyone"],
+    "links": [
+      { "text": "MIRI's short version of its draft agreement", "url": "https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/" },
+      { "text": "Source list of the AI Verification Tech Map", "url": "https://trustbutveri.fyi/sources/" }
+    ]
   },
   {
     "number": "4.1.8.4",
@@ -6306,7 +6863,10 @@
     "done_when": "You know what people found hard, and some of them want to take on a goal.",
     "rough_size": "About ten people.",
     "waiting_on": ["4.1.8.3"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "How to run a lively reading group", "url": "https://forum.effectivealtruism.org/posts/RZ4cWxEkTsCqGgfut/how-to-run-a-high-energy-reading-group" }
+    ]
   },
   {
     "number": "4.1.8.5",
@@ -6330,7 +6890,10 @@
     "done_when": "You can say which goals are stuck without one, and what skills each takes.",
     "rough_size": "About ten goals.",
     "first_step": "Look for goals that many waiting ones depend on.",
-    "suits": ["Anyone", "Organizers"]
+    "suits": ["Anyone", "Organizers"],
+    "links": [
+      { "text": "Skills that AI verification needs, field by field", "url": "https://ai-2040.com/supplements/verification-plan/get-involved" }
+    ]
   },
   {
     "number": "4.1.9.2",
@@ -6461,7 +7024,10 @@
     "status": "waiting",
     "done_when": "One registered charity has agreed.",
     "waiting_on": ["4.2.5.3"],
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "Directory of charities that hold money for projects", "url": "https://fiscalsponsordirectory.org/" }
+    ]
   },
   {
     "number": "4.2.5.5",
@@ -6512,7 +7078,12 @@
     "done_when": "You can see where groups want the same thing in different words, and where they really differ.",
     "rough_size": "About ten groups.",
     "first_step": "Copy the one-line demand from PauseAI, ControlAI and 2000hours.org.",
-    "suits": ["Writers", "Anyone"]
+    "suits": ["Writers", "Anyone"],
+    "links": [
+      { "text": "PauseAI's proposal", "url": "https://pauseai.info/proposal" },
+      { "text": "ControlAI's home page", "url": "https://controlai.org/" },
+      { "text": "2000hours.org", "url": "https://2000hours.org/" }
+    ]
   },
   {
     "number": "4.3.2",
@@ -6576,7 +7147,10 @@
     "done_when": "Groups can see what it would do for them and what it must not do.",
     "rough_size": "One page with about five jobs.",
     "first_step": "Ask a few groups what they would hand over to someone else.",
-    "suits": ["Organizers"]
+    "suits": ["Organizers"],
+    "links": [
+      { "text": "What shared support offices do for a group of organizations", "url": "https://ssir.org/articles/entry/understanding_the_value_of_backbone_organizations_in_collective_impact_2" }
+    ]
   },
   {
     "number": "4.3.4.5",
