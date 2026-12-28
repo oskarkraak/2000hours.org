@@ -6621,37 +6621,49 @@
   {
     "number": "4.4.1",
     "title": "Check if an ongoing goal is still going",
-    "status": "waiting",
+    "status": "open",
     "done_when": "Its entry says what is true now, with a public link. Repeat until each ongoing goal has been checked lately.",
     "rough_size": "About half an hour per goal.",
-    "waiting_on_other": "A way to send in changes to this page",
-    "suits": ["Anyone"]
+    "first_step": "Pick an ongoing goal and open its links. If something has changed, edit its entry in goals.json on GitHub and open a pull request, or open an issue.",
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "This site on GitHub", "url": "https://github.com/oskarkraak/2000hours.org" }
+    ]
   },
   {
     "number": "4.4.2",
     "title": "Ask a group if its entry is right",
-    "status": "waiting",
+    "status": "open",
     "done_when": "The group agrees with its entry, and the page says whether it wants help. Repeat for each group with ongoing work.",
     "rough_size": "One short message per group.",
-    "waiting_on_other": "A way to send in changes to this page",
-    "suits": ["Anyone"]
+    "first_step": "Pick an ongoing goal, send the group its entry and ask what is wrong or missing. Then send in the changes on GitHub, as a pull request or an issue.",
+    "suits": ["Anyone"],
+    "links": [
+      { "text": "This site on GitHub", "url": "https://github.com/oskarkraak/2000hours.org" }
+    ]
   },
   {
     "number": "4.4.3",
     "title": "Add work that is missing",
-    "status": "waiting",
+    "status": "open",
     "done_when": "Someone looking for a goal can see that this work is done or under way, and where to read about it.",
     "rough_size": "One entry with a public link.",
-    "waiting_on_other": "A way to send in changes to this page",
-    "suits": ["Anyone", "Researchers"]
+    "first_step": "Search this page for work you know about. If it is missing, open an issue on GitHub with a public link, or add an entry to goals.json and open a pull request.",
+    "suits": ["Anyone", "Researchers"],
+    "links": [
+      { "text": "This site on GitHub", "url": "https://github.com/oskarkraak/2000hours.org" }
+    ]
   },
   {
     "number": "4.4.4",
     "title": "Write a script that finds dead links",
-    "status": "waiting",
+    "status": "open",
     "done_when": "Anyone helping with this page can see which links no longer work.",
     "rough_size": "One small script.",
-    "waiting_on_other": "A way to send in changes to this page",
-    "suits": ["Engineers"]
+    "first_step": "Copy the repository and collect every link in goals.json. Some sites block scripts, so list those separately.",
+    "suits": ["Engineers"],
+    "links": [
+      { "text": "This site on GitHub", "url": "https://github.com/oskarkraak/2000hours.org" }
+    ]
   }
 ]
