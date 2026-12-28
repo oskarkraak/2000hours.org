@@ -2315,9 +2315,9 @@
   {
     "id": "A206",
     "parent": "A201",
-    "title": "Check real training runs from outside",
+    "title": "Check one real training run from outside",
     "why": "Testing a finished model is not the same as confirming how it was trained.",
-    "done_when": "Most leading labs have had a training run checked, and the reports are public."
+    "done_when": "One lab and one outside group have published what was checked and how."
   },
   {
     "id": "A207",
@@ -2328,7 +2328,7 @@
     "rough_size": "About three pages.",
     "first_step": "List what a lab would have to show to prove that a run stayed under 10^24 FLOP.",
     "suits": ["Engineers"],
-    "also_serves": ["C48"],
+    "also_serves": ["C49"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
     ]
@@ -2338,22 +2338,31 @@
     "parent": "A206",
     "title": "Find a lab and an outside group willing to try it",
     "status": "waiting",
-    "done_when": "One more pair has agreed in writing. Repeat until most leading labs have.",
+    "done_when": "Both have agreed in writing.",
     "waiting_on": ["A207", "A205"],
     "suits": ["Policy people", "Engineers"]
   },
   {
     "id": "A209",
     "parent": "A206",
-    "title": "Check one training run and publish the result",
+    "title": "Carry it out and publish the result",
     "status": "waiting",
-    "done_when": "Outsiders have confirmed at least one part of the run, and a joint report is public. Repeat with a run at another lab.",
+    "done_when": "Outsiders have confirmed at least one part of the run, and a joint report is public.",
     "rough_size": "One part to start with, such as the power records.",
     "waiting_on": ["A208"],
-    "suits": ["Engineers", "Policy people"]
+    "suits": ["Engineers"]
   },
   {
     "id": "A210",
+    "parent": "A201",
+    "title": "Check training runs at other labs, one at a time",
+    "status": "waiting",
+    "done_when": "One more lab has had a training run checked, and the report is public. Repeat until most leading labs have.",
+    "waiting_on": ["A209"],
+    "suits": ["Engineers", "Policy people"]
+  },
+  {
+    "id": "A211",
     "parent": "A195",
     "title": "Clear the legal risk of pausing together",
     "why": "Four customers sued Anthropic, OpenAI, Google and SpaceXAI in September 2026 over an alleged agreement to slow down.",
@@ -2363,8 +2372,8 @@
     ]
   },
   {
-    "id": "A211",
-    "parent": "A210",
+    "id": "A212",
+    "parent": "A211",
     "title": "Explain what US law already allows",
     "status": "open",
     "done_when": "A lab's lawyer can see what is allowed today and what would still need clearance.",
@@ -2376,8 +2385,8 @@
     ]
   },
   {
-    "id": "A212",
-    "parent": "A210",
+    "id": "A213",
+    "parent": "A211",
     "title": "Explain what the court's ruling means for a joint pause",
     "status": "waiting",
     "why": "The companies asked the court to dismiss the case on December 11, 2026. The ruling may show whether talking in public about a slowdown can count as an illegal agreement.",
@@ -2391,29 +2400,29 @@
     ]
   },
   {
-    "id": "A213",
-    "parent": "A210",
+    "id": "A214",
+    "parent": "A211",
     "title": "Get formal clearance",
     "why": "A memo explains the law. A letter from the Justice Department would not stop private lawsuits, so labs need an exemption too.",
     "done_when": "The Justice Department has said it would not challenge a joint pause, and Congress has passed an exemption that also covers private lawsuits."
   },
   {
-    "id": "A214",
-    "parent": "A213",
+    "id": "A215",
+    "parent": "A214",
     "title": "Introduce a first antitrust exemption for AI safety",
     "status": "done",
     "who": "Rep. Bob Latta and Sen. Adam Schiff",
     "date": "July 2026",
     "details": "Companies could agree to limit training to reduce serious AI risks, if they tell the Justice Department first. Members of both parties backed it in both chambers. It has not become law, and it lapses when this Congress ends on January 3, 2027.",
-    "leads_to": ["A217", "A218"],
+    "leads_to": ["A218", "A219"],
     "links": [
       { "text": "Text of the House bill, H.R. 9914", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9914ih/html/BILLS-119hr9914ih.htm" },
       { "text": "The Senate bill, S. 5105", "url": "https://www.govinfo.gov/app/details/BILLS-119s5105is" }
     ]
   },
   {
-    "id": "A215",
-    "parent": "A213",
+    "id": "A216",
+    "parent": "A214",
     "title": "Draft a request for a business review letter",
     "status": "open",
     "done_when": "A lab's lawyers could send it after small changes.",
@@ -2427,17 +2436,17 @@
     ]
   },
   {
-    "id": "A216",
-    "parent": "A213",
+    "id": "A217",
+    "parent": "A214",
     "title": "Ask labs' lawyers to send the request",
     "status": "waiting",
     "done_when": "One lab's lawyers have been asked, and their answer is on record. Repeat until one lab has sent it to the Justice Department.",
-    "waiting_on": ["A215"],
+    "waiting_on": ["A216"],
     "suits": ["Lawyers"]
   },
   {
-    "id": "A217",
-    "parent": "A213",
+    "id": "A218",
+    "parent": "A214",
     "title": "Write the changes the exemption needs to cover a joint pause",
     "status": "open",
     "done_when": "A lawmaker could put them in the next version of the bill, and each one says which gap it closes.",
@@ -2451,8 +2460,8 @@
     ]
   },
   {
-    "id": "A218",
-    "parent": "A213",
+    "id": "A219",
+    "parent": "A214",
     "title": "Ask the exemption's sponsors when they will file it again",
     "status": "open",
     "done_when": "You know whether and when each sponsor will file it in the new Congress, or that the office will not say.",
@@ -2465,33 +2474,33 @@
     ]
   },
   {
-    "id": "A219",
-    "parent": "A213",
+    "id": "A220",
+    "parent": "A214",
     "title": "Get the changes into the new bill",
     "status": "waiting",
     "done_when": "Both sponsors have seen the changes, and you know which ones they will add. If they refuse, one other member has been asked to propose them.",
-    "waiting_on": ["A217", "A218"],
+    "waiting_on": ["A218", "A219"],
     "suits": ["Policy people", "Lawyers"]
   },
   {
-    "id": "A220",
-    "parent": "A213",
+    "id": "A221",
+    "parent": "A214",
     "title": "Ask more members to back the exemption",
     "status": "waiting",
     "done_when": "One more member has been asked, and the answer is on record. Repeat until both chambers have enough backers to pass it, then ask the leaders for a vote.",
-    "waiting_on": ["A218"],
+    "waiting_on": ["A219"],
     "suits": ["Policy people", "Organizers"]
   },
   {
-    "id": "A221",
+    "id": "A222",
     "parent": "A195",
     "title": "Back staff who speak up",
     "why": "People inside the labs are often the first to see a problem.",
     "done_when": "Staff at every leading lab can raise an alarm without losing their job."
   },
   {
-    "id": "A222",
-    "parent": "A221",
+    "id": "A223",
+    "parent": "A222",
     "title": "Publish a staff call for tools to slow AI",
     "status": "done",
     "who": "Employees of OpenAI, Anthropic, Google, Meta and others",
@@ -2502,22 +2511,22 @@
     ]
   },
   {
-    "id": "A223",
-    "parent": "A221",
+    "id": "A224",
+    "parent": "A222",
     "title": "Protect AI whistleblowers in US law",
     "status": "ongoing",
     "who": "National Whistleblower Center and the bill's sponsors",
     "date": "December 2026",
     "details": "S. 1792 and H.R. 3460, introduced in May 2025 with support from both parties. The bill had not passed as of December 17, 2026. If it has not passed by January 3, it has to be introduced again.",
     "how_to_help": "The center asks people to contact Congress.",
-    "also_serves": ["C161"],
+    "also_serves": ["C165"],
     "links": [
       { "text": "National Whistleblower Center's page", "url": "https://www.whistleblowers.org/actions/aiwpa/" }
     ]
   },
   {
-    "id": "A224",
-    "parent": "A221",
+    "id": "A225",
+    "parent": "A222",
     "title": "Write a rights guide for lab staff in the US",
     "status": "open",
     "done_when": "Someone at a lab can tell what the law protects and what it does not, and an employment lawyer finds it right.",
@@ -2531,8 +2540,8 @@
     ]
   },
   {
-    "id": "A225",
-    "parent": "A221",
+    "id": "A226",
+    "parent": "A222",
     "title": "Give lab staff legal help and money",
     "status": "ongoing",
     "who": "AI Whistleblower Initiative, Psst, LASST and others",
@@ -2544,15 +2553,15 @@
     ]
   },
   {
-    "id": "A226",
-    "parent": "A221",
+    "id": "A227",
+    "parent": "A222",
     "title": "Compare whistleblower law in other countries with leading labs",
     "status": "open",
     "done_when": "Someone who works in the UK, France, Canada or China can see what protects them and what does not.",
     "rough_size": "One page on each.",
     "first_step": "Start with the UK, where Google DeepMind is based.",
     "suits": ["Lawyers", "Language skills"],
-    "also_serves": ["C161"],
+    "also_serves": ["C165"],
     "links": [
       { "text": "UK government guide to whistleblowing for workers", "url": "https://www.gov.uk/guidance/whistleblowing-guidance-for-workers" },
       { "text": "Whistleblower law by country, UK, France and China included", "url": "https://cms.law/en/int/expert-guides/whistleblower-protection-and-reporting-channels" },
@@ -2560,24 +2569,24 @@
     ]
   },
   {
-    "id": "A227",
-    "parent": "A221",
+    "id": "A228",
+    "parent": "A222",
     "title": "Ask each leading lab for a promise not to retaliate",
     "status": "waiting",
     "done_when": "Each lab has been asked, and its answer or silence is public.",
-    "waiting_on": ["A224"],
+    "waiting_on": ["A225"],
     "suits": ["Organizers", "Lawyers"]
   },
   {
-    "id": "A228",
+    "id": "A229",
     "parent": "A195",
     "title": "Get investors asking about a pause",
     "why": "Shareholders can ask questions that a listed company answers in public.",
     "done_when": "Listed AI companies have had to say in public how they would comply with an international training pause."
   },
   {
-    "id": "A229",
-    "parent": "A228",
+    "id": "A230",
+    "parent": "A229",
     "title": "Write the question for 2027 annual meetings",
     "status": "open",
     "done_when": "A shareholder could read it out, and a company could not answer it with a slogan.",
@@ -2590,8 +2599,8 @@
     ]
   },
   {
-    "id": "A230",
-    "parent": "A228",
+    "id": "A231",
+    "parent": "A229",
     "title": "List the meeting dates and filing rules",
     "status": "open",
     "done_when": "A shareholder knows when to file and when to be there.",
@@ -2605,24 +2614,24 @@
     ]
   },
   {
-    "id": "A231",
-    "parent": "A228",
+    "id": "A232",
+    "parent": "A229",
     "title": "Ask the question at the annual meetings, one at a time",
     "status": "waiting",
     "done_when": "It has been asked at one more meeting, and the answer is public. Repeat at the others.",
-    "waiting_on": ["A229", "A230"],
+    "waiting_on": ["A230", "A231"],
     "suits": ["Anyone", "Organizers"]
   },
   {
-    "id": "A232",
+    "id": "A233",
     "parent": "A",
     "title": "Be ready when leaders decide to act",
     "why": "Agreements can come together fast after a shock. The 1963 nuclear test ban came within a year of the Cuban missile crisis.",
     "done_when": "A government that decides to act on Monday has a draft, a briefing and advisers by Friday."
   },
   {
-    "id": "A233",
-    "parent": "A232",
+    "id": "A234",
+    "parent": "A233",
     "title": "Study agreements that came together fast",
     "status": "open",
     "done_when": "You can say what was ready beforehand each time, and what you would copy.",
@@ -2636,8 +2645,8 @@
     ]
   },
   {
-    "id": "A234",
-    "parent": "A232",
+    "id": "A235",
+    "parent": "A233",
     "title": "Plan for the events that could open the door",
     "status": "open",
     "done_when": "For each event, someone knows what to say first and to whom.",
@@ -2650,15 +2659,15 @@
     ]
   },
   {
-    "id": "A235",
-    "parent": "A232",
+    "id": "A236",
+    "parent": "A233",
     "title": "Have everything a leader needs ready to send",
     "why": "Briefs and lists go stale unless someone owns them.",
     "done_when": "Someone can send a complete package as soon as a government asks, in any week of the year."
   },
   {
-    "id": "A236",
-    "parent": "A235",
+    "id": "A237",
+    "parent": "A236",
     "title": "Write a brief for a head of government",
     "status": "open",
     "done_when": "A leader who has read it knows what to announce, whom to call and what to sign first.",
@@ -2670,8 +2679,8 @@
     ]
   },
   {
-    "id": "A237",
-    "parent": "A235",
+    "id": "A238",
+    "parent": "A236",
     "title": "Line up the first advisers",
     "status": "open",
     "done_when": "Someone in every field has agreed to be called, and the list stays private.",
@@ -2680,8 +2689,8 @@
     "suits": ["Organizers"]
   },
   {
-    "id": "A238",
-    "parent": "A235",
+    "id": "A239",
+    "parent": "A236",
     "title": "List what a leader would need",
     "status": "open",
     "done_when": "A leader who got everything on it would miss nothing, and each item has an owner.",
@@ -2690,54 +2699,54 @@
     "suits": ["Organizers", "Policy people"]
   },
   {
-    "id": "A239",
-    "parent": "A235",
+    "id": "A240",
+    "parent": "A236",
     "title": "Put the whole package together",
     "status": "waiting",
     "done_when": "One folder holds everything on the list, ready to send.",
-    "waiting_on": ["A238", "A236", "A237"],
+    "waiting_on": ["A239", "A237", "A238"],
     "suits": ["Organizers", "Policy people"]
   },
   {
-    "id": "A240",
-    "parent": "A235",
+    "id": "A241",
+    "parent": "A236",
     "title": "Set up a rota to keep the package current",
     "status": "waiting",
     "done_when": "Every item has someone who checks it, and someone is always on call.",
     "rough_size": "About three people who take turns.",
-    "waiting_on": ["A239"],
+    "waiting_on": ["A240"],
     "suits": ["Organizers"]
   },
   {
-    "id": "A241",
-    "parent": "A235",
+    "id": "A242",
+    "parent": "A236",
     "title": "Rehearse the first week",
     "status": "waiting",
     "done_when": "You know what went wrong, and the package has been fixed.",
     "rough_size": "About half a day with ten people.",
-    "waiting_on": ["A239"],
+    "waiting_on": ["A240"],
     "suits": ["Organizers"],
     "links": [
       { "text": "Free templates for running a practice exercise", "url": "https://www.cisa.gov/resources-tools/resources/ctep-package-documents" }
     ]
   },
   {
-    "id": "A242",
+    "id": "A243",
     "parent": "A",
     "title": "Negotiate and sign it",
     "why": "Willing governments and a good draft still need someone to bring them to one table.",
     "done_when": "The text is signed, and enough countries have ratified it for it to take effect."
   },
   {
-    "id": "A243",
-    "parent": "A242",
+    "id": "A244",
+    "parent": "A243",
     "title": "Get formal talks started",
     "why": "Talks need a host, a chair and a date.",
     "done_when": "Delegations from the US and China have met to discuss a training pause."
   },
   {
-    "id": "A244",
-    "parent": "A243",
+    "id": "A245",
+    "parent": "A244",
     "title": "List countries that could host the talks",
     "status": "open",
     "done_when": "You know which countries the US and China would both accept, and why.",
@@ -2750,8 +2759,8 @@
     ]
   },
   {
-    "id": "A245",
-    "parent": "A243",
+    "id": "A246",
+    "parent": "A244",
     "title": "Draft an agenda for the first meeting",
     "status": "open",
     "done_when": "The US and China can both see what gets settled first and what waits.",
@@ -2763,38 +2772,38 @@
     ]
   },
   {
-    "id": "A246",
-    "parent": "A243",
+    "id": "A247",
+    "parent": "A244",
     "title": "Ask countries to host the talks, one at a time",
     "status": "waiting",
     "done_when": "One foreign ministry has been asked, and its reply is on record. Repeat until one says yes.",
     "rough_size": "A two-page request.",
-    "waiting_on": ["A244", "A245"],
+    "waiting_on": ["A245", "A246"],
     "suits": ["Policy people"]
   },
   {
-    "id": "A247",
-    "parent": "A242",
+    "id": "A248",
+    "parent": "A243",
     "title": "Practice the negotiation",
     "why": "A mock negotiation shows which clauses people fight over before it matters.",
     "done_when": "People playing the US, China and others have worked through a full text, and you know which clauses they fought over."
   },
   {
-    "id": "A248",
-    "parent": "A247",
+    "id": "A249",
+    "parent": "A248",
     "title": "Negotiate a mock AI treaty with students",
     "status": "done",
     "who": "Center for Arms Control and Non-Proliferation",
     "date": "May 2026",
     "details": "Five teams worked on a made-up treaty about AI in nuclear command.",
-    "leads_to": ["A251"],
+    "leads_to": ["A252"],
     "links": [
       { "text": "Report on the student negotiation", "url": "https://armscontrolcenter.org/students-learn-valuable-diplomacy-lessons-in-arms-control-simulation/" }
     ]
   },
   {
-    "id": "A249",
-    "parent": "A247",
+    "id": "A250",
+    "parent": "A248",
     "title": "Play out a superintelligence crisis with former leaders",
     "status": "done",
     "who": "A filmed simulation with former officials",
@@ -2805,8 +2814,8 @@
     ]
   },
   {
-    "id": "A250",
-    "parent": "A247",
+    "id": "A251",
+    "parent": "A248",
     "title": "Build a game about running a pause",
     "status": "ongoing",
     "who": "An open-source project on GitHub",
@@ -2817,8 +2826,8 @@
     ]
   },
   {
-    "id": "A251",
-    "parent": "A247",
+    "id": "A252",
+    "parent": "A248",
     "title": "Write a kit for a mock negotiation",
     "status": "open",
     "done_when": "Someone who has never run one can print it and start.",
@@ -2830,28 +2839,28 @@
     ]
   },
   {
-    "id": "A252",
-    "parent": "A247",
+    "id": "A253",
+    "parent": "A248",
     "title": "Run the mock negotiation",
     "status": "waiting",
     "done_when": "You know which clauses people fought over.",
     "rough_size": "About twenty people for a day.",
-    "waiting_on": ["A251"],
+    "waiting_on": ["A252"],
     "suits": ["Organizers"],
     "links": [
       { "text": "Report on the student negotiation", "url": "https://armscontrolcenter.org/students-learn-valuable-diplomacy-lessons-in-arms-control-simulation/" }
     ]
   },
   {
-    "id": "A253",
-    "parent": "A242",
+    "id": "A254",
+    "parent": "A243",
     "title": "Agree on a final text and sign it",
     "why": "Talks only count once there is a text both sides will sign.",
     "done_when": "The US and China have signed, and other countries can join."
   },
   {
-    "id": "A254",
-    "parent": "A253",
+    "id": "A255",
+    "parent": "A254",
     "title": "List where the US and China are likely to be furthest apart",
     "status": "open",
     "done_when": "A negotiator can see each clause where the two are far apart, and what each side would say.",
@@ -2863,8 +2872,8 @@
     ]
   },
   {
-    "id": "A255",
-    "parent": "A253",
+    "id": "A256",
+    "parent": "A254",
     "title": "Write how other countries join",
     "status": "open",
     "done_when": "A country can see who may join, when, and what it has to show first.",
@@ -2878,44 +2887,44 @@
     ]
   },
   {
-    "id": "A256",
-    "parent": "A253",
+    "id": "A257",
+    "parent": "A254",
     "title": "Write a compromise for each gap",
     "status": "waiting",
     "done_when": "For each clause where the US and China are far apart, there is an option. People who know each government say it would not throw that option out at once.",
     "rough_size": "About half a page per gap.",
-    "waiting_on": ["A254", "A252"],
+    "waiting_on": ["A255", "A253"],
     "suits": ["Policy people", "Lawyers"]
   },
   {
-    "id": "A257",
-    "parent": "A253",
+    "id": "A258",
+    "parent": "A254",
     "title": "Get the compromises to both delegations",
     "status": "waiting",
     "done_when": "Each delegation has a copy, and any reply is on record.",
-    "waiting_on": ["A256", "A246"],
-    "suits": ["Policy people"]
-  },
-  {
-    "id": "A258",
-    "parent": "A253",
-    "title": "Propose a date and a place for signing",
-    "status": "waiting",
-    "done_when": "The US and China both have the proposal, and their answers are on record.",
-    "rough_size": "One page.",
-    "waiting_on": ["A257"],
+    "waiting_on": ["A257", "A247"],
     "suits": ["Policy people"]
   },
   {
     "id": "A259",
-    "parent": "A242",
+    "parent": "A254",
+    "title": "Propose a date and a place for signing",
+    "status": "waiting",
+    "done_when": "The US and China both have the proposal, and their answers are on record.",
+    "rough_size": "One page.",
+    "waiting_on": ["A258"],
+    "suits": ["Policy people"]
+  },
+  {
+    "id": "A260",
+    "parent": "A243",
     "title": "Get the treaty ratified",
     "why": "A signed treaty binds a country only once that country approves it.",
     "done_when": "The US, China and enough others for it to take effect have approved it at home."
   },
   {
-    "id": "A260",
-    "parent": "A259",
+    "id": "A261",
+    "parent": "A260",
     "title": "List what each key country needs to ratify a treaty",
     "status": "open",
     "done_when": "You know who votes in each key country, and what majority it takes.",
@@ -2929,8 +2938,8 @@
     ]
   },
   {
-    "id": "A261",
-    "parent": "A259",
+    "id": "A262",
+    "parent": "A260",
     "title": "Find out what has held up treaties in China before",
     "status": "open",
     "done_when": "You can say what would have to go differently this time.",
@@ -2944,8 +2953,8 @@
     ]
   },
   {
-    "id": "A262",
-    "parent": "A259",
+    "id": "A263",
+    "parent": "A260",
     "title": "Work out how many countries must ratify it before it takes effect",
     "status": "open",
     "done_when": "The drafters have a number they can defend.",
@@ -2959,35 +2968,35 @@
     ]
   },
   {
-    "id": "A263",
-    "parent": "A259",
+    "id": "A264",
+    "parent": "A260",
     "title": "Count likely Senate votes",
     "status": "waiting",
     "done_when": "You can see how far the treaty is from the two-thirds it needs, and which senators would decide it.",
     "rough_size": "One list of the 100 senators, with a source where there is one.",
-    "waiting_on": ["A260"],
+    "waiting_on": ["A261"],
     "suits": ["Policy people", "Researchers"],
     "links": [
       { "text": "How each senator voted on the 2010 nuclear arms treaty", "url": "https://www.govinfo.gov/content/pkg/CREC-2010-12-22/html/CREC-2010-12-22-pt1-PgS10982.htm" }
     ]
   },
   {
-    "id": "A264",
-    "parent": "A259",
+    "id": "A265",
+    "parent": "A260",
     "title": "Plan how to win approval in the US and China",
     "status": "waiting",
     "done_when": "Someone in each country knows who decides, who is undecided and who could persuade them.",
     "rough_size": "One page on each.",
-    "waiting_on": ["A260", "A261", "A263"],
+    "waiting_on": ["A261", "A262", "A264"],
     "suits": ["Policy people", "Organizers"]
   },
   {
-    "id": "A265",
-    "parent": "A259",
+    "id": "A266",
+    "parent": "A260",
     "title": "Carry out the plan, one country at a time",
     "status": "waiting",
     "done_when": "Everyone undecided in one country has heard from someone they listen to. Repeat for each key country, with a one-page plan first.",
-    "waiting_on": ["A264"],
+    "waiting_on": ["A265"],
     "suits": ["Organizers", "Policy people"]
   },
   {
@@ -3065,7 +3074,7 @@
     "rough_size": "About three published estimates to compare.",
     "first_step": "Collect published estimates of how quickly training gets more efficient.",
     "suits": ["Researchers"],
-    "also_serves": ["C183"],
+    "also_serves": ["C187"],
     "links": [
       { "text": "Algorithmic progress in language models, a key estimate", "url": "https://arxiv.org/abs/2403.05812v1" },
       { "text": "A 2025 paper that questions the usual estimate", "url": "https://arxiv.org/abs/2511.21622v1" }
@@ -3971,7 +3980,7 @@
     "status": "waiting",
     "done_when": "An owner can see what inspectors look at, what they keep and what they destroy.",
     "rough_size": "Two pages.",
-    "waiting_on": ["C103"],
+    "waiting_on": ["C104"],
     "suits": ["Lawyers", "Engineers"],
     "links": [
       { "text": "How chemical weapons inspectors must protect secrets", "url": "https://opcw.org/chemical-weapons-convention/annexes/confidentiality-annex" }
@@ -4304,7 +4313,7 @@
     "rough_size": "About five cases, half a page each.",
     "waiting_on": ["B114"],
     "suits": ["Policy people", "Organizers"],
-    "also_serves": ["C198"]
+    "also_serves": ["C202"]
   },
   {
     "id": "B116",
@@ -4641,7 +4650,7 @@
     "who": "Epoch AI",
     "date": "April 2026",
     "details": "Its middle estimate for China is 660,000 H100-equivalents through 2025, within a range of 290,000 to 1.6 million.",
-    "also_serves": ["C149"],
+    "also_serves": ["C152"],
     "links": [
       { "text": "Diversion and resale: estimating compute smuggling to China", "url": "https://epoch.ai/publications/chip-smuggling" }
     ]
@@ -4981,7 +4990,7 @@
     "parent": "C31",
     "title": "Count chips as they leave a plant",
     "why": "A chip that is never counted at the start is hard to find later.",
-    "done_when": "Every plant's output is counted, and any gap from its records has been explained."
+    "done_when": "One plant's output has been counted, and any gap from its records has been explained."
   },
   {
     "id": "C35",
@@ -5012,43 +5021,52 @@
     "parent": "C34",
     "title": "Find a plant willing to try the counter",
     "status": "waiting",
-    "done_when": "One more plant has agreed. If one says no, note why and ask the next. Repeat until every plant that can make AI chips has been asked.",
-    "waiting_on": ["C36", "C32"],
+    "done_when": "One plant has agreed. If one says no, note why and ask the next.",
+    "waiting_on": ["C36"],
     "suits": ["Policy people", "Engineers"]
   },
   {
     "id": "C38",
     "parent": "C34",
-    "title": "Count chips at the plants, one at a time",
+    "title": "Run the counter at one plant",
     "status": "waiting",
-    "done_when": "The count at one more plant matches its records, or the gap is explained. Repeat until every plant that can make AI chips is counted.",
-    "rough_size": "About a month per plant.",
+    "done_when": "The count matches the plant's records, or the gap is explained. You know whether the counter is ready for other plants.",
+    "rough_size": "About a month.",
     "waiting_on": ["C37"],
-    "suits": ["Engineers", "Policy people"]
+    "suits": ["Engineers"]
   },
   {
     "id": "C39",
+    "parent": "C31",
+    "title": "Take the chip counter to the other plants, one at a time",
+    "status": "waiting",
+    "done_when": "One more plant is being counted. Repeat until every plant that can make AI chips is.",
+    "waiting_on": ["C38", "C32"],
+    "suits": ["Engineers", "Policy people"]
+  },
+  {
+    "id": "C40",
     "parent": "C1",
     "title": "Bring chips to places that can be watched",
     "why": "A few large sites are easier to check than thousands of small ones.",
     "done_when": "Every covered cluster, meaning a linked group of chips, sits at a site inspectors know about."
   },
   {
-    "id": "C40",
-    "parent": "C39",
+    "id": "C41",
+    "parent": "C40",
     "title": "Set out how clusters are declared and moved",
     "status": "done",
     "who": "MIRI",
     "date": "2026",
     "details": "Members list and gather chips within 120 days, update the register every 90 days and give 14 days' notice before moving any.",
-    "leads_to": ["C44"],
+    "leads_to": ["C45"],
     "links": [
       { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
     ]
   },
   {
-    "id": "C41",
-    "parent": "C39",
+    "id": "C42",
+    "parent": "C40",
     "title": "Ask small cluster owners what moving would take",
     "status": "open",
     "done_when": "You know what would stop a small owner from moving its chips.",
@@ -5061,25 +5079,25 @@
     ]
   },
   {
-    "id": "C42",
-    "parent": "C39",
+    "id": "C43",
+    "parent": "C40",
     "title": "Plan a move with one small owner",
     "status": "waiting",
     "done_when": "Another owner could follow the same steps, and can see the cost and what stands in the way.",
     "rough_size": "One owner's plan.",
-    "waiting_on": ["C41"],
+    "waiting_on": ["C42"],
     "suits": ["Engineers", "Organizers"]
   },
   {
-    "id": "C43",
-    "parent": "C39",
+    "id": "C44",
+    "parent": "C40",
     "title": "Get sites to declare themselves",
     "why": "A form does nothing until owners fill it in.",
     "done_when": "Owners have declared most of the known AI computing power."
   },
   {
-    "id": "C44",
-    "parent": "C43",
+    "id": "C45",
+    "parent": "C44",
     "title": "Write the form each site fills in",
     "status": "open",
     "done_when": "An owner can fill it in without asking what a field means.",
@@ -5092,78 +5110,78 @@
     ]
   },
   {
-    "id": "C45",
-    "parent": "C43",
+    "id": "C46",
+    "parent": "C44",
     "title": "Set up a public list of declared sites",
     "status": "waiting",
     "done_when": "An owner can send in the form, and anyone can read it.",
     "rough_size": "One web page.",
-    "waiting_on": ["C44"],
+    "waiting_on": ["C45"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C46",
-    "parent": "C43",
+    "id": "C47",
+    "parent": "C44",
     "title": "Ask owners to declare their sites, in rounds",
     "status": "waiting",
     "done_when": "The next owners have been asked, and their answers are public. Repeat until most of the known AI computing power is on the list.",
     "rough_size": "About five owners a round.",
-    "waiting_on": ["C45"],
+    "waiting_on": ["C46"],
     "suits": ["Organizers", "Policy people"]
   },
   {
-    "id": "C47",
-    "parent": "C39",
+    "id": "C48",
+    "parent": "C40",
     "title": "Bring in the remaining clusters in rounds",
     "status": "waiting",
     "done_when": "Another round of clusters has been declared or moved. Repeat until none are left.",
     "rough_size": "About five clusters a round.",
-    "waiting_on": ["C42", "C46"],
+    "waiting_on": ["C43", "C47"],
     "suits": ["Organizers", "Engineers"]
   },
   {
-    "id": "C48",
+    "id": "C49",
     "parent": "C",
     "title": "Check known data centers",
     "why": "Many large sites are public knowledge. The question is what their chips are doing.",
     "done_when": "Inspectors can say whether a site is training a model above the limit, without seeing its secrets."
   },
   {
-    "id": "C49",
-    "parent": "C48",
+    "id": "C50",
+    "parent": "C49",
     "title": "Tell training apart from other uses",
     "why": "Running a finished model would still be allowed, so inspectors need to tell it apart from training.",
     "done_when": "A tested method gives the right answer on sites it has not seen before."
   },
   {
-    "id": "C50",
-    "parent": "C49",
+    "id": "C51",
+    "parent": "C50",
     "title": "Look for training in a site's power use",
     "status": "done",
     "who": "Tom Kimpson, Mauricio Baker and Emlyn Graham, preprint",
     "date": "October 2026",
     "details": "It caught at least 96 percent of undisguised training runs, in simulations and not on real meter readings.",
-    "leads_to": ["C55"],
+    "leads_to": ["C56"],
     "links": [
       { "text": "Detecting AI Training in Datacentre Power", "url": "https://arxiv.org/pdf/2610.30182" }
     ]
   },
   {
-    "id": "C51",
-    "parent": "C49",
+    "id": "C52",
+    "parent": "C50",
     "title": "Check declared work from the current that chips draw",
     "status": "done",
     "who": "Tom Kimpson, preprint",
     "date": "November 2026",
     "details": "In 23 hours of recordings it caught all 188 hidden training episodes. Training while the reference was being recorded could slip past it.",
-    "leads_to": ["C55"],
+    "leads_to": ["C56"],
     "links": [
       { "text": "Verifying Declared AI Workloads from GPU Supply Current", "url": "https://arxiv.org/pdf/2611.29982" }
     ]
   },
   {
-    "id": "C52",
-    "parent": "C49",
+    "id": "C53",
+    "parent": "C50",
     "title": "Write a protocol that tells the two apart",
     "status": "ongoing",
     "who": "Compute Verification Project",
@@ -5175,28 +5193,28 @@
     ]
   },
   {
-    "id": "C53",
-    "parent": "C49",
+    "id": "C54",
+    "parent": "C50",
     "title": "Tell training from other uses by its power draw",
     "why": "The papers suggest it can work. Inspectors need a tool that works on sites it has never seen.",
     "done_when": "A detector tells the two apart at real sites that it was not built on."
   },
   {
-    "id": "C54",
-    "parent": "C53",
+    "id": "C55",
+    "parent": "C54",
     "title": "Show a first working system based on chip readings",
     "status": "done",
     "who": "Independent prototype",
     "date": "December 2026",
     "details": "A box on site takes readings from the chips, sorts the work and reports to a verifier.",
-    "leads_to": ["C58"],
+    "leads_to": ["C59"],
     "links": [
       { "text": "Telemetry-based Compute Verification", "url": "https://atharvanihalani.substack.com/p/telemetry-based-compute-verification" }
     ]
   },
   {
-    "id": "C55",
-    "parent": "C53",
+    "id": "C56",
+    "parent": "C54",
     "title": "Repeat one of the published results on other hardware",
     "status": "open",
     "done_when": "It is public whether that result holds on other hardware.",
@@ -5209,11 +5227,11 @@
     ]
   },
   {
-    "id": "C56",
-    "parent": "C53",
-    "title": "Record the power use of training and of a chatbot",
+    "id": "C57",
+    "parent": "C54",
+    "title": "Record power use that a detector can learn from",
     "status": "open",
-    "done_when": "Anyone can download enough labeled recordings to build a first detector.",
+    "done_when": "Anyone can download enough labeled recordings of training and of other work to build a detector.",
     "rough_size": "About twenty recordings.",
     "first_step": "Rent a GPU with power readings, or join the waitlist for Side Channel Cloud. Run a small training job and a chatbot on it, and log the current.",
     "suits": ["Engineers"],
@@ -5222,57 +5240,57 @@
     ]
   },
   {
-    "id": "C57",
-    "parent": "C53",
-    "title": "Record a benchmark of power use on other hardware",
+    "id": "C58",
+    "parent": "C54",
+    "title": "Put together a benchmark for spotting training from power use",
     "status": "waiting",
     "why": "A detector always looks good on recordings like the ones it learned from.",
-    "done_when": "Anyone can score a detector on it. It covers other chips and other models, and training that is disguised as something else.",
-    "rough_size": "About twenty more recordings, with about five disguises.",
-    "waiting_on": ["C56"],
-    "suits": ["Engineers"]
-  },
-  {
-    "id": "C58",
-    "parent": "C53",
-    "title": "Build a detector that spots training from power use",
-    "status": "waiting",
-    "done_when": "Its score on the benchmark is public, next to a mark set beforehand. You know which disguises fool it, and how often.",
-    "waiting_on": ["C56", "C57"],
+    "done_when": "Anyone can score a detector on it, and the score says how well it would do on hardware and models it has not seen.",
+    "rough_size": "For example, twenty recordings on other chips, five of them with training in disguise.",
+    "waiting_on": ["C57"],
     "suits": ["Engineers"]
   },
   {
     "id": "C59",
-    "parent": "C53",
-    "title": "Try the detector at real sites, one at a time",
+    "parent": "C54",
+    "title": "Build a detector that spots training from power use",
     "status": "waiting",
-    "done_when": "It has run on one more owner's real readings, and its mistakes are listed. Improve it and repeat until it meets a mark set beforehand at a site it has not seen.",
-    "waiting_on": ["C58"],
-    "suits": ["Engineers", "Organizers"]
+    "done_when": "Its score on the benchmark is public, next to a mark set beforehand. You know which disguises fool it, and how often.",
+    "waiting_on": ["C57", "C58"],
+    "suits": ["Engineers"]
   },
   {
     "id": "C60",
-    "parent": "C48",
+    "parent": "C54",
+    "title": "Try the detector at real sites, one at a time",
+    "status": "waiting",
+    "done_when": "It has run on one more owner's real readings, and its mistakes are listed. Improve it and repeat until it meets a mark set beforehand at a site it has not seen.",
+    "waiting_on": ["C59"],
+    "suits": ["Engineers", "Organizers"]
+  },
+  {
+    "id": "C61",
+    "parent": "C49",
     "title": "Watch what goes in and out",
     "why": "Training makes machines exchange far more data than running a finished model does.",
     "done_when": "Inspectors can measure all the traffic in and out, and spot training from it."
   },
   {
-    "id": "C61",
-    "parent": "C60",
+    "id": "C62",
+    "parent": "C61",
     "title": "Copy a system's traffic without changing it",
     "status": "done",
     "who": "Amodo Design",
     "date": "September 2026",
     "details": "A passive network tap captured and checked all 800 test requests. Several ways to sneak data past it remain.",
-    "leads_to": ["C64", "C63"],
+    "leads_to": ["C65", "C64"],
     "links": [
       { "text": "Amodo Design's note", "url": "https://amododesign.com/notes/2026-09-15-network-tap-inference-verification/" }
     ]
   },
   {
-    "id": "C62",
-    "parent": "C60",
+    "id": "C63",
+    "parent": "C61",
     "title": "Design traffic checks that need no processor both sides trust",
     "status": "done",
     "who": "Naci Cankaya and others, preprint",
@@ -5283,8 +5301,8 @@
     ]
   },
   {
-    "id": "C63",
-    "parent": "C60",
+    "id": "C64",
+    "parent": "C61",
     "title": "Build a device that blocks traffic that breaks the rules",
     "status": "ongoing",
     "who": "Amodo Design",
@@ -5298,8 +5316,8 @@
     ]
   },
   {
-    "id": "C64",
-    "parent": "C60",
+    "id": "C65",
+    "parent": "C61",
     "title": "List the ways to sneak data past a tap",
     "status": "open",
     "done_when": "An engineer who tries to get data out unseen cannot find a way that is missing.",
@@ -5311,8 +5329,8 @@
     ]
   },
   {
-    "id": "C65",
-    "parent": "C60",
+    "id": "C66",
+    "parent": "C61",
     "title": "Make traffic checks work at a full-size data center",
     "why": "The prototype watched one link. A July 2026 overview calls a demonstration at a commercial data center the most promising next step.",
     "done_when": "Every link in and out of one real site has been watched, and training was told apart from other work.",
@@ -5321,8 +5339,8 @@
     ]
   },
   {
-    "id": "C66",
-    "parent": "C65",
+    "id": "C67",
+    "parent": "C66",
     "title": "Work out how much traffic a full-size data center has",
     "status": "open",
     "done_when": "You know what equipment it would take to watch a real site.",
@@ -5334,11 +5352,11 @@
     ]
   },
   {
-    "id": "C67",
-    "parent": "C65",
-    "title": "Record traffic from training and from a chatbot",
+    "id": "C68",
+    "parent": "C66",
+    "title": "Record traffic that a sorter can learn from",
     "status": "open",
-    "done_when": "Anyone can download enough labeled traffic to build a first sorter.",
+    "done_when": "Anyone can download enough labeled traffic from training and from other work to build a sorter.",
     "rough_size": "A few hours of each.",
     "first_step": "Run a small training job on two rented machines, then a chatbot, and record what passes between them.",
     "suits": ["Engineers"],
@@ -5349,55 +5367,55 @@
     ]
   },
   {
-    "id": "C68",
-    "parent": "C65",
-    "title": "Record a benchmark of traffic on other machines",
+    "id": "C69",
+    "parent": "C66",
+    "title": "Put together a benchmark for spotting training in traffic",
     "status": "waiting",
     "why": "A sorter always looks good on traffic like the traffic it learned from.",
-    "done_when": "Anyone can score a sorter on it.",
-    "rough_size": "A few more hours of each.",
-    "waiting_on": ["C67"],
-    "suits": ["Engineers"]
-  },
-  {
-    "id": "C69",
-    "parent": "C65",
-    "title": "Build a sorter that spots training in the traffic",
-    "status": "waiting",
-    "done_when": "Its score on the benchmark is public, next to a mark set beforehand.",
-    "waiting_on": ["C66", "C67", "C68"],
+    "done_when": "Anyone can score a sorter on it, and the score says how well it would do on machines it has not seen.",
+    "rough_size": "For example, a few hours each of training and of other work, on other machines.",
+    "waiting_on": ["C68"],
     "suits": ["Engineers"]
   },
   {
     "id": "C70",
-    "parent": "C65",
-    "title": "Try the blocking device on a full rack",
+    "parent": "C66",
+    "title": "Build a sorter that spots training in the traffic",
     "status": "waiting",
-    "done_when": "You know what it misses when a full rack is running.",
-    "rough_size": "About a day's run.",
-    "waiting_on": ["C63"],
+    "done_when": "Its score on the benchmark is public, next to a mark set beforehand.",
+    "waiting_on": ["C67", "C68", "C69"],
     "suits": ["Engineers"]
   },
   {
     "id": "C71",
-    "parent": "C65",
-    "title": "Watch one real site's traffic, one link at a time",
+    "parent": "C66",
+    "title": "Try the blocking device on a full rack",
     "status": "waiting",
-    "done_when": "One more link at a real site has been watched, and the sorting matches what the owner knows it ran. Repeat until every link in and out has been covered.",
-    "rough_size": "About an hour per link.",
-    "waiting_on": ["C69", "C70"],
+    "done_when": "You know what it misses when a full rack is running.",
+    "rough_size": "About a day's run.",
+    "waiting_on": ["C64"],
     "suits": ["Engineers"]
   },
   {
     "id": "C72",
-    "parent": "C48",
+    "parent": "C66",
+    "title": "Watch one real site's traffic, one link at a time",
+    "status": "waiting",
+    "done_when": "One more link at a real site has been watched, and the sorting matches what the owner knows it ran. Repeat until every link in and out has been covered.",
+    "rough_size": "About an hour per link.",
+    "waiting_on": ["C70", "C71"],
+    "suits": ["Engineers"]
+  },
+  {
+    "id": "C73",
+    "parent": "C49",
     "title": "Confirm what a site says it ran",
     "why": "If a site says it only ran an existing model, inspectors can repeat some of the work, compare, and wipe what is left over.",
     "done_when": "A small sample is enough to catch a false declaration."
   },
   {
-    "id": "C73",
-    "parent": "C72",
+    "id": "C74",
+    "parent": "C73",
     "title": "Build proofs that a site only ran a finished model",
     "status": "ongoing",
     "who": "Attestable, VerInf, Anthropic and others",
@@ -5408,8 +5426,8 @@
     ]
   },
   {
-    "id": "C74",
-    "parent": "C72",
+    "id": "C75",
+    "parent": "C73",
     "title": "Compare ways to prove what a computer ran",
     "status": "done",
     "who": "Lucid Computing",
@@ -5420,8 +5438,8 @@
     ]
   },
   {
-    "id": "C75",
-    "parent": "C72",
+    "id": "C76",
+    "parent": "C73",
     "title": "Measure how often a rerun gives the same answer",
     "status": "open",
     "why": "One 2026 overview says neighboring Nvidia generations agree on the next word only about 85 percent of the time at low precision.",
@@ -5434,8 +5452,8 @@
     ]
   },
   {
-    "id": "C76",
-    "parent": "C72",
+    "id": "C77",
+    "parent": "C73",
     "title": "Time how long it takes to wipe a server",
     "status": "open",
     "why": "Wiping between checks stops a site from hiding work in progress. Amodo Design put a full rack of drives at about two and a half hours.",
@@ -5448,8 +5466,8 @@
     ]
   },
   {
-    "id": "C77",
-    "parent": "C72",
+    "id": "C78",
+    "parent": "C73",
     "title": "Build a system that reruns a site's work and compares",
     "status": "ongoing",
     "who": "Amodo Design",
@@ -5461,8 +5479,8 @@
     ]
   },
   {
-    "id": "C78",
-    "parent": "C72",
+    "id": "C79",
+    "parent": "C73",
     "title": "Reproduce GPU arithmetic exactly on a CPU",
     "status": "done",
     "who": "Erez Badash and others, preprint",
@@ -5473,8 +5491,8 @@
     ]
   },
   {
-    "id": "C79",
-    "parent": "C72",
+    "id": "C80",
+    "parent": "C73",
     "title": "Work out how much has to be rerun to catch a lie",
     "status": "open",
     "done_when": "An inspector can look up how much to rerun for the chance they want of catching a lie.",
@@ -5487,25 +5505,25 @@
     ]
   },
   {
-    "id": "C80",
-    "parent": "C72",
+    "id": "C81",
+    "parent": "C73",
     "title": "Try to catch a planted false declaration",
     "status": "waiting",
     "done_when": "Someone who did not know which jobs were false has rerun a small sample and caught them. If not, fix the method and repeat with new false jobs.",
     "rough_size": "One test with a few false jobs.",
-    "waiting_on": ["C75", "C79"],
+    "waiting_on": ["C76", "C80"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C81",
-    "parent": "C48",
+    "id": "C82",
+    "parent": "C49",
     "title": "Put checks inside or beside the chips",
     "why": "Checks at the chip itself could replace some visits. MIRI's draft says chips with built-in checks may be two to five years away.",
     "done_when": "A site can prove to both sides what each chip has been used for."
   },
   {
-    "id": "C82",
-    "parent": "C81",
+    "id": "C83",
+    "parent": "C82",
     "title": "Set out options for chips with built-in checks",
     "status": "done",
     "who": "James Petrie and Onni Aarne, preprint",
@@ -5516,28 +5534,28 @@
     ]
   },
   {
-    "id": "C83",
-    "parent": "C81",
+    "id": "C84",
+    "parent": "C82",
     "title": "Rate which hardware controls could work",
     "status": "done",
     "who": "Samar Ansari, preprint",
     "date": "April 2026",
     "details": "It rates 20 mechanisms and finds that the ones treaty checks need most are the least developed.",
-    "leads_to": ["C87"],
+    "leads_to": ["C88"],
     "links": [
       { "text": "Hardware-Level Governance of AI Compute", "url": "https://arxiv.org/pdf/2604.04712" }
     ]
   },
   {
-    "id": "C84",
-    "parent": "C81",
+    "id": "C85",
+    "parent": "C82",
     "title": "Get one chip to prove what it was used for",
     "why": "Options and ratings are on paper. Both sides need to see a working device.",
     "done_when": "A chip in a real data center has proved what it was used for, and testers from two countries could not fake it."
   },
   {
-    "id": "C85",
-    "parent": "C84",
+    "id": "C86",
+    "parent": "C85",
     "title": "Build a tamper-proof case for AI servers",
     "status": "ongoing",
     "who": "TamperSec",
@@ -5548,8 +5566,8 @@
     ]
   },
   {
-    "id": "C86",
-    "parent": "C84",
+    "id": "C87",
+    "parent": "C85",
     "title": "Build checks rooted in the hardware",
     "status": "ongoing",
     "who": "Lucid Computing",
@@ -5560,8 +5578,8 @@
     ]
   },
   {
-    "id": "C87",
-    "parent": "C84",
+    "id": "C88",
+    "parent": "C85",
     "title": "Report how far each prototype has got",
     "status": "open",
     "done_when": "Anyone can see which are working, in testing or stopped, and when that was last checked.",
@@ -5573,8 +5591,8 @@
     ]
   },
   {
-    "id": "C88",
-    "parent": "C84",
+    "id": "C89",
+    "parent": "C85",
     "title": "Design a check for chips with no built-in security",
     "status": "open",
     "done_when": "An engineer agrees that it would work with nothing but equipment outside the chip.",
@@ -5586,55 +5604,55 @@
     ]
   },
   {
-    "id": "C89",
-    "parent": "C84",
+    "id": "C90",
+    "parent": "C85",
     "title": "Hold a contest to break one of the prototypes",
     "status": "waiting",
     "done_when": "Teams from at least two countries have tried, and it is public what happened.",
-    "waiting_on": ["C87"],
+    "waiting_on": ["C88"],
     "suits": ["Engineers", "Organizers"],
     "links": [
       { "text": "DARPA's contest to break its secure hardware", "url": "https://www.darpa.mil/news/2021/feet-bug-bounty-hardware" }
     ]
   },
   {
-    "id": "C90",
-    "parent": "C84",
+    "id": "C91",
+    "parent": "C85",
     "title": "Find a data center willing to try a prototype",
     "status": "waiting",
     "done_when": "One owner has agreed in writing.",
-    "waiting_on": ["C89"],
+    "waiting_on": ["C90"],
     "suits": ["Organizers", "Engineers"]
   },
   {
-    "id": "C91",
-    "parent": "C84",
+    "id": "C92",
+    "parent": "C85",
     "title": "Fit a prototype in a real data center and report on it",
     "status": "waiting",
     "done_when": "A public report says what worked and what did not.",
     "rough_size": "About a month of use.",
-    "waiting_on": ["C90"],
-    "suits": ["Engineers"]
-  },
-  {
-    "id": "C92",
-    "parent": "C81",
-    "title": "Fit the checks to the rest of a site's chips, in rounds",
-    "status": "waiting",
-    "done_when": "Another round of chips has them, and both sides accept what they report. Repeat until the whole site is covered.",
     "waiting_on": ["C91"],
     "suits": ["Engineers"]
   },
   {
     "id": "C93",
-    "parent": "C48",
+    "parent": "C82",
+    "title": "Fit the checks to the rest of a site's chips, in rounds",
+    "status": "waiting",
+    "done_when": "Another round of chips has them, and both sides accept what they report. Repeat until the whole site is covered.",
+    "waiting_on": ["C92"],
+    "suits": ["Engineers"]
+  },
+  {
+    "id": "C94",
+    "parent": "C49",
     "title": "Put inspectors on site",
     "why": "Some things are easiest to confirm in the room, such as how many chips are there.",
     "done_when": "Two governments have let each other's inspectors into a data center."
   },
   {
-    "id": "C94",
-    "parent": "C93",
+    "id": "C95",
+    "parent": "C94",
     "title": "Write an inspection plan for one real site",
     "status": "open",
     "done_when": "An inspector could follow it. It says who visits, what they count, what they seal and how long it takes.",
@@ -5646,21 +5664,21 @@
     ]
   },
   {
-    "id": "C95",
-    "parent": "C93",
+    "id": "C96",
+    "parent": "C94",
     "title": "Run a mock inspection at a university cluster",
     "status": "waiting",
     "done_when": "Each side has written up what went wrong.",
     "rough_size": "One visit.",
-    "waiting_on": ["C94"],
+    "waiting_on": ["C95"],
     "suits": ["Engineers", "Organizers"],
     "links": [
       { "text": "Report on the UK and Norway's mock nuclear inspection", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
     ]
   },
   {
-    "id": "C96",
-    "parent": "C93",
+    "id": "C97",
+    "parent": "C94",
     "title": "Train a first team of inspectors",
     "why": "Plans need people who can carry them out. A July 2026 overview of the field mentions no training for them.",
     "done_when": "People from countries that do not trust each other have passed the same course.",
@@ -5669,8 +5687,8 @@
     ]
   },
   {
-    "id": "C97",
-    "parent": "C96",
+    "id": "C98",
+    "parent": "C97",
     "title": "List what an inspector has to be able to do",
     "status": "open",
     "done_when": "For each skill, you know how to test whether someone has it.",
@@ -5683,48 +5701,48 @@
     ]
   },
   {
-    "id": "C98",
-    "parent": "C96",
+    "id": "C99",
+    "parent": "C97",
     "title": "Write an inspector's handbook, one chapter at a time",
     "status": "waiting",
     "done_when": "With one more chapter, a new inspector can do another part of the job by following it. Start with arriving, counting and sealing. Repeat until the whole visit is covered.",
     "rough_size": "About five pages per chapter.",
-    "waiting_on": ["C95"],
+    "waiting_on": ["C96"],
     "suits": ["Writers", "Engineers"],
     "links": [
       { "text": "Handbook of nuclear inspection methods and equipment", "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/nvs1_web.pdf" }
     ]
   },
   {
-    "id": "C99",
-    "parent": "C96",
+    "id": "C100",
+    "parent": "C97",
     "title": "Write a short course for new inspectors",
     "status": "waiting",
     "done_when": "People who have taken it can do what the skills list asks.",
     "rough_size": "About two days of exercises, tried with four people.",
-    "waiting_on": ["C97", "C95"],
+    "waiting_on": ["C98", "C96"],
     "suits": ["Engineers", "Writers"]
   },
   {
-    "id": "C100",
-    "parent": "C96",
+    "id": "C101",
+    "parent": "C97",
     "title": "Run the course for people from rival countries",
     "status": "waiting",
     "done_when": "People from both countries have passed a test set beforehand.",
     "rough_size": "About six people from two countries.",
-    "waiting_on": ["C99"],
+    "waiting_on": ["C100"],
     "suits": ["Organizers"]
   },
   {
-    "id": "C101",
-    "parent": "C48",
+    "id": "C102",
+    "parent": "C49",
     "title": "Keep trade secrets safe during checks",
     "why": "Owners will refuse checks that expose their models or their customers.",
     "done_when": "Owners agree that inspectors learn what they need and nothing more."
   },
   {
-    "id": "C102",
-    "parent": "C101",
+    "id": "C103",
+    "parent": "C102",
     "title": "Build a traffic logger that keeps contents private",
     "status": "ongoing",
     "who": "Future of Life Institute and the Singapore AI Safety Hub",
@@ -5737,8 +5755,8 @@
     ]
   },
   {
-    "id": "C103",
-    "parent": "C101",
+    "id": "C104",
+    "parent": "C102",
     "title": "List what data center owners will not show",
     "status": "open",
     "done_when": "You know what owners guard most, in their own words.",
@@ -5751,13 +5769,13 @@
     ]
   },
   {
-    "id": "C104",
-    "parent": "C101",
+    "id": "C105",
+    "parent": "C102",
     "title": "Build a check that answers only yes or no",
     "status": "waiting",
     "done_when": "It answers one question on a practice system, and nothing else comes out. An owner agrees that the design would give away nothing but the answer.",
     "rough_size": "A two-page design and a test version.",
-    "waiting_on": ["C103"],
+    "waiting_on": ["C104"],
     "suits": ["Engineers"],
     "links": [
       { "text": "Chemical weapons treaty rules on protecting secrets", "url": "https://opcw.org/chemical-weapons-convention/annexes/confidentiality-annex" },
@@ -5766,27 +5784,27 @@
     ]
   },
   {
-    "id": "C105",
-    "parent": "C101",
+    "id": "C106",
+    "parent": "C102",
     "title": "Let an owner attack the yes-or-no check",
     "status": "waiting",
     "done_when": "An owner has looked for a leak, and you know what it found.",
-    "waiting_on": ["C104"],
+    "waiting_on": ["C105"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C106",
-    "parent": "C101",
+    "id": "C107",
+    "parent": "C102",
     "title": "Get owners to accept the rules, one at a time",
     "status": "waiting",
     "done_when": "One more owner has accepted the rules on what inspectors may see, or they have been changed to answer its objections. Repeat until most large owners have accepted.",
     "rough_size": "About three owners to start with.",
-    "waiting_on": ["C103", "B84"],
+    "waiting_on": ["C104", "B84"],
     "suits": ["Policy people"]
   },
   {
-    "id": "C107",
-    "parent": "C48",
+    "id": "C108",
+    "parent": "C49",
     "title": "Compare two essays on how hard it is to check a data center",
     "status": "open",
     "done_when": "For each point they dispute, there is a test that would settle it.",
@@ -5799,15 +5817,15 @@
     ]
   },
   {
-    "id": "C108",
+    "id": "C109",
     "parent": "C",
     "title": "Find covert data centers",
     "why": "A pause fails if someone can train in secret. Two 2026 papers name finding hidden sites as the main weak point.",
     "done_when": "A hidden site above the agreed size would be found before it finished a banned training run."
   },
   {
-    "id": "C109",
-    "parent": "C108",
+    "id": "C110",
+    "parent": "C109",
     "title": "See them from above",
     "why": "Large data centers need land, power and cooling that show up in satellite images.",
     "done_when": "New large sites are spotted while they are still being built.",
@@ -5817,15 +5835,15 @@
     ]
   },
   {
-    "id": "C110",
-    "parent": "C109",
+    "id": "C111",
+    "parent": "C110",
     "title": "Map the sites that are already known",
     "why": "Known sites are the starting point for every other check.",
     "done_when": "The sites on the main public lists are on one map."
   },
   {
-    "id": "C111",
-    "parent": "C110",
+    "id": "C112",
+    "parent": "C111",
     "title": "Map large AI data centers from public images",
     "status": "ongoing",
     "who": "Epoch AI",
@@ -5837,21 +5855,21 @@
     ]
   },
   {
-    "id": "C112",
-    "parent": "C110",
+    "id": "C113",
+    "parent": "C111",
     "title": "List data centers from map records",
     "status": "done",
     "who": "Paper in Scientific Data",
     "date": "2026",
     "details": "1,005 large sites in China as of 2024, taken from a map app and checked by eye in satellite images. The list is incomplete and positions can be off. The team also tried a model on satellite images in ten provinces, but its paper does not say how many new sites that found.",
-    "leads_to": ["C113", "C116"],
+    "leads_to": ["C114", "C117"],
     "links": [
       { "text": "Paper on China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" }
     ]
   },
   {
-    "id": "C113",
-    "parent": "C110",
+    "id": "C114",
+    "parent": "C111",
     "title": "Merge the public lists into one map",
     "status": "open",
     "done_when": "Every site on the lists appears once, with its coordinates and where it came from.",
@@ -5864,34 +5882,34 @@
     ]
   },
   {
-    "id": "C114",
-    "parent": "C109",
+    "id": "C115",
+    "parent": "C110",
     "title": "Detect data centers in satellite images automatically",
     "why": "People cannot look through images of the whole world often enough. Software can.",
     "done_when": "A detector finds new large sites anywhere in the world while they are still being built."
   },
   {
-    "id": "C115",
-    "parent": "C114",
+    "id": "C116",
+    "parent": "C115",
     "title": "Show how to find rare sites with few examples",
     "status": "done",
     "who": "Duke University",
     "date": "2021",
     "details": "The team used made-up images to help software find energy sites in new regions.",
-    "leads_to": ["C116"],
+    "leads_to": ["C117"],
     "links": [
       { "text": "Duke's project on rare energy sites", "url": "https://bassconnections.duke.edu/project/deep-learning-rare-energy-infrastructure-satellite-imagery-2020-2021/" }
     ]
   },
   {
-    "id": "C116",
-    "parent": "C114",
-    "title": "Put together a training set of data centers and lookalikes",
+    "id": "C117",
+    "parent": "C115",
+    "title": "Put together a training set for data center detection",
     "status": "open",
-    "why": "A detector has to learn the difference between data centers and buildings that look like them, such as warehouses and factories.",
-    "done_when": "There are enough checked examples of both to train a detector.",
-    "rough_size": "About 200 of each. An earlier brick kiln project started from that many.",
-    "first_step": "Take sites from the China paper and from OpenStreetMap, and check each one by eye, because the lists contain mistakes. Then find a large warehouse or factory near each one.",
+    "why": "A detector needs examples to learn from. Buildings that look like data centers, such as warehouses and factories, are the easiest to confuse with them.",
+    "done_when": "Anyone can train a detector on it, and every example has been checked.",
+    "rough_size": "One earlier project, on brick kilns, started with about 200 examples of each kind.",
+    "first_step": "Take sites from the China paper and from OpenStreetMap, and check each one by eye, because the lists contain mistakes. Then decide what else the detector should see.",
     "suits": ["Engineers", "Anyone"],
     "links": [
       { "text": "Paper on China's large data centers", "url": "https://www.nature.com/articles/s41597-026-07548-x.pdf" },
@@ -5901,70 +5919,79 @@
     ]
   },
   {
-    "id": "C117",
-    "parent": "C114",
-    "title": "Put together a benchmark of data centers and ordinary places",
+    "id": "C118",
+    "parent": "C115",
+    "title": "Put together a benchmark for data center detection",
     "status": "open",
-    "why": "Real sites are rare, so use far more ordinary places, or most false alarms stay hidden. Include small sites and sites under construction. Cover whole regions, so that others can keep them out of their training sets.",
-    "done_when": "Anyone can score a detector on it, and see how small a site it can spot and how early.",
-    "rough_size": "About 100 known sites. Ordinary places take seconds each to check, so a few thousand is realistic.",
-    "first_step": "Start from Epoch AI's sites. Then pick random places in the same regions, warehouses and factories included, and check each one by eye.",
+    "why": "Without one, nobody can tell how good a detector is, or which of two is better.",
+    "done_when": "Anyone can score a detector on it, and the score says how well it would do on real images of a whole country.",
+    "rough_size": "For example, 100 known sites and a few thousand other places.",
+    "first_step": "Decide what it has to show, such as how small or how early a site can be spotted. One way to start is to take Epoch AI's sites and random places near them. Real sites are rare, so with too few other places most false alarms stay hidden.",
     "suits": ["Engineers", "Anyone"],
     "links": [
       { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" }
     ]
   },
   {
-    "id": "C118",
-    "parent": "C114",
+    "id": "C119",
+    "parent": "C115",
     "title": "Build a detector for large data centers",
     "status": "waiting",
     "why": "Nobody can rely on a detector without knowing what it misses. To improve it, learn from its mistakes, but not from those on the benchmark. One brick kiln study needed 70 percent fewer examples that way than by adding more at random.",
     "done_when": "Its hit rate and false alarm rate on the benchmark are public, next to a mark set beforehand. You know what size of site it misses, and whether it spots sites while they are being built.",
-    "waiting_on": ["C116", "C117"],
+    "waiting_on": ["C117", "C118"],
     "suits": ["Engineers"],
-    "also_serves": ["C172"],
+    "also_serves": ["C176"],
     "links": [
       { "text": "Towards Scalable Identification of Brick Kilns", "url": "https://openreview.net/pdf/7e58ef9ea7666d18998ef3f58d853ed77afafebe.pdf" },
       { "text": "Epoch AI's data center hub", "url": "https://epoch.ai/data/ai-data-centers" }
     ]
   },
   {
-    "id": "C119",
-    "parent": "C114",
-    "title": "Scan the world, one country at a time",
+    "id": "C120",
+    "parent": "C115",
+    "title": "Scan one whole country",
     "status": "waiting",
-    "done_when": "One more country has been scanned, and someone has looked at the strongest finds. Repeat until the whole world is covered, then scan again every month and list what changed.",
-    "rough_size": "About the top fifty finds by hand in each country.",
-    "waiting_on": ["C118"],
+    "done_when": "You know how many of the sites already known there it found, and how many of its strongest finds are real. That shows whether it works outside the benchmark.",
+    "rough_size": "About the top fifty finds by hand.",
+    "waiting_on": ["C119"],
     "suits": ["Engineers", "Researchers"],
     "links": [
       { "text": "Good practice for making large maps with machine learning", "url": "https://arxiv.org/pdf/2607.24532" }
     ]
   },
   {
-    "id": "C120",
-    "parent": "C109",
+    "id": "C121",
+    "parent": "C115",
+    "title": "Scan the world, one region at a time",
+    "status": "waiting",
+    "done_when": "One more region has been scanned, and someone has looked at the strongest finds. Repeat until the whole world is covered, then scan again every month and list what changed.",
+    "waiting_on": ["C120"],
+    "suits": ["Engineers", "Researchers"]
+  },
+  {
+    "id": "C122",
+    "parent": "C110",
     "title": "Find out what gives a site away",
     "why": "People and software both need to know what to look for.",
     "done_when": "There is a ranked list of visible signs, with how often each one is right."
   },
   {
-    "id": "C121",
-    "parent": "C120",
+    "id": "C123",
+    "parent": "C122",
     "title": "Test whether a data center can hide its heat",
     "status": "done",
     "who": "Luis Cosio, independent study",
     "date": "October 2026",
     "details": "Heat images were weak evidence. Counting turbines and chillers worked much better.",
-    "leads_to": ["C124"],
+    "leads_to": ["C126"],
     "links": [
       { "text": "SIEVE: can an AI data center hide its heat?", "url": "https://www.luiscos.io/blog/sieve/" }
     ]
   },
   {
-    "id": "C122",
-    "parent": "C120",
+    "id": "C124",
+    "parent": "C122",
     "title": "Test what satellite images show about data centers being built",
     "status": "done",
     "who": "Federation of American Scientists",
@@ -5975,8 +6002,8 @@
     ]
   },
   {
-    "id": "C123",
-    "parent": "C120",
+    "id": "C125",
+    "parent": "C122",
     "title": "Measure a data center's power plant emissions from space",
     "status": "done",
     "who": "MIT researchers",
@@ -5987,8 +6014,8 @@
     ]
   },
   {
-    "id": "C124",
-    "parent": "C120",
+    "id": "C126",
+    "parent": "C122",
     "title": "Count cooling units at known sites",
     "status": "open",
     "done_when": "You can see whether the count goes up with a site's power use.",
@@ -6001,25 +6028,25 @@
     ]
   },
   {
-    "id": "C125",
-    "parent": "C120",
+    "id": "C127",
+    "parent": "C122",
     "title": "Measure how often each sign is right",
     "status": "waiting",
     "done_when": "People checking images know which signs to trust and which ones mislead.",
     "rough_size": "One ranked list, tested on the benchmark.",
-    "waiting_on": ["C124", "C117"],
+    "waiting_on": ["C126", "C118"],
     "suits": ["Researchers", "Engineers"]
   },
   {
-    "id": "C126",
-    "parent": "C109",
+    "id": "C128",
+    "parent": "C110",
     "title": "Check images by hand",
     "why": "Software makes mistakes, so people still have to confirm what it finds.",
     "done_when": "Trained volunteers confirm or reject finds, and are right often enough to rely on."
   },
   {
-    "id": "C127",
-    "parent": "C126",
+    "id": "C129",
+    "parent": "C128",
     "title": "Write a short guide to recognizing a data center",
     "status": "open",
     "done_when": "A beginner who has read it can tell a data center from a warehouse in images that are not in it.",
@@ -6031,8 +6058,8 @@
     ]
   },
   {
-    "id": "C128",
-    "parent": "C126",
+    "id": "C130",
+    "parent": "C128",
     "title": "Run a blind test of image searching",
     "status": "open",
     "done_when": "There is a hit rate for people with no help, so a guide or a detector can be compared with it.",
@@ -6045,8 +6072,8 @@
     ]
   },
   {
-    "id": "C129",
-    "parent": "C126",
+    "id": "C131",
+    "parent": "C128",
     "title": "Search around the largest substations in one country",
     "status": "open",
     "done_when": "Every likely site near them is listed, with how sure you are.",
@@ -6059,41 +6086,41 @@
     ]
   },
   {
-    "id": "C130",
-    "parent": "C126",
+    "id": "C132",
+    "parent": "C128",
     "title": "Train volunteers to check finds",
     "status": "waiting",
     "done_when": "On images they have not seen, they are right often enough to meet a mark set beforehand. If not, train more and repeat with new images.",
     "rough_size": "About ten volunteers.",
-    "waiting_on": ["C127", "C128"],
+    "waiting_on": ["C129", "C130"],
     "suits": ["Organizers"],
     "links": [
       { "text": "Starter guide to reading satellite images of nuclear sites", "url": "https://fas.org/publication/report-guide-satellite-imagery-analysis-nuclear-age/" }
     ]
   },
   {
-    "id": "C131",
-    "parent": "C108",
+    "id": "C133",
+    "parent": "C109",
     "title": "Spot them by their power use",
     "why": "Computing at this scale draws a lot of electricity, day and night.",
     "done_when": "Grid operators in the key countries would notice a hidden cluster and report it."
   },
   {
-    "id": "C132",
-    "parent": "C131",
+    "id": "C134",
+    "parent": "C133",
     "title": "Work out what electricity meters could reveal",
     "status": "done",
     "who": "Dan Parshall, preprint",
     "date": "December 2026",
     "details": "A stand-alone site shows up through its high, round-the-clock load. One hidden behind a larger user's meter does not.",
-    "leads_to": ["C136"],
+    "leads_to": ["C138"],
     "links": [
       { "text": "Detection of dark compute via grid-side power monitoring", "url": "https://arxiv.org/abs/2611.39777" }
     ]
   },
   {
-    "id": "C133",
-    "parent": "C131",
+    "id": "C135",
+    "parent": "C133",
     "title": "List the power use of AI data centers that publish it",
     "status": "open",
     "done_when": "You can see how much power real AI sites draw.",
@@ -6106,8 +6133,8 @@
     ]
   },
   {
-    "id": "C134",
-    "parent": "C131",
+    "id": "C136",
+    "parent": "C133",
     "title": "Check which countries publish electricity use by site",
     "status": "open",
     "done_when": "You know in which key countries the data exists.",
@@ -6121,8 +6148,8 @@
     ]
   },
   {
-    "id": "C135",
-    "parent": "C131",
+    "id": "C137",
+    "parent": "C133",
     "title": "Ask grid engineers what new load they would notice",
     "status": "open",
     "done_when": "You know what they would notice and what would slip past them.",
@@ -6134,8 +6161,8 @@
     ]
   },
   {
-    "id": "C136",
-    "parent": "C131",
+    "id": "C138",
+    "parent": "C133",
     "title": "List large power users that could hide a data center",
     "status": "open",
     "done_when": "For each kind of site, you can say what would give a hidden data center away.",
@@ -6147,18 +6174,18 @@
     ]
   },
   {
-    "id": "C137",
-    "parent": "C131",
+    "id": "C139",
+    "parent": "C133",
     "title": "Spot likely sites in grid data",
     "why": "Grid operators cannot check every customer's load by hand.",
     "done_when": "A grid operator in each key country has done it with its own data and followed up on what it found."
   },
   {
-    "id": "C138",
-    "parent": "C137",
+    "id": "C140",
+    "parent": "C139",
     "title": "Find load data that can be used",
     "status": "open",
-    "done_when": "Someone could build a first tool from it, and the terms allow that.",
+    "done_when": "Someone could build a tool from it, and the terms allow that.",
     "rough_size": "About three regions, with hourly data or better.",
     "first_step": "Start with UK Power Networks, which publishes half-hourly data by substation and load curves of nearly 100 unnamed data centers. Totals for a whole region are too coarse to point to one site.",
     "suits": ["Researchers", "Engineers"],
@@ -6168,19 +6195,19 @@
     ]
   },
   {
-    "id": "C139",
-    "parent": "C137",
-    "title": "Put together a benchmark of load data",
+    "id": "C141",
+    "parent": "C139",
+    "title": "Put together a benchmark for spotting data centers in load data",
     "status": "waiting",
-    "why": "A tool always looks good on data it was built from, so publish which region this is.",
-    "done_when": "Anyone can score a tool on it. It covers a region with known data centers.",
-    "rough_size": "One region.",
-    "waiting_on": ["C138"],
+    "why": "A tool always looks good on data it was built from.",
+    "done_when": "Anyone can score a tool on it, and the score says how well it would do in a region it has not seen.",
+    "rough_size": "For example, one region with known data centers.",
+    "waiting_on": ["C140"],
     "suits": ["Engineers", "Researchers"]
   },
   {
-    "id": "C140",
-    "parent": "C137",
+    "id": "C142",
+    "parent": "C139",
     "title": "Describe what sets a data center's load apart",
     "status": "open",
     "done_when": "Someone who has read it can pick a data center's load curve out of a mix that is not on the page.",
@@ -6193,46 +6220,55 @@
     ]
   },
   {
-    "id": "C141",
-    "parent": "C137",
+    "id": "C143",
+    "parent": "C139",
     "title": "Build a tool that spots data centers in load data",
     "status": "waiting",
     "done_when": "Its hits and false alarms on the benchmark are public, next to a mark set beforehand.",
-    "waiting_on": ["C138", "C140", "C139"],
+    "waiting_on": ["C140", "C142", "C141"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C142",
-    "parent": "C137",
-    "title": "Get grid operators to try the tool, one at a time",
+    "id": "C144",
+    "parent": "C139",
+    "title": "Get one grid operator to try the tool",
     "status": "waiting",
-    "done_when": "One more operator has run it on its own data, followed up on what it flagged and knows where to report it. Repeat until each key country has one.",
-    "waiting_on": ["C141"],
-    "suits": ["Engineers", "Organizers", "Policy people"]
+    "done_when": "One operator has run it on its own data and followed up on what it flagged. You know whether it is ready for others.",
+    "waiting_on": ["C143"],
+    "suits": ["Engineers", "Organizers"]
   },
   {
-    "id": "C143",
-    "parent": "C131",
+    "id": "C145",
+    "parent": "C139",
+    "title": "Bring the tool to other key countries, one at a time",
+    "status": "waiting",
+    "done_when": "A grid operator in one more key country uses it and knows where to report what it flags. Repeat until each key country has one.",
+    "waiting_on": ["C144"],
+    "suits": ["Engineers", "Policy people"]
+  },
+  {
+    "id": "C146",
+    "parent": "C133",
     "title": "Get large power users registered",
     "why": "An operator that notices something needs a duty to report it and a place to send it.",
     "done_when": "The key countries keep a register of large loads and look into gaps in it."
   },
   {
-    "id": "C144",
-    "parent": "C143",
+    "id": "C147",
+    "parent": "C146",
     "title": "Set up a first register of large power users",
     "status": "done",
     "who": "PJM, the largest US grid operator",
     "date": "October 2026",
     "details": "It covers loads of 50 megawatts and up, data centers included.",
-    "leads_to": ["C146"],
+    "leads_to": ["C149"],
     "links": [
       { "text": "Report on PJM's register", "url": "https://baxtel.com/posts/ferc-backs-pjm-data-center-registry-rejects-curtailment-plan" }
     ]
   },
   {
-    "id": "C145",
-    "parent": "C143",
+    "id": "C148",
+    "parent": "C146",
     "title": "Bring data centers under US grid rules",
     "status": "ongoing",
     "who": "The regulator FERC and the reliability body NERC",
@@ -6243,8 +6279,8 @@
     ]
   },
   {
-    "id": "C146",
-    "parent": "C143",
+    "id": "C149",
+    "parent": "C146",
     "title": "Check whether other key countries keep such a register",
     "status": "open",
     "done_when": "You know which key countries have one and which do not.",
@@ -6257,41 +6293,41 @@
     ]
   },
   {
-    "id": "C147",
-    "parent": "C143",
+    "id": "C150",
+    "parent": "C146",
     "title": "Draft a rule on unexplained loads",
     "status": "waiting",
     "done_when": "An operator knows what counts, who reports it and to whom.",
     "rough_size": "One page.",
-    "waiting_on": ["C146"],
+    "waiting_on": ["C149"],
     "suits": ["Lawyers", "Policy people"]
   },
   {
-    "id": "C148",
-    "parent": "C143",
+    "id": "C151",
+    "parent": "C146",
     "title": "Ask regulators to start a register, one country at a time",
     "status": "waiting",
     "done_when": "One more regulator has the draft rule, and any reply is on record. Repeat until the key countries keep a register.",
-    "waiting_on": ["C147"],
+    "waiting_on": ["C150"],
     "suits": ["Policy people"]
   },
   {
-    "id": "C149",
-    "parent": "C108",
+    "id": "C152",
+    "parent": "C109",
     "title": "Follow the purchases",
     "why": "A large cluster needs parts that few companies make.",
     "done_when": "A large order for cluster parts raises a flag in the countries where most of them ship."
   },
   {
-    "id": "C150",
-    "parent": "C149",
+    "id": "C153",
+    "parent": "C152",
     "title": "Spot large orders in trade records",
     "why": "Orders are spread over thousands of records in many countries.",
     "done_when": "Real shipments have been flagged that turned out to be worth a closer look."
   },
   {
-    "id": "C151",
-    "parent": "C150",
+    "id": "C154",
+    "parent": "C153",
     "title": "See what customs data shows about AI servers",
     "status": "open",
     "why": "These codes cover all computers and parts, so the result is an upper limit.",
@@ -6305,8 +6341,8 @@
     ]
   },
   {
-    "id": "C152",
-    "parent": "C150",
+    "id": "C155",
+    "parent": "C153",
     "title": "Write down what makes an order suspicious",
     "status": "open",
     "done_when": "Someone who knows the trade finds each rule sensible, and each has a real example.",
@@ -6318,39 +6354,48 @@
     ]
   },
   {
-    "id": "C153",
-    "parent": "C150",
-    "title": "Put together a benchmark of known smuggling cases",
+    "id": "C156",
+    "parent": "C153",
+    "title": "Put together a benchmark for spotting suspicious orders",
     "status": "waiting",
-    "why": "Rules always catch the cases they were written from, so use other ones here.",
-    "done_when": "Anyone can score a set of rules on it, and each case has a public source.",
-    "rough_size": "About five cases.",
-    "waiting_on": ["C152"],
+    "why": "Rules always catch the cases they were written from.",
+    "done_when": "Anyone can score a set of rules on it, and each answer has a public source.",
+    "rough_size": "For example, five known smuggling cases that nobody used to write the rules.",
+    "waiting_on": ["C155"],
     "suits": ["Researchers", "Lawyers"],
     "links": [
       { "text": "US case over allegedly relabeled Nvidia chips bound for China", "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network" }
     ]
   },
   {
-    "id": "C154",
-    "parent": "C150",
-    "title": "Run the rules on trade records, one country at a time",
+    "id": "C157",
+    "parent": "C153",
+    "title": "Run the rules on one country's records",
     "status": "waiting",
-    "done_when": "In one more country, you know how many of the benchmark cases they catch, and someone has looked at what else they flag. Repeat for the main shipping countries.",
+    "done_when": "You know how many of the benchmark cases they catch, and someone has looked at what else they flag.",
     "rough_size": "About the ten most suspicious shipments by hand.",
-    "waiting_on": ["C151", "C152", "C153"],
-    "suits": ["Engineers", "Researchers", "Language skills"]
+    "waiting_on": ["C154", "C155", "C156"],
+    "suits": ["Engineers", "Researchers"]
   },
   {
-    "id": "C155",
-    "parent": "C149",
+    "id": "C158",
+    "parent": "C153",
+    "title": "Run the rules on other countries, one at a time",
+    "status": "waiting",
+    "done_when": "The same rules work on another country's records, or you know why not. Repeat for the main shipping countries.",
+    "waiting_on": ["C157"],
+    "suits": ["Engineers", "Language skills"]
+  },
+  {
+    "id": "C159",
+    "parent": "C152",
     "title": "Get sellers to report large orders",
     "why": "The companies that sell the parts see an order first.",
     "done_when": "The main suppliers report large orders to one place."
   },
   {
-    "id": "C156",
-    "parent": "C155",
+    "id": "C160",
+    "parent": "C159",
     "title": "List the parts a large cluster cannot do without",
     "status": "open",
     "done_when": "You know which parts have so few makers that their orders are worth watching.",
@@ -6363,49 +6408,49 @@
     ]
   },
   {
-    "id": "C157",
-    "parent": "C155",
+    "id": "C161",
+    "parent": "C159",
     "title": "Ask suppliers what they already record",
     "status": "waiting",
     "done_when": "You know what they could report without extra work.",
     "rough_size": "About five suppliers.",
-    "waiting_on": ["C156"],
+    "waiting_on": ["C160"],
     "suits": ["Organizers", "Policy people"]
   },
   {
-    "id": "C158",
-    "parent": "C155",
+    "id": "C162",
+    "parent": "C159",
     "title": "Draft a rule for reporting large orders",
     "status": "waiting",
     "done_when": "A supplier knows what counts as large, who reports it and to whom.",
     "rough_size": "One page.",
-    "waiting_on": ["C157"],
+    "waiting_on": ["C161"],
     "suits": ["Lawyers"],
     "links": [
       { "text": "EU rule on reporting suspicious chemical orders", "url": "https://www.legislation.gov.uk/eur/2019/1148/article/9" }
     ]
   },
   {
-    "id": "C159",
-    "parent": "C155",
+    "id": "C163",
+    "parent": "C159",
     "title": "Find a place that would receive the reports",
     "status": "waiting",
     "done_when": "One organization has agreed to keep them safe.",
-    "waiting_on": ["C158"],
+    "waiting_on": ["C162"],
     "suits": ["Organizers"]
   },
   {
-    "id": "C160",
-    "parent": "C155",
+    "id": "C164",
+    "parent": "C159",
     "title": "Ask the main suppliers to start reporting large orders",
     "status": "waiting",
     "done_when": "One more supplier is reporting. Repeat until the main ones are.",
-    "waiting_on": ["C159"],
+    "waiting_on": ["C163"],
     "suits": ["Organizers", "Policy people"]
   },
   {
-    "id": "C161",
-    "parent": "C108",
+    "id": "C165",
+    "parent": "C109",
     "title": "Make it safe for insiders to report",
     "why": "MIRI's study of research checks rated whistleblowers among the strongest methods.",
     "done_when": "Someone inside a hidden project knows where to report it and trusts that they will be protected.",
@@ -6414,15 +6459,15 @@
     ]
   },
   {
-    "id": "C162",
-    "parent": "C161",
+    "id": "C166",
+    "parent": "C165",
     "title": "Give insiders a safe way to report from any country",
     "why": "A design is no use to someone who has something to report tonight.",
     "done_when": "Insiders can report in their own language, and every report gets a quick answer."
   },
   {
-    "id": "C163",
-    "parent": "C162",
+    "id": "C167",
+    "parent": "C166",
     "title": "Design an international tip line",
     "status": "open",
     "done_when": "An insider can see who answers, how they stay safe and what happens next.",
@@ -6435,8 +6480,8 @@
     ]
   },
   {
-    "id": "C164",
-    "parent": "C162",
+    "id": "C168",
+    "parent": "C166",
     "title": "Write up how insiders exposed past secret programs",
     "status": "open",
     "done_when": "You can say what made insiders speak up, and what nearly stopped them.",
@@ -6449,47 +6494,47 @@
     ]
   },
   {
-    "id": "C165",
-    "parent": "C162",
+    "id": "C169",
+    "parent": "C166",
     "title": "Find an organization to run the tip line",
     "status": "waiting",
     "done_when": "One group with its own lawyers has agreed.",
-    "waiting_on": ["C163"],
+    "waiting_on": ["C167"],
     "suits": ["Organizers", "Lawyers"]
   },
   {
-    "id": "C166",
-    "parent": "C162",
+    "id": "C170",
+    "parent": "C166",
     "title": "Open the tip line",
     "status": "waiting",
     "done_when": "It is public, and in each language every practice report got a quick and useful answer. If one did not, fix the cause and repeat.",
     "rough_size": "About ten reports in three languages.",
-    "waiting_on": ["C165"],
+    "waiting_on": ["C169"],
     "suits": ["Engineers", "Language skills", "Organizers"],
     "links": [
       { "text": "Setup guide for GlobaLeaks whistleblowing software", "url": "https://docs.globaleaks.org/en/stable/setup/index.html" }
     ]
   },
   {
-    "id": "C167",
-    "parent": "C162",
+    "id": "C171",
+    "parent": "C166",
     "title": "Tell staff at the leading labs about the tip line",
     "status": "waiting",
     "done_when": "A notice has reached staff at each of them.",
     "rough_size": "About five labs.",
-    "waiting_on": ["C166"],
+    "waiting_on": ["C170"],
     "suits": ["Organizers"]
   },
   {
-    "id": "C168",
-    "parent": "C161",
+    "id": "C172",
+    "parent": "C165",
     "title": "Protect insiders in every key country",
     "why": "US law offers little to someone who works in another country.",
     "done_when": "Someone who reports from any key country has a safe place to go."
   },
   {
-    "id": "C169",
-    "parent": "C168",
+    "id": "C173",
+    "parent": "C172",
     "title": "List countries that have sheltered whistleblowers",
     "status": "open",
     "done_when": "The drafters can see what made shelter possible each time.",
@@ -6502,51 +6547,51 @@
     ]
   },
   {
-    "id": "C170",
-    "parent": "C168",
+    "id": "C174",
+    "parent": "C172",
     "title": "Draft a safe-haven clause for the agreement",
     "status": "waiting",
     "done_when": "An insider's lawyer would tell them it is safe to rely on.",
     "rough_size": "Half a page.",
-    "waiting_on": ["C169", "A226"],
+    "waiting_on": ["C173", "A227"],
     "suits": ["Lawyers"],
     "links": [
       { "text": "Model nuclear weapons treaty with an asylum clause", "url": "https://digitallibrary.un.org/record/620244/files/A_62_650-EN.pdf" }
     ]
   },
   {
-    "id": "C171",
-    "parent": "C168",
+    "id": "C175",
+    "parent": "C172",
     "title": "Ask countries whether they would offer shelter",
     "status": "waiting",
     "done_when": "One more country has been asked, and its answer is on record. Repeat until one says it would.",
     "rough_size": "About three requests to start with.",
-    "waiting_on": ["C170"],
+    "waiting_on": ["C174"],
     "suits": ["Policy people", "Lawyers"]
   },
   {
-    "id": "C172",
-    "parent": "C108",
+    "id": "C176",
+    "parent": "C109",
     "title": "Work out how small a hidden site could matter",
     "why": "Inspectors cannot look for everything, so they need to know what size is dangerous.",
     "done_when": "There is an agreed size below which a hidden site is not worth chasing."
   },
   {
-    "id": "C173",
-    "parent": "C172",
+    "id": "C177",
+    "parent": "C176",
     "title": "Estimate the smallest site satellites reliably see",
     "status": "done",
     "who": "Raymond Koopmanschap and Otto Barten, Existential Risk Observatory",
     "date": "July 2026",
     "details": "About 10 megawatts, or 10,000 H100-equivalents, if nothing is concealed. The authors say this rests on one analysis.",
-    "leads_to": ["C174", "C175"],
+    "leads_to": ["C178", "C179"],
     "links": [
       { "text": "How to Catch a GPU", "url": "https://arxiv.org/pdf/2607.22619" }
     ]
   },
   {
-    "id": "C174",
-    "parent": "C172",
+    "id": "C178",
+    "parent": "C176",
     "title": "Make a second, independent estimate of the smallest visible site",
     "status": "open",
     "done_when": "There is a second number, and you can say why it differs from the first.",
@@ -6558,8 +6603,8 @@
     ]
   },
   {
-    "id": "C175",
-    "parent": "C172",
+    "id": "C179",
+    "parent": "C176",
     "title": "Work out what a 10-megawatt site could train",
     "status": "open",
     "done_when": "You can say whether it could break MIRI's limit, and show the sum.",
@@ -6572,37 +6617,37 @@
     ]
   },
   {
-    "id": "C176",
-    "parent": "C172",
+    "id": "C180",
+    "parent": "C176",
     "title": "Model how fast a secret program could catch up",
     "status": "done",
     "who": "arXiv preprint",
     "date": "November 2026",
     "details": "\"Agreements Have a Clock\" asks what an agreement to pause needs as computing power keeps growing.",
-    "leads_to": ["C177"],
+    "leads_to": ["C181"],
     "links": [
       { "text": "Agreements Have a Clock", "url": "https://arxiv.org/pdf/2611.04272" }
     ]
   },
   {
-    "id": "C177",
-    "parent": "C172",
+    "id": "C181",
+    "parent": "C176",
     "title": "Agree on a size worth chasing",
     "status": "waiting",
     "done_when": "One more expert has accepted the number in writing, or it has been changed to answer the objections. Repeat until experts in the key countries accept it.",
-    "waiting_on": ["C174", "C175"],
+    "waiting_on": ["C178", "C179"],
     "suits": ["Policy people", "Engineers"]
   },
   {
-    "id": "C178",
-    "parent": "C108",
+    "id": "C182",
+    "parent": "C109",
     "title": "Combine the clues and follow them up",
     "why": "One clue proves little. A site that shows up in images, power data and purchases is worth a visit.",
     "done_when": "A small team follows up every strong lead before a site could finish a banned run."
   },
   {
-    "id": "C179",
-    "parent": "C178",
+    "id": "C183",
+    "parent": "C182",
     "title": "Score known sites and lookalikes on every clue",
     "status": "open",
     "done_when": "You can see which clues separate real sites from lookalikes.",
@@ -6614,17 +6659,17 @@
     ]
   },
   {
-    "id": "C180",
-    "parent": "C178",
+    "id": "C184",
+    "parent": "C182",
     "title": "Work out which mix of clues is enough",
     "status": "waiting",
     "done_when": "The mix also works on sites and lookalikes that were not used to find it.",
-    "waiting_on": ["C179"],
+    "waiting_on": ["C183"],
     "suits": ["Researchers", "Engineers"]
   },
   {
-    "id": "C181",
-    "parent": "C178",
+    "id": "C185",
+    "parent": "C182",
     "title": "Write how a lead gets checked",
     "status": "open",
     "done_when": "Someone with a lead knows who looks, in what order, and when it goes to inspectors.",
@@ -6637,38 +6682,38 @@
     ]
   },
   {
-    "id": "C182",
-    "parent": "C178",
+    "id": "C186",
+    "parent": "C182",
     "title": "Try the whole process on real leads",
     "status": "waiting",
     "done_when": "Every strong lead was closed or passed on before a site could have finished a banned run. If one took too long, fix the process and repeat.",
     "rough_size": "About a month.",
-    "waiting_on": ["C180", "C181"],
+    "waiting_on": ["C184", "C185"],
     "suits": ["Organizers", "Researchers"]
   },
   {
-    "id": "C183",
+    "id": "C187",
     "parent": "C",
     "title": "Check that banned research has stopped",
     "why": "Better methods can stand in for more chips, so the agreement has to watch research too.",
     "done_when": "A lab can show that it is not doing banned research without opening all its files."
   },
   {
-    "id": "C184",
-    "parent": "C183",
+    "id": "C188",
+    "parent": "C187",
     "title": "List ways to check limits on research",
     "status": "done",
     "who": "Aaron Scher, MIRI",
     "date": "June 2026",
     "details": "It covers 28 methods. Whistleblowers and intelligence were rated strong, interviews and inspections moderate, and lie detectors weak.",
-    "leads_to": ["C188", "C185", "C186"],
+    "leads_to": ["C192", "C189", "C190"],
     "links": [
       { "text": "Verifying Restrictions on Frontier AI Research", "url": "https://arxiv.org/pdf/2606.28694" }
     ]
   },
   {
-    "id": "C185",
-    "parent": "C183",
+    "id": "C189",
+    "parent": "C187",
     "title": "Find out how much AI research depends on chips",
     "status": "open",
     "why": "If research needs many chips, limits on chips slow it down too.",
@@ -6681,8 +6726,8 @@
     ]
   },
   {
-    "id": "C186",
-    "parent": "C183",
+    "id": "C190",
+    "parent": "C187",
     "title": "List the signs that a lab is doing banned research",
     "status": "open",
     "done_when": "Someone visiting a lab knows what to look for and how to check it.",
@@ -6694,15 +6739,15 @@
     ]
   },
   {
-    "id": "C187",
-    "parent": "C183",
+    "id": "C191",
+    "parent": "C187",
     "title": "Let labs show their code is clean without showing the code",
     "why": "A lab will not hand over its code. It might run a checker and share the result.",
     "done_when": "One lab has done it and shared the result."
   },
   {
-    "id": "C188",
-    "parent": "C187",
+    "id": "C192",
+    "parent": "C191",
     "title": "Try to fool an AI code reviewer",
     "status": "open",
     "why": "MIRI's study calls AI-assisted code review promising but not ready.",
@@ -6715,8 +6760,8 @@
     ]
   },
   {
-    "id": "C189",
-    "parent": "C187",
+    "id": "C193",
+    "parent": "C191",
     "title": "List the code changes a review tool has to catch",
     "status": "open",
     "done_when": "The builders know what the tool has to catch first.",
@@ -6729,92 +6774,92 @@
     ]
   },
   {
-    "id": "C190",
-    "parent": "C187",
-    "title": "Put together a benchmark of banned changes hidden in real code",
+    "id": "C194",
+    "parent": "C191",
+    "title": "Put together a benchmark for tools that review code",
     "status": "waiting",
-    "done_when": "Anyone can score a review tool on it.",
-    "rough_size": "About twenty hidden changes.",
-    "waiting_on": ["C189"],
+    "done_when": "Anyone can score a review tool on it, and the score says how well it would catch banned changes in real code.",
+    "rough_size": "For example, about twenty banned changes hidden in real code.",
+    "waiting_on": ["C193"],
     "suits": ["Engineers"],
     "links": [
       { "text": "A benchmark of hidden sabotage in AI research code", "url": "https://arxiv.org/pdf/2604.16286" }
     ]
   },
   {
-    "id": "C191",
-    "parent": "C187",
+    "id": "C195",
+    "parent": "C191",
     "title": "Build a first version of the review tool",
     "status": "waiting",
     "done_when": "It writes a report that a person can check, and its score on the benchmark is public, next to a mark set beforehand.",
-    "waiting_on": ["C189", "C188", "C190"],
+    "waiting_on": ["C193", "C192", "C194"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C192",
-    "parent": "C187",
+    "id": "C196",
+    "parent": "C191",
     "title": "Try the review tool inside one lab",
     "status": "waiting",
     "done_when": "One lab, which can be small or at a university, has run it and shared its report.",
-    "waiting_on": ["C191"],
+    "waiting_on": ["C195"],
     "suits": ["Engineers", "Organizers"]
   },
   {
-    "id": "C193",
-    "parent": "C183",
+    "id": "C197",
+    "parent": "C187",
     "title": "Notice banned research in new papers",
     "why": "Thousands of AI papers appear every month, too many to read by hand.",
     "done_when": "New AI papers are sorted soon enough that someone can act on a worrying one."
   },
   {
-    "id": "C194",
-    "parent": "C193",
-    "title": "Turn newly sorted papers into a benchmark",
+    "id": "C198",
+    "parent": "C197",
+    "title": "Put together a benchmark for sorting papers",
     "status": "waiting",
     "done_when": "Anyone can score an AI model on it, and two people agree on every answer.",
-    "rough_size": "The papers from the test of the definition.",
+    "rough_size": "For example, the papers used to test the definition of restricted research.",
     "waiting_on": ["B35"],
     "suits": ["Engineers", "Researchers"]
   },
   {
-    "id": "C195",
-    "parent": "C193",
+    "id": "C199",
+    "parent": "C197",
     "title": "Test how well AI models sort papers into allowed and restricted",
     "status": "waiting",
     "done_when": "You know whether any model meets a mark set beforehand.",
     "rough_size": "About three models.",
-    "waiting_on": ["C194"],
+    "waiting_on": ["C198"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C196",
-    "parent": "C193",
+    "id": "C200",
+    "parent": "C197",
     "title": "Sort the new papers every week",
     "status": "waiting",
     "done_when": "The best model has sorted one more week of papers, and a person has read the ones it ranked highest and can say whether it was right. Repeat until it runs without anyone having to start it.",
     "rough_size": "About ten papers a week to read.",
-    "waiting_on": ["C195"],
+    "waiting_on": ["C199"],
     "suits": ["Engineers", "Researchers"]
   },
   {
-    "id": "C197",
-    "parent": "C183",
+    "id": "C201",
+    "parent": "C187",
     "title": "Try interviews and a visit at one lab",
     "status": "waiting",
     "done_when": "One lab, which can be small or at a university, has hosted both, and the lessons are written up.",
-    "waiting_on": ["C186"],
+    "waiting_on": ["C190"],
     "suits": ["Researchers", "Policy people"]
   },
   {
-    "id": "C198",
+    "id": "C202",
     "parent": "C",
     "title": "Practice the whole system",
     "why": "The tools have to work together, with real officials using them.",
     "done_when": "Two governments have run the full set of checks on a real site."
   },
   {
-    "id": "C199",
-    "parent": "C198",
+    "id": "C203",
+    "parent": "C202",
     "title": "Set out independent layers of checks",
     "status": "done",
     "who": "Mauricio Baker and others, RAND",
@@ -6825,21 +6870,21 @@
     ]
   },
   {
-    "id": "C200",
-    "parent": "C198",
+    "id": "C204",
+    "parent": "C202",
     "title": "Say which tools need the earliest start",
     "status": "done",
     "who": "Aaron Scher and Lisa Thiergart",
     "date": "June 2025",
     "details": "It names six, including tracking chips, data centers both sides trust, and chips with built-in checks.",
-    "leads_to": ["C202"],
+    "leads_to": ["C206"],
     "links": [
       { "text": "Mechanisms to Verify International Agreements About AI Development", "url": "https://arxiv.org/pdf/2506.15867" }
     ]
   },
   {
-    "id": "C201",
-    "parent": "C198",
+    "id": "C205",
+    "parent": "C202",
     "title": "Keep a public map of verification tools",
     "status": "ongoing",
     "who": "Strategic Stability Alliance",
@@ -6852,8 +6897,8 @@
     ]
   },
   {
-    "id": "C202",
-    "parent": "C198",
+    "id": "C206",
+    "parent": "C202",
     "title": "Rank the tools to build first",
     "status": "open",
     "done_when": "A funder can see what to pay for first, and why.",
@@ -6866,8 +6911,8 @@
     ]
   },
   {
-    "id": "C203",
-    "parent": "C198",
+    "id": "C207",
+    "parent": "C202",
     "title": "Run a cheating exercise on paper",
     "status": "open",
     "done_when": "You know how the hiders got away with it, or what gave them away.",
@@ -6880,8 +6925,8 @@
     ]
   },
   {
-    "id": "C204",
-    "parent": "C198",
+    "id": "C208",
+    "parent": "C202",
     "title": "Set out what each kind of agreement would need to check",
     "status": "done",
     "who": "Oxford Martin AI Governance Initiative",
@@ -6891,15 +6936,15 @@
     ]
   },
   {
-    "id": "C205",
-    "parent": "C198",
+    "id": "C209",
+    "parent": "C202",
     "title": "Find out if the tools work together",
     "why": "Tools that work alone can still fail together.",
     "done_when": "Tools from different groups have run side by side without getting in each other's way."
   },
   {
-    "id": "C206",
-    "parent": "C205",
+    "id": "C210",
+    "parent": "C209",
     "title": "Run open clusters for verification research",
     "status": "ongoing",
     "who": "Amodo Design and Lucid Computing",
@@ -6912,8 +6957,8 @@
     ]
   },
   {
-    "id": "C207",
-    "parent": "C205",
+    "id": "C211",
+    "parent": "C209",
     "title": "List what a shared test site needs",
     "status": "open",
     "done_when": "A group with a tool can tell whether it would fit.",
@@ -6925,38 +6970,38 @@
     ]
   },
   {
-    "id": "C208",
-    "parent": "C205",
+    "id": "C212",
+    "parent": "C209",
     "title": "Run a first test of two tools together",
     "status": "waiting",
     "done_when": "It is public what broke when tools from different groups ran side by side. Fix that and repeat until they no longer get in each other's way.",
     "rough_size": "Two tools for about a day.",
-    "waiting_on": ["C207"],
+    "waiting_on": ["C211"],
     "suits": ["Engineers"]
   },
   {
-    "id": "C209",
-    "parent": "C198",
+    "id": "C213",
+    "parent": "C202",
     "title": "Run a pilot between two friendly governments",
     "why": "Two governments using the full set of checks on each other is the real test.",
     "done_when": "Both have checked a real site and published what went wrong.",
-    "also_serves": ["C93"]
+    "also_serves": ["C94"]
   },
   {
-    "id": "C210",
-    "parent": "C209",
+    "id": "C214",
+    "parent": "C213",
     "title": "Show a prototype to a government",
     "status": "done",
     "who": "Amodo Design, to the Dutch government",
     "date": "October 2026",
-    "leads_to": ["C211"],
+    "leads_to": ["C215"],
     "links": [
       { "text": "Survey of workload verification, December 2026", "url": "https://www.greaterwrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs" }
     ]
   },
   {
-    "id": "C211",
-    "parent": "C209",
+    "id": "C215",
+    "parent": "C213",
     "title": "Propose a pilot between two friendly governments",
     "status": "open",
     "done_when": "Both governments have a proposal they could say yes to.",
@@ -6969,32 +7014,32 @@
     ]
   },
   {
-    "id": "C212",
-    "parent": "C209",
+    "id": "C216",
+    "parent": "C213",
     "title": "Get a yes from both",
     "status": "waiting",
     "done_when": "Each has named an official in charge.",
-    "waiting_on": ["C211"],
+    "waiting_on": ["C215"],
     "suits": ["Policy people"]
   },
   {
-    "id": "C213",
-    "parent": "C209",
+    "id": "C217",
+    "parent": "C213",
     "title": "Pick the tools and the site",
     "status": "waiting",
     "done_when": "Both have agreed to the same tools and the same site.",
     "rough_size": "One page.",
-    "waiting_on": ["C212", "C202"],
+    "waiting_on": ["C216", "C206"],
     "suits": ["Engineers", "Policy people"]
   },
   {
-    "id": "C214",
-    "parent": "C209",
+    "id": "C218",
+    "parent": "C213",
     "title": "Run the checks at a real site and publish what went wrong",
     "status": "waiting",
     "done_when": "Officials from both governments have used each agreed tool at the site. Anyone building a check can read what went wrong and why.",
     "rough_size": "One visit per tool, then one short report.",
-    "waiting_on": ["C213"],
+    "waiting_on": ["C217"],
     "suits": ["Engineers", "Organizers", "Writers"],
     "links": [
       { "text": "Lessons from the UK and Norway's warhead check trials", "url": "https://assets.publishing.service.gov.uk/media/5a79015fed915d04220670ca/npt_revcon_2010_jwp.pdf" }
@@ -7339,7 +7384,7 @@
     "status": "waiting",
     "done_when": "The groups behind it would all sign it.",
     "rough_size": "Two pages, signed by at least two groups.",
-    "waiting_on": ["C211", "D33"],
+    "waiting_on": ["C215", "D33"],
     "suits": ["Writers", "Policy people"]
   },
   {
