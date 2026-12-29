@@ -220,7 +220,7 @@ const cps=r=>`<span class="cps"><button type="button" class="cp" data-copy="${ur
 const issue=(r,title,ask)=>`https://github.com/oskarkraak/2000hours.org/issues/new?title=${encodeURIComponent(`${title} ${r.n}: ${r.t}`)}&body=${encodeURIComponent(`Goal: ${url(r.k)}\n\n${ask.map(x=>x+'\n\n').join('')}`)}`;
 const acts=r=>`<p class="acts">${[
   r.s==='open'&&["I'm on it",'Say that you are working on this',issue(r,'Working on',['What you have done so far:','When you expect a result:','Help you could use:'])],
-  r.s!=='done'&&['I finished it','Say that this is done',issue(r,'Finished',['Link to the result:','Anything others should know:'])],
+  r.s!=='done'&&['I finished it','Say that this is done',issue(r,'Finished',['Link to the result:','Name or group to credit on the page (optional):','Anything others should know:'])],
   ['Suggest fix','Suggest a change to this entry',issue(r,'Change to',['What should change:','Why:'])]
 ].filter(Boolean).map(([t,tip,u])=>`<a href="${esc(u)}" title="${tip}" target="_blank" rel="noopener">${t}</a>`).join('')}</p>`;
 
