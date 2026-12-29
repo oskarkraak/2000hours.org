@@ -27,9 +27,38 @@
     "done_when": "At least one chamber has voted for an international training pause."
   },
   {
+    "id": "2k-A267",
+    "parent": "2k-A2",
+    "title": "Introduce a bill that lets the US government order an AI system shut down",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "Reps. Ted Lieu and Nathaniel Moran",
+    "date": "July 2026",
+    "details": "Their AI Kill Switch Act comes from a Democrat and a Republican. Developers of the most powerful AI would have to be able to slow it down or shut it off, and the Homeland Security Secretary could order it. The bill lapses on January 3, 2027 if it has not passed.",
+    "leads_to": ["2k-A8"],
+    "links": [
+      { "text": "Announcement of the AI Kill Switch Act", "url": "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can" }
+    ]
+  },
+  {
+    "id": "2k-A268",
+    "parent": "2k-A2",
+    "title": "Introduce a bill that lets the US government halt dangerous AI work for a time",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "Sens. Jim Banks and Andy Kim",
+    "date": "December 2026",
+    "details": "Their Frontier Model Visibility Act comes from a Republican and a Democrat. The Commerce Department could order the largest developers of closed models to stop actions that threaten national security, for up to 30 days at a time. The bill lapses on January 3, 2027 if it has not passed.",
+    "leads_to": ["2k-A8", "2k-A11"],
+    "links": [
+      { "text": "Announcement of the Frontier Model Visibility Act", "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/" }
+    ]
+  },
+  {
     "id": "2k-A3",
     "parent": "2k-A2",
     "title": "Put a pause bill before the new Congress",
+    "checked": "2026-12-29",
     "why": "Bills lapse when a Congress ends. The next one begins on January 3, 2027.",
     "done_when": "A bill that pauses advanced AI training has been filed in both chambers."
   },
@@ -37,6 +66,7 @@
     "id": "2k-A4",
     "parent": "2k-A3",
     "title": "Introduce a first pause bill",
+    "checked": "2026-12-29",
     "status": "done",
     "who": "Sen. Bernie Sanders and Rep. Greg Casar",
     "date": "September 2026",
@@ -44,6 +74,7 @@
     "leads_to": ["2k-A6", "2k-A8", "2k-A11"],
     "links": [
       { "text": "Summary of the bill", "url": "https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf" },
+      { "text": "Text of H.R. 10538", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm" },
       { "text": "H.R. 10538 and its cosponsors", "url": "https://mybillboard.org/bill/hr-10538-119" }
     ]
   },
@@ -51,34 +82,42 @@
     "id": "2k-A5",
     "parent": "2k-A3",
     "title": "Ask both sponsors when they will file the AI pause bill again",
+    "checked": "2026-12-29",
     "status": "open",
+    "why": "Sen. Sanders is reported to plan to file it again in 2027. No date is known.",
     "done_when": "You know whether and when each sponsor will file the bill in the new Congress, or that the office won't say.",
     "rough_size": "Two calls.",
     "first_step": "Call the offices of Sen. Sanders and Rep. Casar and ask for the staffer who handles AI.",
     "suits": ["Anyone", "Policy people"],
     "links": [
+      { "text": "Sen. Sanders' Senate speech, December 2, 2026", "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/" },
       { "text": "Summary of the Sanders and Casar bill", "url": "https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act-Release-Summary.pdf" },
       { "text": "Phone numbers for Sen. Sanders' offices", "url": "https://www.sanders.senate.gov/contact/" },
-      { "text": "Phone numbers for Rep. Casar's offices", "url": "https://casar.house.gov/contact" }
+      { "text": "Phone numbers for Rep. Casar's offices", "url": "https://casar.house.gov/contact" },
+      { "text": "Axios on the plan to file it again, December 2, 2026", "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency" }
     ]
   },
   {
     "id": "2k-A6",
     "parent": "2k-A3",
-    "title": "Ask the 13 House cosponsors to sign again",
+    "title": "Ask the House cosponsors of the 2026 pause bill to sign again",
+    "checked": "2026-12-29",
     "status": "open",
+    "why": "The bill had 13 cosponsors. At least two of them, Reps. García and Velázquez, did not run for the House again.",
     "done_when": "You know which of the cosponsors still in office will sign again.",
-    "rough_size": "Up to 13 calls.",
+    "rough_size": "Up to 11 calls.",
     "first_step": "Open the cosponsor list and call the first office. Ask for the staffer who covers AI.",
     "suits": ["Anyone", "Policy people"],
     "links": [
-      { "text": "H.R. 10538 and its cosponsors", "url": "https://mybillboard.org/bill/hr-10538-119" }
+      { "text": "FastDemocracy's list of the 13 cosponsors", "url": "https://fastdemocracy.com/bill-search/us/119/bills/USB00108512/" },
+      { "text": "PBS list of members not running again, December 2025", "url": "https://www.pbs.org/newshour/politics/whos-retiring-from-congress-or-not-seeking-reelection-heres-a-guide" }
     ]
   },
   {
     "id": "2k-A7",
     "parent": "2k-A3",
     "title": "Find a first Republican cosponsor",
+    "checked": "2026-12-29",
     "why": "All 13 cosponsors of the 2026 bill were Democrats.",
     "done_when": "One Republican has agreed to cosponsor.",
     "links": [
@@ -89,12 +128,15 @@
     "id": "2k-A8",
     "parent": "2k-A7",
     "title": "List Republicans who have backed limits on AI",
+    "checked": "2026-12-29",
     "status": "open",
     "done_when": "You know whom to ask first, and which vote or quote to bring up with each.",
     "rough_size": "About ten names.",
-    "first_step": "Start with the Republican sponsors of the AI Whistleblower Protection Act.",
+    "first_step": "Start with Sen. Jim Banks and Rep. Nathaniel Moran. Each wrote a bill with a Democrat that lets the government stop some AI work. Then add the Republican sponsors of the AI Whistleblower Protection Act.",
     "suits": ["Policy people", "Researchers"],
     "links": [
+      { "text": "The bill by Reps. Lieu and Moran", "url": "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can" },
+      { "text": "The bill by Sens. Banks and Kim", "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/" },
       { "text": "National Whistleblower Center's page", "url": "https://www.whistleblowers.org/actions/aiwpa/" }
     ]
   },
@@ -112,6 +154,7 @@
     "id": "2k-A10",
     "parent": "2k-A3",
     "title": "Find a first Senate cosponsor",
+    "checked": "2026-12-29",
     "why": "The Senate version had no cosponsors as of December 21, 2026.",
     "done_when": "One senator besides Sanders has signed on.",
     "links": [
@@ -122,14 +165,16 @@
     "id": "2k-A11",
     "parent": "2k-A10",
     "title": "Find the senators most likely to sign",
+    "checked": "2026-12-29",
     "status": "open",
     "done_when": "You know whom to ask first, and which quote to bring up with each.",
     "rough_size": "About ten names.",
-    "first_step": "Start with Elizabeth Warren, who backed a pause in September 2026, then add senators who back AI whistleblower protection.",
+    "first_step": "Start with Elizabeth Warren, who backed a pause in September 2026, and Andy Kim, who co-wrote a bill that lets the government halt some AI work. Then add senators who back AI whistleblower protection.",
     "suits": ["Policy people", "Researchers"],
     "links": [
       { "text": "The Next Web on the Pro-Human AI Coalition", "url": "https://thenextweb.com/news/sanders-bannon-pro-human-assembly-ai-pause-warren" },
-      { "text": "National Whistleblower Center's page", "url": "https://www.whistleblowers.org/actions/aiwpa/" }
+      { "text": "National Whistleblower Center's page", "url": "https://www.whistleblowers.org/actions/aiwpa/" },
+      { "text": "The bill by Sens. Banks and Kim", "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/" }
     ]
   },
   {
@@ -888,40 +933,45 @@
     "id": "2k-A80",
     "parent": "2k-A61",
     "title": "Get the official channel going",
-    "why": "The US and China announced a dialogue on superintelligence in September 2026. A December report found no public record of a session since.",
+    "checked": "2026-12-29",
+    "why": "The US and China set up a dialogue on AI in September 2026 and held a first session. The next one was due by the end of November, but no report of one was found on December 29.",
     "done_when": "The two governments meet on a schedule, with a training pause on the agenda.",
     "links": [
       { "text": "SIPRI on the September summit", "url": "https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai" },
-      { "text": "Report on the stalled dialogue, December 13, 2026", "url": "https://fourweekmba.com/ai-us-china-ai-dialogue-stalls-13-days-past-deadline-before-g20/" }
+      { "text": "China's Commerce Ministry on the first session, in Chinese, as reposted by Tiger Brokers", "url": "https://www.itiger.com/news/1190420630" },
+      { "text": "Voice of America before the December summit (in Chinese)", "url": "https://www.voachinese.com/a/ahead-of-trump-xi-miami-summit-ai-and-chip-deadlock-unlikely-to-break-20261213/8233530.html" }
     ]
   },
   {
     "id": "2k-A81",
     "parent": "2k-A80",
-    "title": "Announce a US-China dialogue on superintelligence",
+    "title": "Start a US-China dialogue on AI",
+    "checked": "2026-12-29",
     "status": "done",
     "who": "The US and Chinese governments",
     "date": "September 2026",
-    "details": "The September 24 summit set a November 2026 deadline for a first session. A December report found no public record of one.",
+    "details": "Treasury Secretary Bessent and Vice Premier He Lifeng lead it. In September 2026 China's Commerce Ministry said that they had held a first session and would hold the next one by the end of November.",
     "leads_to": ["2k-A88"],
     "links": [
       { "text": "SIPRI on the September summit", "url": "https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai" },
-      { "text": "Report on the stalled dialogue, December 13, 2026", "url": "https://fourweekmba.com/ai-us-china-ai-dialogue-stalls-13-days-past-deadline-before-g20/" }
+      { "text": "China's Commerce Ministry on the first session, in Chinese, as reposted by Tiger Brokers", "url": "https://www.itiger.com/news/1190420630" }
     ]
   },
   {
     "id": "2k-A82",
     "parent": "2k-A80",
     "title": "Set up a channel for AI incidents",
+    "checked": "2026-12-29",
     "status": "ongoing",
     "who": "The US and Chinese governments",
     "date": "December 2026",
-    "details": "Agreed in September 2026. In October it was still undecided what it covers, when to use it and who runs it. A December report said there had been little progress.",
+    "details": "Agreed in September 2026. In November Quartz reported that it was still being built. On December 19 China said that it had been set up. No public text was found that says what it covers, when to use it or who runs it.",
     "how_to_help": "It is up to the governments, but the next goal here would help them.",
     "also_serves": ["2k-B130"],
     "links": [
       { "text": "VOA on the incident channel", "url": "https://www.voanews.com/a/us-china-plan-ai-incident-channel-as-fierce-competition-tests-room-for-cooperation/8208082.html" },
-      { "text": "Report on progress since September", "url": "https://shattered.io/trump-xi-ai-incident-channel-chips-off-table-30-billion-tariff-cut/" }
+      { "text": "Quartz on the channel, November 11, 2026", "url": "https://qz.com/us-china-superintelligence-risk-dialogue-trump-xi-talks-111126" },
+      { "text": "China's foreign ministry on the channel, December 19, 2026", "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202612/t20261219_12082985.html" }
     ]
   },
   {
@@ -994,10 +1044,10 @@
     "id": "2k-A88",
     "parent": "2k-A80",
     "title": "Get a training pause onto the dialogue's agenda",
+    "checked": "2026-12-29",
     "status": "waiting",
     "done_when": "Officials on each side have been asked to put it on the agenda, and any reply is on record. Repeat until an official summary of a session mentions it.",
     "waiting_on": ["2k-A87"],
-    "waiting_on_other": "The dialogue holding a session",
     "suits": ["Policy people"]
   },
   {
@@ -1066,23 +1116,39 @@
     "id": "2k-A95",
     "parent": "2k-A94",
     "title": "Get the UK to lead on a treaty",
-    "why": "The UK holds the G20 presidency in 2027, which lets it shape the agenda.",
+    "checked": "2026-12-29",
+    "why": "The UK holds the G20 presidency in 2027. The prime minister wants leaders to agree on a pact on AI safety there, the Manchester Compact. None of the four guardrails he proposed for it is a pause.",
     "done_when": "The UK has formally proposed talks on a training pause.",
     "links": [
-      { "text": "The Next Web on the bill and the letter", "url": "https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill" }
+      { "text": "The four guardrails, November 30, 2026", "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai" }
     ]
   },
   {
     "id": "2k-A96",
     "parent": "2k-A95",
     "title": "Introduce a UK bill to ban superintelligence",
+    "checked": "2026-12-29",
     "status": "done",
     "who": "Alex Sobel MP",
     "date": "September 2026",
-    "details": "The government said it was not the right approach.",
+    "details": "It would ban the development of superintelligence in the UK and have large providers of AI computing power watched. It sets no limit on the size of training runs. The government said it was not the right approach.",
     "leads_to": ["2k-A99"],
     "links": [
+      { "text": "Text of the bill", "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0142/260142.html" },
       { "text": "The Next Web on the bill and the letter", "url": "https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill" }
+    ]
+  },
+  {
+    "id": "2k-A269",
+    "parent": "2k-A95",
+    "title": "Introduce a UK bill on working with other countries on superintelligence",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "Alex Sobel MP",
+    "date": "December 2026",
+    "details": "He presented it on December 15. Its text is not out yet.",
+    "links": [
+      { "text": "The bill's page on the UK Parliament site", "url": "https://bills.parliament.uk/bills/4347" }
     ]
   },
   {
@@ -1114,15 +1180,16 @@
   {
     "id": "2k-A99",
     "parent": "2k-A95",
-    "title": "Find out where the UK bill stands",
+    "title": "Find out where the two UK bills on superintelligence stand",
+    "checked": "2026-12-29",
     "status": "open",
-    "done_when": "Anyone can see what stage the bill has reached, what comes next and when.",
+    "done_when": "Anyone can see what stage each bill has reached, what comes next and when.",
     "rough_size": "One short, dated note.",
-    "first_step": "Look up the Artificial Superintelligence Bill on bills.parliament.uk. Second reading has moved to February 5, 2027.",
+    "first_step": "Look up both bills on bills.parliament.uk. Their second reading is planned for February 5, 2027.",
     "suits": ["Anyone"],
     "links": [
-      { "text": "Stages and dates of the Artificial Superintelligence Bill", "url": "https://bills.parliament.uk/bills/4288/stages" },
-      { "text": "The bill's page on the UK Parliament site", "url": "https://bills.parliament.uk/bills/4288" }
+      { "text": "Stages of the bill to ban superintelligence", "url": "https://bills.parliament.uk/bills/4288/stages" },
+      { "text": "Stages of the bill on international coordination", "url": "https://bills.parliament.uk/bills/4347/stages" }
     ]
   },
   {
@@ -1130,6 +1197,7 @@
     "parent": "2k-A95",
     "title": "Ask your UK MP to press ministers for an AI pause treaty at the G20",
     "status": "open",
+    "why": "The UK will announce its priorities for the G20 early in 2027.",
     "done_when": "You know whether your MP will do it, or that the office won't say.",
     "rough_size": "One letter.",
     "first_step": "Write four sentences: who you are, what you want, why now, and a question that needs an answer.",
@@ -1143,8 +1211,26 @@
     "id": "2k-A101",
     "parent": "2k-A95",
     "title": "Win over the government",
-    "why": "Ministers said the bill was not the right approach, and only ministers can propose talks.",
-    "done_when": "The prime minister has said the UK will raise a training pause at the G20."
+    "checked": "2026-12-29",
+    "why": "Only ministers can propose talks. When an MP asked about a treaty to pause superintelligent AI on December 15, 2026, the minister did not answer that part.",
+    "done_when": "The prime minister has said the UK will raise a training pause at the G20.",
+    "links": [
+      { "text": "What was said in Parliament on December 15, 2026", "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/artificial-intelligence" }
+    ]
+  },
+  {
+    "id": "2k-A270",
+    "parent": "2k-A101",
+    "title": "Suggest that the G20 agree on when to delay frontier AI",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "London School of Economics",
+    "date": "December 2026",
+    "details": "Its brief for the UK's G20 year names this as a more ambitious outcome: governments agree to delay frontier AI once it reaches certain points that they set in advance.",
+    "leads_to": ["2k-A103"],
+    "links": [
+      { "text": "AI priorities in the G20 context", "url": "https://www.lse.ac.uk/asset-library/dsi/lse-g20-ai-policy-brief-21.12.26.pdf" }
+    ]
   },
   {
     "id": "2k-A102",
@@ -1153,9 +1239,10 @@
     "status": "open",
     "done_when": "Each reason ministers gave in public has an answer that someone in government would take seriously.",
     "rough_size": "One page.",
-    "first_step": "Search Hansard, the record of Parliament, for what ministers have said about superintelligence and a pause. List each reason they gave.",
+    "first_step": "Start with the government's statement on AI of December 15, 2026 in Hansard, the record of Parliament. Then search it for other debates on superintelligence. List each reason that ministers gave.",
     "suits": ["Researchers", "Policy people"],
     "links": [
+      { "text": "The statement of December 15, 2026 and the questions to it", "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/artificial-intelligence" },
       { "text": "The Next Web on the bill and the letter", "url": "https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill" }
     ]
   },
@@ -1164,14 +1251,17 @@
     "parent": "2k-A101",
     "title": "Draft a G20 paragraph on a training pause",
     "status": "open",
+    "why": "The UK wants the G20 to agree on a pact on AI safety, the Manchester Compact, in November 2027. None of its four guardrails is a pause.",
     "done_when": "It reads like a past G20 declaration, so an official could propose it as it is.",
     "rough_size": "One paragraph.",
-    "first_step": "Read what the last three G20 declarations say about AI.",
+    "first_step": "Read what the last three G20 declarations say about AI, and the four guardrails that the UK has proposed.",
     "suits": ["Policy people", "Writers"],
     "links": [
+      { "text": "The four guardrails, November 30, 2026", "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai" },
       { "text": "G20 declaration, December 2026", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/doral-declaration/" },
       { "text": "G20 declaration, South Africa 2025", "url": "https://g20.utoronto.ca/2025/251122-declaration.html" },
-      { "text": "G20 declaration, Rio de Janeiro 2024", "url": "https://www.bu.edu/gdp/files/2024/12/g20-rio-de-janeiro-leaders-declaration-final.pdf" }
+      { "text": "G20 declaration, Rio de Janeiro 2024", "url": "https://www.bu.edu/gdp/files/2024/12/g20-rio-de-janeiro-leaders-declaration-final.pdf" },
+      { "text": "Advice for the UK's G20 year by the London School of Economics", "url": "https://www.lse.ac.uk/asset-library/dsi/lse-g20-ai-policy-brief-21.12.26.pdf" }
     ]
   },
   {
@@ -1455,6 +1545,20 @@
     ]
   },
   {
+    "id": "2k-A271",
+    "parent": "2k-A126",
+    "title": "Call for AI commitments that can be checked, including pauses",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "Italy's prime minister, Giorgia Meloni",
+    "date": "December 2026",
+    "details": "She proposed that the G20 start work on commitments between governments and AI developers that can be checked, with pauses where needed in areas where people could lose control. She did not call for a pause on all training.",
+    "leads_to": ["2k-A134"],
+    "links": [
+      { "text": "Her speech, on the Italian government's site (in Italian)", "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-lintervento-del-presidente-meloni-alla-seconda-sessione-plenaria/33300" }
+    ]
+  },
+  {
     "id": "2k-A130",
     "parent": "2k-A126",
     "title": "Bring the first governments together",
@@ -1511,7 +1615,7 @@
     "parent": "2k-A130",
     "title": "Get one government to send the invitation",
     "status": "waiting",
-    "why": "Norway and Finland started the 2026 joint call for control of frontier AI, so they are natural ones to ask first.",
+    "why": "Norway and Finland started the 2026 joint call for control of frontier AI. Italy called for AI commitments with pauses at the G20 in December 2026. They are natural ones to ask first.",
     "done_when": "One foreign ministry has agreed to send it under its own name.",
     "waiting_on": ["2k-A131", "2k-A132"],
     "suits": ["Policy people"]
@@ -1572,11 +1676,12 @@
     "status": "open",
     "done_when": "A group can see what is coming up and how long it has to send something in.",
     "rough_size": "One page, updated every month.",
-    "first_step": "Enter the Geneva AI Summit on June 21 and 22, 2027, then look up the UN dialogue and the G20.",
+    "first_step": "Enter the Geneva AI Summit on June 21 and 22, 2027 and the G20 summit in Manchester on November 27 and 28, 2027. Then look up the UN dialogue.",
     "suits": ["Anyone"],
     "also_serves": ["2k-D39"],
     "links": [
-      { "text": "Geneva AI Summit", "url": "https://genevaaisummit.swiss/" }
+      { "text": "Geneva AI Summit", "url": "https://genevaaisummit.swiss/" },
+      { "text": "The G20 summit in Manchester", "url": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit" }
     ]
   },
   {
@@ -4837,22 +4942,36 @@
     "id": "2k-C13",
     "parent": "2k-C1",
     "title": "Track each new chip",
+    "checked": "2026-12-29",
     "why": "A chip that can be located after it is sold is harder to hide.",
     "done_when": "A chip's location can be checked at any time after it is sold."
   },
   {
     "id": "2k-C14",
     "parent": "2k-C13",
-    "title": "Require location checks on exported US chips",
+    "title": "Require checks on AI chips that the US exports",
+    "checked": "2026-12-29",
     "status": "ongoing",
-    "who": "US Congress, in the defense bill for fiscal 2027",
+    "who": "US Congress",
     "date": "December 2026",
-    "details": "Reports describe a ping test that shows where a chip is. This map could not confirm that the bill had been signed. CSIS expected it to become law by early 2027.",
-    "how_to_help": "Check Congress.gov for its status before acting on this one.",
+    "details": "Congress passed the Chip Security Act on December 21, 2026, as part of S. 6088. President Trump said he would let it become law without signing it. The Commerce Department then has a year to require a way to check on exported data center chips. A location ping is one of the ways that the law lists.",
+    "leads_to": ["2k-C221"],
     "links": [
-      { "text": "Report on the ping test", "url": "https://www.vlsi.kr/en/chip-security-act-ping-test-flash-en/" },
-      { "text": "CSIS, December 18, 2026", "url": "https://www.csis.org/analysis/strategic-compute-controls-can-coexist-us-china-ai-cooperation" }
+      { "text": "Text of the bill. The Chip Security Act is section 4", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088cps/html/BILLS-119s6088cps.htm" },
+      { "text": "ABC News on the president's decision, December 2026", "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507" }
     ]
+  },
+  {
+    "id": "2k-C221",
+    "parent": "2k-C13",
+    "title": "Ask for location checks in the new US rules for exported AI chips",
+    "checked": "2026-12-29",
+    "status": "waiting",
+    "why": "The Chip Security Act makes the Commerce Department choose how to check on exported AI chips. A location check is only one of its options.",
+    "done_when": "The department has a public comment that shows how location checks can work and what they cost, and its final rule answers it.",
+    "rough_size": "About five pages.",
+    "waiting_on_other": "The Commerce Department proposing the rules, due within 270 days after the law starts",
+    "suits": ["Policy people", "Engineers"]
   },
   {
     "id": "2k-C15",
@@ -4883,6 +5002,7 @@
     "id": "2k-C17",
     "parent": "2k-C13",
     "title": "Check where a chip is while it is in use",
+    "checked": "2026-12-29",
     "why": "A test on a rented server is a start. The check has to work on any chip and be hard to fool.",
     "done_when": "Someone who does not own a chip can confirm which country it is in."
   },
@@ -4890,11 +5010,13 @@
     "id": "2k-C18",
     "parent": "2k-C17",
     "title": "Show which country a chip is in",
+    "checked": "2026-12-29",
     "status": "ongoing",
     "who": "Nvidia",
-    "date": "December 2025",
-    "details": "Optional software that data center owners can install. It judges location from the delay in reaching Nvidia's servers.",
+    "date": "November 2026",
+    "details": "Software that data center owners run on their servers. It judges location from the delay in reaching Nvidia's servers. In November 2026 Nvidia said that rental clouds outside the US will have to run it, but gave no start date.",
     "links": [
+      { "text": "Nvidia's announcement, November 30, 2026", "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" },
       { "text": "Tom's Hardware on Nvidia's software", "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-details-new-software-that-enables-location-tracking-for-ai-gpus-opt-in-remote-data-center-gpu-fleet-management-includes-power-usage-and-thermal-monitoring" }
     ]
   },
@@ -4902,6 +5024,7 @@
     "id": "2k-C19",
     "parent": "2k-C17",
     "title": "Test how well a server's location can be checked from afar",
+    "checked": "2026-12-29",
     "status": "open",
     "done_when": "Someone else can repeat the test and get about the same error.",
     "rough_size": "For example, rented servers in about three cities.",
@@ -4929,6 +5052,7 @@
     "id": "2k-C21",
     "parent": "2k-C17",
     "title": "Make the location check work without trusting the chip maker",
+    "checked": "2026-12-29",
     "status": "waiting",
     "done_when": "Engineers from two rival countries agree that it works without trusting the other side or the chip maker.",
     "rough_size": "One design, and a test version on rented servers.",
@@ -4946,6 +5070,19 @@
     "done_when": "Servers in both have located the same chip, and their answers match. If not, find out why, fix the check and repeat.",
     "waiting_on": ["2k-C21"],
     "suits": ["Engineers"]
+  },
+  {
+    "id": "2k-C220",
+    "parent": "2k-C17",
+    "title": "Tie the work a server does to measurements of where it is",
+    "checked": "2026-12-29",
+    "status": "done",
+    "who": "Eduardo Brito and Noa Zilberman, preprint",
+    "date": "December 2026",
+    "details": "In a lab, radios on and around a server showed that it was inside a set 8-meter cube while it ran a small AI model. It has not been tried in a working data center.",
+    "links": [
+      { "text": "Witnessing AI Execution", "url": "https://arxiv.org/html/2612.33292" }
+    ]
   },
   {
     "id": "2k-C23",
