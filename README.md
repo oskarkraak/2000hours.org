@@ -5,6 +5,7 @@ A site on making an AI pause happen and making it work.
 - `index.html`: the homepage
 - `tree.html`: the goal tree, a map of the work that needs doing
 - `goals.json`: the goals themselves
+- `build.mjs`: writes the goals into the tree page and makes a page for each goal when the site is published
 
 To suggest a change, [open an issue](https://github.com/oskarkraak/2000hours.org/issues/new) or edit `goals.json` and open a pull request. Never change or reuse a goal's `id`. To move a goal, change its `parent`.
 

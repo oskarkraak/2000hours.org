@@ -66,7 +66,7 @@ header p{margin-top:14px;font-size:17px;max-width:34em}
 
 <style>
 .tools{padding-block:14px 6px}
-.stat{display:grid;grid-template-columns:repeat(5,1fr);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden}
+.stat{min-height:65px;display:grid;grid-template-columns:repeat(5,1fr);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden}
 .stat button{background:none;border:0;border-left:1.5px solid var(--ink);padding:9px 4px 8px;min-height:62px;cursor:pointer;text-align:center;line-height:1.15;font-size:14px}
 .stat button:first-child{border-left:0}
 .stat b{display:block;font-weight:800;font-size:clamp(20px,5.4vw,27px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -80,6 +80,7 @@ header p{margin-top:14px;font-size:17px;max-width:34em}
 .lab{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(min-width:700px){.find{grid-template-columns:2fr 1fr}}
 </style>
+<noscript><style>.tools,#copy,#copied{display:none}</style></noscript>
 <section class="tools wrap" aria-label="Filter the goals">
   <div class="stat" id="stat" role="group" aria-label="Status"></div>
   <div class="find">
@@ -145,11 +146,12 @@ details[open]>summary .cps{display:inline-flex;vertical-align:middle;margin:-6px
 .hit>summary .t{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:var(--c)}
 [hidden],.slim .big{display:none!important}
 .none{padding:22px 0;font-weight:600}
+.warn{border:2px solid var(--red);border-radius:12px;padding:12px 14px;margin:12px 0;font-weight:600}
 @media(min-width:700px){.card dl>div{display:grid;grid-template-columns:128px 1fr;gap:0 12px;margin-top:7px}.card>dl>div:first-child{margin-top:0}.card dt{margin-top:1px}.kids{--p:24px}}
 @media(max-width:600px){.kids{--m:2px;--w:3px;--p:17px}.line>details>.kids{--m:11px;--w:7px;--p:21px}.dot{--h:1.5px}.l2>summary>.dot{--h:3.5px}}
 </style>
 <p class="lab" id="copysay" role="status"></p>
-<main class="wrap" id="tree"><noscript>This page needs JavaScript to show the goals.</noscript></main>
+<main class="wrap" id="tree"><p class="none" hidden>No goal matches. Try fewer filters.</p></main>
 
 <style>
 footer{background:var(--ink);color:var(--bg);padding-block:26px 34px}
@@ -197,88 +199,40 @@ footer .link{color:inherit;border:1.5px solid currentColor;border-radius:10px;pa
 </footer>
 
 
-<script>
-{
+<script type="module">
 const $=i=>document.getElementById(i),tree=$('tree');
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pow=s=>esc(s).replace(/10\^(\d+)/g,'10<sup>$1</sup>');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ORDER=['open','ongoing','done','waiting'],NAME={open:'Open',ongoing:'Ongoing',done:'Done',waiting:'Waiting'};
 const HINT={'':'Tap a goal to open it.',open:'Someone could start on any of these tomorrow.',ongoing:'Someone is already on these. Joining in may be the quickest way to start.',done:'Reached. Each one links to the result.',waiting:'Small enough, but something else has to come first.'};
-let all=[],by={},ch={},alias={},state={s:'',fit:'',q:''},wide=false;
+const short=k=>'https://2000hours.org/'+k;
+const cps=r=>`<span class="cps"><button type="button" class="cp" data-copy="${short(r.k)}" title="Copy link" aria-label="Copy link to ${r.n}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.8 9.2a2.7 2.7 0 0 0 3.9 0l2.4-2.4a2.7 2.7 0 0 0-3.9-3.9l-.9.9M9.2 6.8a2.7 2.7 0 0 0-3.9 0L2.9 9.2a2.7 2.7 0 0 0 3.9 3.9l.9-.9"/></svg></button><button type="button" class="cp" data-copy="[${r.n}](${short(r.k)})" title="Copy as Markdown" aria-label="Copy Markdown link to ${r.n}">MD</button></span>`;
+let all=[],by={},state={s:'',fit:'',q:''},wide=false;
 
-const link=k=>{const r=by[k];return `<a href="#${r.k}">${r.n} ${pow(r.t)}</a>`};
-const list=a=>a.length>1?`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:a[0];
-const row=(l,v)=>v?`<div><dt>${l}</dt><dd>${v}</dd></div>`:'';
-const srcs=r=>(r.links||[]).map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>`);
-const words=c=>ORDER.filter(s=>c[s]).map(s=>`${c[s]} ${s}`).join(', ');
-
-// Each goal has a short link, such as 2000hours.org/2k-C118. The file _redirects sends it here.
-const url=k=>'https://2000hours.org/'+k;
-const cps=r=>`<span class="cps"><button type="button" class="cp" data-copy="${url(r.k)}" title="Copy link" aria-label="Copy link to ${r.n}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.8 9.2a2.7 2.7 0 0 0 3.9 0l2.4-2.4a2.7 2.7 0 0 0-3.9-3.9l-.9.9M9.2 6.8a2.7 2.7 0 0 0-3.9 0L2.9 9.2a2.7 2.7 0 0 0 3.9 3.9l.9-.9"/></svg></button><button type="button" class="cp" data-copy="[${r.n}](${url(r.k)})" title="Copy as Markdown" aria-label="Copy Markdown link to ${r.n}">MD</button></span>`;
-
-// The small links under a task. They open a GitHub issue with the goal filled in.
-const issue=(r,title,ask)=>`https://github.com/oskarkraak/2000hours.org/issues/new?title=${encodeURIComponent(`${title} ${r.n}: ${r.t}`)}&body=${encodeURIComponent(`Goal: ${url(r.k)}\n\n${ask.map(x=>x+'\n\n').join('')}`)}`;
-const acts=r=>`<p class="acts">${[
-  r.s==='open'&&["I'm on it",'Say that you are working on this',issue(r,'Working on',['What you have done so far:','When you expect a result:','Help you could use:'])],
-  r.s!=='done'&&['I finished it','Say that this is done',issue(r,'Finished',['Link to the result:','Name or group to credit on the page (optional):','Anything others should know:'])],
-  ['Suggest fix','Suggest a change to this entry',issue(r,'Change to',['What should change:','Why:'])]
-].filter(Boolean).map(([t,tip,u])=>`<a href="${esc(u)}" title="${tip}" target="_blank" rel="noopener">${t}</a>`).join('')}</p>`;
-
-const card=r=>`<div class="card"><dl>${
-  row('Who',r.who&&esc(r.who)+(r.asof?`. ${/^\d|^[A-Z][a-z]+ \d/.test(r.asof)?(r.s==='ongoing'?'Last seen ':'')+esc(r.asof):esc(r.asof)}`:''))+
-  row(r.s==='done'||r.s==='ongoing'?'Details':'Why',r.note&&pow(r.note))+
-  row('Can you help?',r.help&&pow(r.help))+
-  row('Done when',r.fin&&pow(r.fin))+
-  row('Rough size (a guess)',r.size&&pow(r.size))+
-  row('First step',r.first&&pow(r.first))+
-  row('Waiting on',r.s==='waiting'&&list([...(r.on||[]).map(link),...(r.ontext?[esc(r.ontext)]:[])]))+
-  row('Suits',r.fit&&esc(r.fit.join(', ')))+
-  row('Leads to',r.nxt&&list(r.nxt.map(link)))+
-  row(r.s==='done'?'Result':'Links',r.links&&list(srcs(r)))
-}</dl>${acts(r)}</div>`;
-
-const subline=r=>{
-  if(!r.s)return words(r.c);
-  const x=r.s==='open'?`Suits ${esc(r.fit.join(', ').replace(/^./,c=>c.toLowerCase()).replace(/, (.)/g,(m,c)=>', '+c.toLowerCase()))}`:r.s==='waiting'?(r.on?.length?'On '+r.on.map(k=>by[k].n).join(' and '):'On '+esc(r.ontext.replace(/^./,c=>c.toLowerCase()))):esc(r.who);
-  return `<span class="st">${NAME[r.s]}</span> · ${x}`};
-
-const node=r=>{
-  const kids=ch[r.k];
-  if(!kids)return `<li id="${r.k}"><details class="goal"><summary><i class="dot ${r.s}"></i><span class="t">${pow(r.t)}</span><span class="sub">${r.n}${cps(r)} · ${subline(r)}</span></summary>${card(r)}</details></li>`;
-  return `<li id="${r.k}"><details class="goal up${r.d===2?' l2':''}"><summary><i class="dot"></i><span class="t">${pow(r.t)}</span><span class="sub">${r.n}${cps(r)} · ${words(r.c)}</span></summary><div class="big">${big(r)}</div>${under(r)}</details></li>`};
-const big=r=>`<p>${pow(r.why)}</p><p><span class="small">Done when:</span> ${pow(r.fin)}</p>${r.links?`<p class="small">${srcs(r).join(' · ')}</p>`:''}`;
-const under=r=>`<ul class="kids">${ch[r.k].map(node).join('')}${(alias[r.k]||[]).map(x=>`<li class="also" data-also="${x.k}"><i class="dot"></i><a href="#${x.k}">${pow(x.t)}</a><span class="sub">Also serves this goal. Counted under ${x.n}.</span></li>`).join('')}</ul>`;
-
-// goals.json is the only place to edit the goals. Here each one gets the short names used in this script.
-// An ID never changes. Its letter is the track the goal started on, and "parent" says where it is now.
-const read=g=>({n:g.id,k:g.id,p:g.parent,
-  t:g.title,s:g.status,why:g.status?undefined:g.why,note:g.details||(g.status?g.why:undefined),who:g.who,asof:g.date,help:g.how_to_help,fin:g.done_when,size:g.rough_size,first:g.first_step,
-  on:g.waiting_on,ontext:g.waiting_on_other,fit:g.suits,nxt:g.leads_to,also:g.also_serves,links:g.links?.map(l=>[l.text,l.url])});
-const LINE={'2k-A':'happen','2k-B':'design','2k-C':'work','2k-D':'grow'};
-
-function start(rows){
-  all=rows;rows.forEach(r=>{by[r.k]=r;if(r.p)(ch[r.p]??=[]).push(r)});
-  const depth=(r,d)=>{r.d=d;(ch[r.k]||[]).forEach(x=>depth(x,d+1))};depth(rows[0],0);
-  const count=r=>r.c=ch[r.k]?ch[r.k].reduce((a,x)=>{const c=count(x);for(const s in c)a[s]=(a[s]||0)+c[s];return a},{}):{[r.s]:1};
-  count(rows[0]);
-  rows.forEach(r=>(r.also||[]).forEach(p=>(alias[p]??=[]).push(r)));
-  rows.forEach(r=>{const up=[];for(let x=r;x;x=by[x.p])up.push(x.t);r.hay=(up.join(' ')+' '+[r.n,r.who,r.note,r.fin,r.size,r.first,r.help].join(' ')).toLowerCase()});
-  tree.innerHTML=ch[rows[0].k].map(r=>`<section class="line ${LINE[r.k]}" id="${r.k}"><details open><summary><h2>${pow(r.t)}</h2><span class="sub">${r.n}${cps(r)} · ${words(r.c)}</span></summary><div class="big">${big(r)}</div>${under(r)}</details></section>`).join('')+'<p class="none" hidden>No goal matches. Try fewer filters.</p>';
-  const c=rows[0].c,n=ORDER.reduce((a,s)=>a+(c[s]||0),0);
-  $('stat').innerHTML=[['',n,'All'],...ORDER.map(s=>[s,c[s]||0,NAME[s]])].map(([s,x,l])=>`<button type="button" data-s="${s}" aria-pressed="${s===''}"><b>${x}</b>${l}</button>`).join('');
-  const fits=[...new Set(rows.flatMap(r=>r.fit||[]))].sort((a,b)=>(b==='Anyone')-(a==='Anyone')||a.localeCompare(b));
+// The goals are on the page already if the site was built. This reads them from there and adds the buttons.
+function start(acts){
+  const skip=/^(Suits|Waiting on|Leads to|Links|Result)$/;
+  all=[...tree.querySelectorAll('[id^="2k-"]')].map(e=>{
+    const p=by[e.parentElement.closest('[id^="2k-"]')?.id],sum=e.querySelector('summary'),t=sum.querySelector('.t,h2').textContent;
+    const r=by[e.id]={k:e.id,n:e.id,e,p,t,s:e.dataset.s,fit:e.dataset.fit?e.dataset.fit.split(','):[],d:p?p.d+1:1,up:(p?p.up:document.querySelector('h1').textContent)+' '+t};
+    if(r.s)r.hay=[r.up,r.k,...[...e.querySelectorAll('.card dl>div')].filter(x=>!skip.test(x.firstChild.textContent)).map(x=>x.lastChild.textContent)].join(' ').toLowerCase();
+    sum.querySelector('.sub').firstChild.replaceWith(r.k,document.createRange().createContextualFragment(cps(r)),sum.querySelector('.sub').firstChild.textContent.slice(r.k.length));
+    if(r.s)e.querySelector('.card').insertAdjacentHTML('beforeend',acts(r));
+    return r});
+  const n=s=>all.filter(r=>r.s&&(!s||r.s===s)).length;
+  $('stat').innerHTML=['',...ORDER].map(s=>`<button type="button" data-s="${s}" aria-pressed="${s===''}"><b>${n(s)}</b>${NAME[s]||'All'}</button>`).join('');
+  const fits=[...new Set(all.flatMap(r=>r.fit))].sort((a,b)=>(b==='Anyone')-(a==='Anyone')||a.localeCompare(b));
   $('fit').insertAdjacentHTML('beforeend',fits.map(f=>`<option value="${esc(f)}">${f==='Anyone'?'Suits anyone':'Suits '+esc(f.toLowerCase())}</option>`).join(''));
   $('fit').options[0].textContent='Any skills';
   apply();go();
 }
 
 function apply(){
-  const on=state.s||state.fit||state.q,q=state.q.toLowerCase().trim().split(/\s+/).filter(Boolean),show=new Set;
+  const on=state.s||state.fit||state.q,q=state.q.toLowerCase().replace(/\^/g,'').trim().split(/\s+/).filter(Boolean),show=new Set;
   let n=0;
   all.forEach(r=>{if(!r.s)return;
-    if((state.s&&r.s!==state.s)||(state.fit&&!(r.fit||[]).includes(state.fit))||!q.every(w=>r.hay.includes(w)))return;
-    n++;for(let x=r;x;x=by[x.p])show.add(x.k)});
-  all.forEach(r=>{if(!r.p)return;const e=$(r.k);e.hidden=!show.has(r.k);const d=e.querySelector('details');
+    if((state.s&&r.s!==state.s)||(state.fit&&!r.fit.includes(state.fit))||!q.every(w=>r.hay.includes(w)))return;
+    n++;for(let x=r;x;x=x.p)show.add(x)});
+  all.forEach(r=>{r.e.hidden=!show.has(r);const d=r.e.querySelector('details');
     if(on)d.open=!r.s;else d.open=wide?!r.s:r.d===1});
   tree.querySelectorAll('.also').forEach(e=>e.hidden=!!on);
   tree.querySelector('.none').hidden=n>0;tree.classList.toggle('slim',!!on);
@@ -288,12 +242,12 @@ function apply(){
 }
 function go(){
   const h=location.hash.slice(1),k=by[h]?h:'2k-'+h.replace(/^2k-/i,'').toUpperCase(),r=by[k];  // #c118 works too
-  if(!r||!r.p)return;
-  if($(k).hidden){state={s:'',fit:'',q:''};$('q').value='';$('fit').value='';apply()}
-  for(let x=r;x&&x.p;x=by[x.p])$(x.k).querySelector('details').open=true;
+  if(!r)return;
+  if(r.e.hidden){state={s:'',fit:'',q:''};$('q').value='';$('fit').value='';apply()}
+  for(let x=r;x;x=x.p)x.e.querySelector('details').open=true;
   tree.querySelectorAll('.hit').forEach(e=>e.classList.remove('hit'));
-  if(r.d>1)$(k).querySelector('details').classList.add('hit');
-  $(k).scrollIntoView({block:'start'});
+  if(r.d>1)r.e.querySelector('details').classList.add('hit');
+  r.e.scrollIntoView({block:'start'});
 }
 $('stat').addEventListener('click',e=>{const b=e.target.closest('button');if(b){state.s=state.s===b.dataset.s?'':b.dataset.s;apply()}});
 $('fit').addEventListener('change',e=>{state.fit=e.target.value;apply()});
@@ -306,10 +260,22 @@ tree.addEventListener('click',e=>{const b=e.target.closest('.cp');if(!b)return;e
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();go()}});
 $('copy').addEventListener('click',()=>{
   const cell=s=>String(s??'').replace(/[\t\n]/g,' '),head=['ID','Goal','Part of','Status','Why or details','Done when','Rough size (a guess)','First step','Suits','Who','Last seen','Can you help','Waiting on','Also serves','Links'];
-  const t=[head,...all.map(r=>[r.n,r.t,r.p?by[r.p].t:'',r.s?NAME[r.s]:words(r.c),r.why||r.note,r.fin,r.size,r.first,(r.fit||[]).join(', '),r.who,r.asof,r.help,[...(r.on||[]).map(k=>by[k].t),r.ontext].filter(Boolean).join('; '),(r.also||[]).map(k=>by[k].t).join('; '),(r.links||[]).map(l=>l[1]).join(' ')])].map(r=>r.map(cell).join('\t')).join('\n');
-  navigator.clipboard.writeText(t).then(()=>$('copied').textContent=`Copied ${all.length} goals. Paste them into Sheets or Excel.`,()=>$('copied').textContent='Copying was blocked here. Open the page in a browser and try again.')});
-fetch('goals.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(g=>start(g.map(read))).catch(e=>{console.error(e);$('say').textContent='The goals could not be loaded. Please reload the page.'});
-}
+  const text=fetch('goals.json').then(r=>r.json()).then(g=>{
+    const T={};g.forEach(x=>T[x.id]=x.title);const names=a=>(a||[]).map(k=>T[k]).join('; ');
+    const sum=k=>{const c={},pre=by[k]?by[k].e:tree;all.forEach(r=>{if(r.s&&pre.contains(r.e))c[r.s]=(c[r.s]||0)+1});return ORDER.filter(s=>c[s]).map(s=>`${c[s]} ${s}`).join(', ')};
+    const s=[head,...g.map(x=>[x.id,x.title,T[x.parent],x.status?NAME[x.status]:sum(x.id),x.details||x.why,x.done_when,x.rough_size,x.first_step,(x.suits||[]).join(', '),x.who,x.date,x.how_to_help,[names(x.waiting_on),x.waiting_on_other].filter(Boolean).join('; '),names(x.also_serves),(x.links||[]).map(l=>l.url).join(' ')])].map(r=>r.map(cell).join('\t')).join('\n');
+    return new Blob([s],{type:'text/plain'})});
+  // Safari only allows copying right after a click, so it gets the promise and not the finished text.
+  navigator.clipboard.write([new ClipboardItem({'text/plain':text})]).then(()=>$('copied').textContent=`Copied ${all.length+1} goals. Paste them into Sheets or Excel.`,()=>$('copied').textContent='Copying was blocked here. Open the page in a browser and try again.')});
+
+const warn=x=>tree.insertAdjacentHTML('beforebegin',`<div class="wrap"><p class="warn">${x.map(esc).join('<br>')}</p></div>`);
+const {acts,load}=await import('./goals.js');
+if(!tree.querySelector('section'))try{
+  const r=await fetch('goals.json');if(!r.ok)throw r.status;
+  const g=load(await r.json());tree.insertAdjacentHTML('afterbegin',g.tree(g.root));
+  if(g.problems.length&&!document.querySelector('.warn'))warn(['There are mistakes in goals.json.',...g.problems]);
+}catch(e){console.error(e);$('say').textContent='The goals could not be loaded. Please reload the page.'}
+if(tree.querySelector('section'))start(acts);
 </script>
 </body>
 </html>
