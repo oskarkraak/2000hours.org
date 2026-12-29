@@ -9,4 +9,6 @@ A site on making an AI pause happen and making it work.
 
 To suggest a change, [open an issue](https://github.com/oskarkraak/2000hours.org/issues/new) or edit `goals.json` and open a pull request. Never change or reuse a goal's `id`. To move a goal, change its `parent`.
 
+To help keep the map up to date, just point your AI agent at [AGENTS.md](AGENTS.md). It tells the agent how to check goals for new developments and update them. Then open a pull request with the changes.
+
 To run it locally: `python3 -m http.server`, then open http://localhost:8000/tree.html.

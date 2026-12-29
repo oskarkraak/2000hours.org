@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 
 const out='dist',SITE='https://2000hours.org';
-const LEAVE_OUT=['.git','.gitignore','.wrangler','dist','node_modules','README.md','build.mjs','wrangler.jsonc'];
+const LEAVE_OUT=['.git','.gitignore','.wrangler','dist','node_modules','README.md','AGENTS.md','notes','notes.mjs','build.mjs','wrangler.jsonc'];
 fs.rmSync(out,{recursive:true,force:true});
 fs.mkdirSync(out);
 for(const f of fs.readdirSync('.'))if(!LEAVE_OUT.includes(f))fs.cpSync(f,`${out}/${f}`,{recursive:true});
