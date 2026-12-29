@@ -1,14 +1,13 @@
-// Writes the goals into tree.html and makes a page for each goal, such as /2k-C118.
-//   node build.mjs      puts the finished site in dist/, to look at on your own computer
-//   node build.mjs .    changes the files right here, which is what Cloudflare runs
+// Puts the finished site in dist/, with the goals written into tree.html and a page for each goal, such as /2k-C118.
+// Cloudflare runs this on every push, as set in wrangler.jsonc.
 // It never fails. If something is wrong, it says so on the page, so that nobody misses it.
 import fs from 'node:fs';
 
-const out=process.argv[2]||'dist',SITE='https://2000hours.org';
-if(out!=='.'){
-  fs.rmSync(out,{recursive:true,force:true});
-  fs.cpSync('.',out,{recursive:true,filter:f=>!/^(\.git|dist|node_modules)(\/|$)/.test(f)});
-}
+const out='dist',SITE='https://2000hours.org';
+const LEAVE_OUT=['.git','.gitignore','.wrangler','dist','node_modules','README.md','build.mjs','wrangler.jsonc'];
+fs.rmSync(out,{recursive:true,force:true});
+fs.mkdirSync(out);
+for(const f of fs.readdirSync('.'))if(!LEAVE_OUT.includes(f))fs.cpSync(f,`${out}/${f}`,{recursive:true});
 const source=fs.readFileSync('tree.html','utf8'),write=(name,text)=>fs.writeFileSync(`${out}/${name}`,text);
 const plain=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`);
 const MAIN='<main class="wrap" id="tree">';
