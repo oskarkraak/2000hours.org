@@ -3246,6 +3246,21 @@
     ]
   },
   {
+    "id": "2k-B143",
+    "parent": "2k-B10",
+    "title": "Estimate how far AI could still advance without new training",
+    "status": "open",
+    "why": "Existing models can get better without a large training run, through better tools, longer thinking or more chips to run them. If that goes far, stopping training is not enough.",
+    "done_when": "The drafters can see how much each of these could add, with a range, and what the estimate rests on.",
+    "rough_size": "For example, about five pages that build on published estimates.",
+    "first_step": "Read the linked study from 2023, which turns such gains into extra training compute. Then look for newer results.",
+    "suits": ["Researchers", "Engineers"],
+    "leads_to": ["2k-B144"],
+    "links": [
+      { "text": "AI can improve a lot without expensive retraining", "url": "https://epoch.ai/publications/ai-capabilities-can-be-significantly-improved-without-expensive-retraining" }
+    ]
+  },
+  {
     "id": "2k-B18",
     "parent": "2k-B10",
     "title": "Write a clause for each way around the limits that has none yet",
@@ -3300,6 +3315,20 @@
     "links": [
       { "text": "How the Montreal Protocol defines an essential use", "url": "https://www.informea.org/en/decision/decision-iv25-essential-uses" },
       { "text": "MIRI's draft: carveouts in Article IV", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
+  },
+  {
+    "id": "2k-B144",
+    "parent": "2k-B19",
+    "title": "Recommend what happens to existing models above the limits",
+    "status": "waiting",
+    "why": "MIRI's draft limits further training of existing models, but would let them keep running.",
+    "done_when": "The drafters have a rule that covers every model above the limits, with reasons for and against letting it run.",
+    "rough_size": "For example, two pages.",
+    "waiting_on": ["2k-B5", "2k-B143"],
+    "suits": ["Policy people", "Researchers"],
+    "links": [
+      { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
     ]
   },
   {
@@ -3796,6 +3825,20 @@
     "suits": ["Engineers", "Organizers"]
   },
   {
+    "id": "2k-B145",
+    "parent": "2k-B63",
+    "title": "Write rules for the time between signing the treaty and its start",
+    "status": "open",
+    "why": "Labs could rush to finish large training runs before the pause begins.",
+    "done_when": "A lab would gain nothing by rushing a run, and a treaty lawyer agrees that the rules could apply from the day of signing.",
+    "rough_size": "For example, one page.",
+    "first_step": "Read Articles II and IV of MIRI's draft. Write down what would happen to a run that starts the day after signing, and to one already under way.",
+    "suits": ["Lawyers", "Policy people", "Engineers"],
+    "links": [
+      { "text": "MIRI's draft agreement", "url": "https://arxiv.org/html/2511.10783v3" }
+    ]
+  },
+  {
     "id": "2k-B66",
     "parent": "2k-B",
     "title": "Design and start the body that runs it",
@@ -4175,6 +4218,17 @@
     "suits": ["Policy people", "Researchers", "Language skills"]
   },
   {
+    "id": "2k-B146",
+    "parent": "2k-B97",
+    "title": "Estimate what a pause would cost AI investors",
+    "status": "open",
+    "why": "Those who stand to lose money may fight the agreement, and governments will ask about it.",
+    "done_when": "A negotiator can see who would lose roughly how much in each key country, and what chips and data centers could still earn from running existing models.",
+    "rough_size": "For example, a few pages with a range for each large investor.",
+    "first_step": "Take the latest annual report of one large AI investor and list what it spends on data centers and chips. Then estimate how much of that depends on training new models.",
+    "suits": ["Researchers"]
+  },
+  {
     "id": "2k-B100",
     "parent": "2k-B97",
     "title": "Draft an offer to each key country for joining the agreement",
@@ -4296,7 +4350,7 @@
     "status": "waiting",
     "done_when": "A negotiator can show each of them which would cost more, and why.",
     "rough_size": "About half a page per country.",
-    "waiting_on": ["2k-B99", "2k-B109"],
+    "waiting_on": ["2k-B99", "2k-B109", "2k-B146"],
     "suits": ["Policy people", "Researchers"]
   },
   {
@@ -4337,8 +4391,8 @@
     "parent": "2k-B112",
     "title": "Play through realistic cases of a member breaking the agreement",
     "status": "waiting",
-    "done_when": "You know where the steps get stuck.",
-    "rough_size": "About five cases, half a page each.",
+    "done_when": "You know where the steps get stuck, and whether a member who is wrongly accused can clear its name.",
+    "rough_size": "About five cases, half a page each. At least one is a false accusation.",
     "waiting_on": ["2k-B114"],
     "suits": ["Policy people", "Organizers"],
     "also_serves": ["2k-C202"]
@@ -6961,6 +7015,17 @@
       { "text": "NATO center's guide to building a tabletop exercise", "url": "https://stratcomcoe.org/publications/download/Constructing-a-Table-Top-Exercise-DIGITAL-FINAL-dccfe.pdf" },
       { "text": "Report on a role-played weapons inspection, 2010", "url": "https://assets.publishing.service.gov.uk/media/5a78e298e5274a277e690394/20120426_2010_ukni_man_access_exercise.pdf" }
     ]
+  },
+  {
+    "id": "2k-C219",
+    "parent": "2k-C202",
+    "title": "Check whether a violation would be stopped in time",
+    "status": "waiting",
+    "why": "Catching a banned training run only helps if there is still time to stop it.",
+    "done_when": "You can compare how long it takes to notice, confirm and stop a violation with how long a banned run takes. If stopping it takes longer, you can say which step to speed up.",
+    "rough_size": "For example, one timeline for a large site and one for a small, hidden one.",
+    "waiting_on": ["2k-B114", "2k-C179"],
+    "suits": ["Researchers", "Policy people", "Engineers"]
   },
   {
     "id": "2k-C208",
